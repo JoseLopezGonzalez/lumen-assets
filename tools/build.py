@@ -61,11 +61,11 @@ def render(path: Path, long_side: int) -> np.ndarray:
         out = np.zeros((im.height + 4, im.width + 4, 4), np.uint8)
         out[2:-2, 2:-2] = np.array(im)
         return out
-    probe = rgba(resvg_py.svg_to_bytes(svg_path=str(path), width=1024))
+    probe = rgba(resvg_py.svg_to_bytes(svg_path=str(path), width=1024, dpi=96))
     x0, y0, x1, y1 = bbox(probe[..., 3])
     frac = max((x1 - x0) / probe.shape[1], (y1 - y0) * 1.0 / probe.shape[1])
     width = int(min(16000, long_side / max(frac, 1e-3)))
-    img = rgba(resvg_py.svg_to_bytes(svg_path=str(path), width=width))
+    img = rgba(resvg_py.svg_to_bytes(svg_path=str(path), width=width, dpi=96))
     x0, y0, x1, y1 = bbox(img[..., 3])
     m = 2
     return img[max(0, y0 - m):y1 + m, max(0, x0 - m):x1 + m]
@@ -345,7 +345,7 @@ def build(entry: dict) -> dict:
         save(placed, folder, style)
         styles.append(style)
 
-    out = {k: v for k, v in entry.items() if k in ("id", "tipo", "nombre", "alias", "pais", "colores")}
+    out = {k: v for k, v in entry.items() if k in ("id", "tipo", "nombre", "alias", "pais", "colores", "espn")}
     out["estilos"] = styles
     out["lienzo"] = list(t["canvas"])
     out["_mono"] = info

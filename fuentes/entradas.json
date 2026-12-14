@@ -3494,13 +3494,15 @@
   "alias": [
    "REAL MADRID",
    "R. MADRID",
-   "REAL MADRID CF"
+   "REAL MADRID CF",
+   "MAD"
   ],
   "color": "svg/real-madrid.svg",
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:Real_Madrid_CF.svg",
    "licencia": "Fair use"
-  }
+  },
+  "espn": "86"
  },
  {
   "id": "barcelona",
@@ -3511,13 +3513,15 @@
    "BARCELONA",
    "FC BARCELONA",
    "BARÇA",
-   "FCB"
+   "FCB",
+   "BAR"
   ],
   "color": "svg/barcelona.svg",
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:FC_Barcelona_(crest).svg",
    "licencia": "PD"
-  }
+  },
+  "espn": "83"
  },
  {
   "id": "atletico-madrid",
@@ -3527,13 +3531,17 @@
   "alias": [
    "ATLETICO MADRID",
    "ATLÉTICO DE MADRID",
-   "AT. MADRID"
+   "AT. MADRID",
+   "ATLÉTICO",
+   "ATLÉTICO MADRID",
+   "ATL"
   ],
   "color": "svg/atletico-madrid.svg",
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:Atletico_Madrid_Logo_2024.svg",
    "licencia": "Fair use"
-  }
+  },
+  "espn": "1068"
  },
  {
   "id": "getafe",
@@ -3542,13 +3550,15 @@
   "pais": "es",
   "alias": [
    "GETAFE",
-   "GETAFE CF"
+   "GETAFE CF",
+   "GET"
   ],
   "color": "svg/getafe.svg",
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:Getafe_logo.svg",
    "licencia": "Fair use"
-  }
+  },
+  "espn": "2922"
  },
  {
   "id": "leganes",
@@ -3564,6 +3574,1607 @@
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:Club_Deportivo_Legan%C3%A9s_logo.svg",
    "licencia": "Fair use"
+  },
+  "espn": "17534"
+ },
+ {
+  "id": "alaves",
+  "tipo": "escudo",
+  "nombre": "Alavés",
+  "pais": "es",
+  "alias": [
+   "ALAVÉS"
+  ],
+  "espn": "96",
+  "color": "png/escudos/alaves.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "athletic-club",
+  "tipo": "escudo",
+  "nombre": "Athletic Club",
+  "pais": "es",
+  "alias": [
+   "ATHLETIC CLUB",
+   "ATHLETIC",
+   "ATH"
+  ],
+  "espn": "93",
+  "color": "png/escudos/athletic-club.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "celta-vigo",
+  "tipo": "escudo",
+  "nombre": "Celta Vigo",
+  "pais": "es",
+  "alias": [
+   "CELTA VIGO",
+   "VIG"
+  ],
+  "espn": "85",
+  "color": "png/escudos/celta-vigo.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+   "licencia": "ESPN"
+  },
+  "negativo": "png/escudos/celta-vigo-oscuro.png"
+ },
+ {
+  "id": "deportivo",
+  "tipo": "escudo",
+  "nombre": "Deportivo",
+  "pais": "es",
+  "alias": [
+   "DEPORTIVO LA CORUÑA",
+   "DEPORTIVO",
+   "DEP"
+  ],
+  "espn": "90",
+  "color": "png/escudos/deportivo.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "elche",
+  "tipo": "escudo",
+  "nombre": "Elche",
+  "pais": "es",
+  "alias": [
+   "ELCHE",
+   "ELC"
+  ],
+  "espn": "3751",
+  "color": "png/escudos/elche.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "espanyol",
+  "tipo": "escudo",
+  "nombre": "Espanyol",
+  "pais": "es",
+  "alias": [
+   "ESPANYOL",
+   "ESP"
+  ],
+  "espn": "88",
+  "color": "png/escudos/espanyol.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "levante",
+  "tipo": "escudo",
+  "nombre": "Levante",
+  "pais": "es",
+  "alias": [
+   "LEVANTE",
+   "LEV"
+  ],
+  "espn": "1538",
+  "color": "png/escudos/levante.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+   "licencia": "ESPN"
+  },
+  "negativo": "png/escudos/levante-oscuro.png"
+ },
+ {
+  "id": "malaga",
+  "tipo": "escudo",
+  "nombre": "Málaga",
+  "pais": "es",
+  "alias": [
+   "MÁLAGA",
+   "MGA"
+  ],
+  "espn": "99",
+  "color": "png/escudos/malaga.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "osasuna",
+  "tipo": "escudo",
+  "nombre": "Osasuna",
+  "pais": "es",
+  "alias": [
+   "OSASUNA",
+   "OSA"
+  ],
+  "espn": "97",
+  "color": "png/escudos/osasuna.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+   "licencia": "ESPN"
+  },
+  "negativo": "png/escudos/osasuna-oscuro.png"
+ },
+ {
+  "id": "racing-santander",
+  "tipo": "escudo",
+  "nombre": "Racing Santander",
+  "pais": "es",
+  "alias": [
+   "RACING SANTANDER",
+   "RACING",
+   "RAC"
+  ],
+  "espn": "87",
+  "color": "png/escudos/racing-santander.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "rayo-vallecano",
+  "tipo": "escudo",
+  "nombre": "Rayo Vallecano",
+  "pais": "es",
+  "alias": [
+   "RAYO VALLECANO",
+   "RAYO",
+   "RAY"
+  ],
+  "espn": "101",
+  "color": "png/escudos/rayo-vallecano.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "real-betis",
+  "tipo": "escudo",
+  "nombre": "Real Betis",
+  "pais": "es",
+  "alias": [
+   "REAL BETIS",
+   "BETIS"
+  ],
+  "espn": "244",
+  "color": "png/escudos/real-betis.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "real-sociedad",
+  "tipo": "escudo",
+  "nombre": "Real Sociedad",
+  "pais": "es",
+  "alias": [
+   "REAL SOCIEDAD",
+   "R SOCIEDAD",
+   "SOC"
+  ],
+  "espn": "89",
+  "color": "png/escudos/real-sociedad.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+   "licencia": "ESPN"
+  },
+  "negativo": "png/escudos/real-sociedad-oscuro.png"
+ },
+ {
+  "id": "sevilla",
+  "tipo": "escudo",
+  "nombre": "Sevilla",
+  "pais": "es",
+  "alias": [
+   "SEVILLA FC",
+   "SEVILLA",
+   "SEV"
+  ],
+  "espn": "243",
+  "color": "png/escudos/sevilla.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "valencia",
+  "tipo": "escudo",
+  "nombre": "Valencia",
+  "pais": "es",
+  "alias": [
+   "VALENCIA",
+   "VAL"
+  ],
+  "espn": "94",
+  "color": "png/escudos/valencia.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+   "licencia": "ESPN"
+  },
+  "negativo": "png/escudos/valencia-oscuro.png"
+ },
+ {
+  "id": "villarreal",
+  "tipo": "escudo",
+  "nombre": "Villarreal",
+  "pais": "es",
+  "alias": [
+   "VILLARREAL",
+   "VLR"
+  ],
+  "espn": "102",
+  "color": "png/escudos/villarreal.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "albacete",
+  "tipo": "escudo",
+  "nombre": "Albacete",
+  "pais": "es",
+  "alias": [
+   "ALBACETE"
+  ],
+  "espn": "2737",
+  "color": "png/escudos/albacete.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/2737.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "almeria",
+  "tipo": "escudo",
+  "nombre": "Almería",
+  "pais": "es",
+  "alias": [
+   "ALMERÍA",
+   "ALM"
+  ],
+  "espn": "6832",
+  "color": "png/escudos/almeria.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/6832.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "burgos",
+  "tipo": "escudo",
+  "nombre": "Burgos",
+  "pais": "es",
+  "alias": [
+   "BURGOS",
+   "BUR"
+  ],
+  "espn": "12597",
+  "color": "png/escudos/burgos.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/12597.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "sabadell",
+  "tipo": "escudo",
+  "nombre": "CD Sabadell",
+  "pais": "es",
+  "alias": [
+   "CD SABADELL"
+  ],
+  "espn": "11487",
+  "color": "png/escudos/sabadell.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/11487.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "castellon",
+  "tipo": "escudo",
+  "nombre": "Castellón",
+  "pais": "es",
+  "alias": [
+   "CASTELLÓN",
+   "CAS"
+  ],
+  "espn": "4438",
+  "color": "png/escudos/castellon.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/4438.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "ceuta",
+  "tipo": "escudo",
+  "nombre": "Ceuta",
+  "pais": "es",
+  "alias": [
+   "CEUTA",
+   "CEU"
+  ],
+  "espn": "5404",
+  "color": "png/escudos/ceuta.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/5404.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "cadiz",
+  "tipo": "escudo",
+  "nombre": "Cádiz",
+  "pais": "es",
+  "alias": [
+   "CÁDIZ",
+   "CAD"
+  ],
+  "espn": "3842",
+  "color": "png/escudos/cadiz.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/3842.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "cordoba",
+  "tipo": "escudo",
+  "nombre": "Córdoba",
+  "pais": "es",
+  "alias": [
+   "CÓRDOBA",
+   "COR"
+  ],
+  "espn": "8447",
+  "color": "png/escudos/cordoba.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/8447.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "eibar",
+  "tipo": "escudo",
+  "nombre": "Eibar",
+  "pais": "es",
+  "alias": [
+   "EIBAR",
+   "EIB"
+  ],
+  "espn": "3752",
+  "color": "png/escudos/eibar.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/3752.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "eldense",
+  "tipo": "escudo",
+  "nombre": "Eldense",
+  "pais": "es",
+  "alias": [
+   "ELDENSE",
+   "ELD"
+  ],
+  "espn": "7320",
+  "color": "png/escudos/eldense.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/7320.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "fc-andorra",
+  "tipo": "escudo",
+  "nombre": "FC Andorra",
+  "pais": "ad",
+  "alias": [
+   "FC ANDORRA",
+   "AND"
+  ],
+  "espn": "20179",
+  "color": "png/escudos/fc-andorra.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "girona",
+  "tipo": "escudo",
+  "nombre": "Girona",
+  "pais": "es",
+  "alias": [
+   "GIRONA",
+   "GIR"
+  ],
+  "espn": "9812",
+  "color": "png/escudos/girona.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/9812.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "granada",
+  "tipo": "escudo",
+  "nombre": "Granada",
+  "pais": "es",
+  "alias": [
+   "GRANADA",
+   "GRN"
+  ],
+  "espn": "3747",
+  "color": "png/escudos/granada.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/3747.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "las-palmas",
+  "tipo": "escudo",
+  "nombre": "Las Palmas",
+  "pais": "es",
+  "alias": [
+   "LAS PALMAS",
+   "PAL"
+  ],
+  "espn": "98",
+  "color": "png/escudos/las-palmas.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/98.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "mallorca",
+  "tipo": "escudo",
+  "nombre": "Mallorca",
+  "pais": "es",
+  "alias": [
+   "MALLORCA",
+   "MLA"
+  ],
+  "espn": "84",
+  "color": "png/escudos/mallorca.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/84.png",
+   "licencia": "ESPN"
+  },
+  "negativo": "png/escudos/mallorca-oscuro.png"
+ },
+ {
+  "id": "celta-fortuna",
+  "tipo": "escudo",
+  "nombre": "RC Celta Fortuna",
+  "pais": "es",
+  "alias": [
+   "RC CELTA FORTUNA",
+   "CELTA FORTUNA",
+   "CEL"
+  ],
+  "espn": "131858",
+  "color": "png/escudos/celta-fortuna.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/131858.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "real-oviedo",
+  "tipo": "escudo",
+  "nombre": "Real Oviedo",
+  "pais": "es",
+  "alias": [
+   "REAL OVIEDO",
+   "OVI"
+  ],
+  "espn": "92",
+  "color": "png/escudos/real-oviedo.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/92.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "real-sociedad-b",
+  "tipo": "escudo",
+  "nombre": "Real Sociedad II",
+  "pais": "es",
+  "alias": [
+   "REAL SOCIEDAD II",
+   "RSO2"
+  ],
+  "espn": "20983",
+  "color": "png/escudos/real-sociedad-b.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/20983.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "valladolid",
+  "tipo": "escudo",
+  "nombre": "Real Valladolid",
+  "pais": "es",
+  "alias": [
+   "REAL VALLADOLID",
+   "VALLADOLID",
+   "VLD"
+  ],
+  "espn": "95",
+  "color": "png/escudos/valladolid.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/95.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "sporting-gijon",
+  "tipo": "escudo",
+  "nombre": "Sporting Gijón",
+  "pais": "es",
+  "alias": [
+   "SPORTING GIJÓN",
+   "SPORTING",
+   "GIJÓN",
+   "GIJ"
+  ],
+  "espn": "3788",
+  "color": "png/escudos/sporting-gijon.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "tenerife",
+  "tipo": "escudo",
+  "nombre": "Tenerife",
+  "pais": "es",
+  "alias": [
+   "TENERIFE",
+   "TEN"
+  ],
+  "espn": "245",
+  "color": "png/escudos/tenerife.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/245.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "aek-athens",
+  "tipo": "escudo",
+  "nombre": "AEK Athens",
+  "pais": "gr",
+  "alias": [
+   "AEK ATHENS",
+   "AEK"
+  ],
+  "espn": "887",
+  "color": "png/escudos/aek-athens.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
+   "licencia": "ESPN"
+  },
+  "negativo": "png/escudos/aek-athens-oscuro.png"
+ },
+ {
+  "id": "roma",
+  "tipo": "escudo",
+  "nombre": "AS Roma",
+  "pais": "it",
+  "alias": [
+   "AS ROMA",
+   "ROM"
+  ],
+  "espn": "104",
+  "color": "png/escudos/roma.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+   "licencia": "ESPN"
+  },
+  "negativo": "png/escudos/roma-oscuro.png"
+ },
+ {
+  "id": "arsenal",
+  "tipo": "escudo",
+  "nombre": "Arsenal",
+  "pais": "gb",
+  "alias": [
+   "ARSENAL",
+   "ARS"
+  ],
+  "espn": "359",
+  "color": "png/escudos/arsenal.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "aston-villa",
+  "tipo": "escudo",
+  "nombre": "Aston Villa",
+  "pais": "gb",
+  "alias": [
+   "ASTON VILLA",
+   "AVL"
+  ],
+  "espn": "362",
+  "color": "png/escudos/aston-villa.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "bayern-munich",
+  "tipo": "escudo",
+  "nombre": "Bayern München",
+  "pais": "de",
+  "alias": [
+   "BAYERN MÜNCHEN",
+   "BAYERN",
+   "BAYERN MUNICH",
+   "BMU"
+  ],
+  "espn": "132",
+  "color": "png/escudos/bayern-munich.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "bodo-glimt",
+  "tipo": "escudo",
+  "nombre": "Bodo/Glimt",
+  "pais": "no",
+  "alias": [
+   "BODO/GLIMT",
+   "BODO"
+  ],
+  "espn": "2980",
+  "color": "png/escudos/bodo-glimt.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "dortmund",
+  "tipo": "escudo",
+  "nombre": "Borussia Dortmund",
+  "pais": "de",
+  "alias": [
+   "BORUSSIA DORTMUND",
+   "DORTMUND",
+   "DOR"
+  ],
+  "espn": "124",
+  "color": "png/escudos/dortmund.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "club-brugge",
+  "tipo": "escudo",
+  "nombre": "Club Brujas",
+  "pais": "be",
+  "alias": [
+   "CLUB BRUJAS",
+   "CLUB BRUGGE"
+  ],
+  "espn": "570",
+  "color": "png/escudos/club-brugge.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "como",
+  "tipo": "escudo",
+  "nombre": "Como",
+  "pais": "it",
+  "alias": [
+   "COMO"
+  ],
+  "espn": "2572",
+  "color": "png/escudos/como.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "porto",
+  "tipo": "escudo",
+  "nombre": "FC Porto",
+  "pais": "pt",
+  "alias": [
+   "FC PORTO",
+   "FCP"
+  ],
+  "espn": "437",
+  "color": "png/escudos/porto.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "fenerbahce",
+  "tipo": "escudo",
+  "nombre": "Fenerbahçe",
+  "pais": "tr",
+  "alias": [
+   "FENERBAHÇE",
+   "FENERBAHCE",
+   "FEN"
+  ],
+  "espn": "436",
+  "color": "png/escudos/fenerbahce.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "feyenoord",
+  "tipo": "escudo",
+  "nombre": "Feyenoord Rotterdam",
+  "pais": "nl",
+  "alias": [
+   "FEYENOORD ROTTERDAM",
+   "FEYENOORD",
+   "FEY"
+  ],
+  "espn": "142",
+  "color": "png/escudos/feyenoord.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "galatasaray",
+  "tipo": "escudo",
+  "nombre": "Galatasaray",
+  "pais": "tr",
+  "alias": [
+   "GALATASARAY",
+   "GAL"
+  ],
+  "espn": "432",
+  "color": "png/escudos/galatasaray.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "inter",
+  "tipo": "escudo",
+  "nombre": "Internazionale",
+  "pais": "it",
+  "alias": [
+   "INTERNAZIONALE",
+   "INTER",
+   "INTER MILAN",
+   "INT"
+  ],
+  "espn": "110",
+  "color": "png/escudos/inter.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+   "licencia": "ESPN"
+  },
+  "negativo": "png/escudos/inter-oscuro.png"
+ },
+ {
+  "id": "lask-linz",
+  "tipo": "escudo",
+  "nombre": "LASK Linz",
+  "pais": "at",
+  "alias": [
+   "LASK LINZ",
+   "LAS"
+  ],
+  "espn": "4411",
+  "color": "png/escudos/lask-linz.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "lens",
+  "tipo": "escudo",
+  "nombre": "Lens",
+  "pais": "fr",
+  "alias": [
+   "LENS",
+   "LNS"
+  ],
+  "espn": "175",
+  "color": "png/escudos/lens.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "lille",
+  "tipo": "escudo",
+  "nombre": "Lille",
+  "pais": "fr",
+  "alias": [
+   "LILLE",
+   "LILL"
+  ],
+  "espn": "166",
+  "color": "png/escudos/lille.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "liverpool",
+  "tipo": "escudo",
+  "nombre": "Liverpool",
+  "pais": "gb",
+  "alias": [
+   "LIVERPOOL",
+   "LIV"
+  ],
+  "espn": "364",
+  "color": "png/escudos/liverpool.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+   "licencia": "ESPN"
+  },
+  "negativo": "png/escudos/liverpool-oscuro.png"
+ },
+ {
+  "id": "manchester-city",
+  "tipo": "escudo",
+  "nombre": "Manchester City",
+  "pais": "gb",
+  "alias": [
+   "MANCHESTER CITY",
+   "MAN CITY",
+   "MCI"
+  ],
+  "espn": "382",
+  "color": "png/escudos/manchester-city.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "manchester-united",
+  "tipo": "escudo",
+  "nombre": "Manchester United",
+  "pais": "gb",
+  "alias": [
+   "MANCHESTER UNITED",
+   "MAN UTD",
+   "MUN"
+  ],
+  "espn": "360",
+  "color": "png/escudos/manchester-united.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "napoli",
+  "tipo": "escudo",
+  "nombre": "Napoli",
+  "pais": "it",
+  "alias": [
+   "NAPOLI",
+   "NAP"
+  ],
+  "espn": "114",
+  "color": "png/escudos/napoli.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "psv",
+  "tipo": "escudo",
+  "nombre": "PSV Eindhoven",
+  "pais": "nl",
+  "alias": [
+   "PSV EINDHOVEN",
+   "PSV"
+  ],
+  "espn": "148",
+  "color": "png/escudos/psv.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "paris-saint-germain",
+  "tipo": "escudo",
+  "nombre": "Paris Saint-Germain",
+  "pais": "fr",
+  "alias": [
+   "PARIS SAINT-GERMAIN",
+   "PSG"
+  ],
+  "espn": "160",
+  "color": "png/escudos/paris-saint-germain.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "rb-leipzig",
+  "tipo": "escudo",
+  "nombre": "RB Leipzig",
+  "pais": "de",
+  "alias": [
+   "RB LEIPZIG",
+   "RBL"
+  ],
+  "espn": "11420",
+  "color": "png/escudos/rb-leipzig.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "sabah-fk",
+  "tipo": "escudo",
+  "nombre": "Sabah FK",
+  "pais": "az",
+  "alias": [
+   "SABAH FK",
+   "SABAH",
+   "SAB"
+  ],
+  "espn": "21922",
+  "color": "png/escudos/sabah-fk.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "shakhtar-donetsk",
+  "tipo": "escudo",
+  "nombre": "Shakhtar Donetsk",
+  "pais": "ua",
+  "alias": [
+   "SHAKHTAR DONETSK",
+   "SHAKHTAR",
+   "SHK"
+  ],
+  "espn": "493",
+  "color": "png/escudos/shakhtar-donetsk.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "slavia-prague",
+  "tipo": "escudo",
+  "nombre": "Slavia Prague",
+  "pais": "cz",
+  "alias": [
+   "SLAVIA PRAGUE",
+   "SLP"
+  ],
+  "espn": "494",
+  "color": "png/escudos/slavia-prague.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "slovan-bratislava",
+  "tipo": "escudo",
+  "nombre": "Slovan Bratislava",
+  "pais": "sk",
+  "alias": [
+   "SLOVAN BRATISLAVA",
+   "S BRATISLAVA",
+   "SLB"
+  ],
+  "espn": "521",
+  "color": "png/escudos/slovan-bratislava.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "sporting-lisbon",
+  "tipo": "escudo",
+  "nombre": "Sporting CP",
+  "pais": "pt",
+  "alias": [
+   "SPORTING CP",
+   "SPORTING",
+   "SCP"
+  ],
+  "espn": "2250",
+  "color": "png/escudos/sporting-lisbon.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+   "licencia": "ESPN"
+  },
+  "negativo": "png/escudos/sporting-lisbon-oscuro.png"
+ },
+ {
+  "id": "stuttgart",
+  "tipo": "escudo",
+  "nombre": "VfB Stuttgart",
+  "pais": "de",
+  "alias": [
+   "VFB STUTTGART",
+   "STUTTGART",
+   "VFB"
+  ],
+  "espn": "134",
+  "color": "png/escudos/stuttgart.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "viking-fk",
+  "tipo": "escudo",
+  "nombre": "Viking FK",
+  "pais": "no",
+  "alias": [
+   "VIKING FK",
+   "VFK"
+  ],
+  "espn": "510",
+  "color": "png/escudos/viking-fk.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "laliga-hypermotion",
+  "tipo": "competicion",
+  "nombre": "LaLiga Hypermotion",
+  "pais": "es",
+  "alias": [
+   "LALIGA 2",
+   "LALIGA HYPERMOTION",
+   "SEGUNDA DIVISION"
+  ],
+  "color": "svg/laliga-hypermotion.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:LaLiga_Hypermotion_2023_Vertical_Logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "copa-del-rey",
+  "tipo": "competicion",
+  "nombre": "Copa del Rey",
+  "pais": "es",
+  "alias": [
+   "COPA DEL REY"
+  ],
+  "color": "svg/copa-del-rey.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Copa_del_Rey_logo_(2021).svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "europa-league",
+  "tipo": "competicion",
+  "nombre": "UEFA Europa League",
+  "alias": [
+   "LIGA EUROPA",
+   "UEFA EUROPA LEAGUE"
+  ],
+  "color": "svg/europa-league.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:UEFA_Europa_League_logo_(2024_version).svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "conference-league",
+  "tipo": "competicion",
+  "nombre": "UEFA Conference League",
+  "alias": [
+   "UEFA CONFERENCE LEAGUE"
+  ],
+  "color": "svg/conference-league.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:UEFA_Conference_League_full_logo_(2024_version).svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "premier-league",
+  "tipo": "competicion",
+  "nombre": "Premier League",
+  "pais": "gb",
+  "alias": [
+   "PREMIER LEAGUE"
+  ],
+  "color": "svg/premier-league.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Premier_League_Logo.svg",
+   "licencia": "Fair use"
+  }
+ },
+ {
+  "id": "serie-a",
+  "tipo": "competicion",
+  "nombre": "Serie A",
+  "pais": "it",
+  "alias": [
+   "SERIE A"
+  ],
+  "color": "svg/serie-a.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Serie_A_ENILIVE_logo.svg",
+   "licencia": "Fair use"
+  },
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#ffffff"
+   ],
+   "tolerancia": 90
+  }
+ },
+ {
+  "id": "bundesliga",
+  "tipo": "competicion",
+  "nombre": "Bundesliga",
+  "pais": "de",
+  "alias": [
+   "BUNDESLIGA"
+  ],
+  "color": "svg/bundesliga.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Bundesliga_logo_(2017).svg",
+   "licencia": "Fair use"
+  }
+ },
+ {
+  "id": "ligue-1",
+  "tipo": "competicion",
+  "nombre": "Ligue 1",
+  "pais": "fr",
+  "alias": [
+   "LIGUE 1"
+  ],
+  "color": "svg/ligue-1.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Logo_Ligue_1_McDonald%27s_2024.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "mundial",
+  "tipo": "competicion",
+  "nombre": "Mundial 2026",
+  "alias": [
+   "COPA DEL MUNDO",
+   "MUNDIAL 2026",
+   "WORLD CUP"
+  ],
+  "color": "svg/mundial.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:2026_FIFA_World_Cup_emblem.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "nations-league",
+  "tipo": "competicion",
+  "nombre": "UEFA Nations League",
+  "alias": [
+   "LIGA DE NACIONES",
+   "UEFA NATIONS LEAGUE"
+  ],
+  "color": "svg/nations-league.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:UEFA_Nations_League.svg",
+   "licencia": "Fair use"
+  },
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#ffffff"
+   ],
+   "tolerancia": 90
+  }
+ },
+ {
+  "id": "mundial-clubes",
+  "tipo": "competicion",
+  "nombre": "Mundial de Clubes",
+  "alias": [
+   "CLUB WORLD CUP",
+   "MUNDIAL DE CLUBES"
+  ],
+  "color": "svg/mundial-clubes.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:FIFA_Club_World_Cup_logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "fa-cup",
+  "tipo": "competicion",
+  "nombre": "FA Cup",
+  "pais": "gb",
+  "alias": [
+   "FA CUP"
+  ],
+  "color": "svg/fa-cup.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:FA_Cup_logo_(2020).svg",
+   "licencia": "Fair use"
+  }
+ },
+ {
+  "id": "f1",
+  "tipo": "competicion",
+  "nombre": "Fórmula 1",
+  "alias": [
+   "F1",
+   "FORMULA 1",
+   "FÓRMULA 1"
+  ],
+  "color": "svg/f1.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Formula_One_logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "motogp",
+  "tipo": "competicion",
+  "nombre": "MotoGP",
+  "alias": [
+   "MOTOGP"
+  ],
+  "color": "svg/motogp.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:MotoGP_logo_(2024).svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "acb",
+  "tipo": "competicion",
+  "nombre": "Liga Endesa",
+  "pais": "es",
+  "alias": [
+   "ACB",
+   "LIGA ENDESA"
+  ],
+  "color": "svg/acb.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Liga_Endesa_2019_logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "euroliga",
+  "tipo": "competicion",
+  "nombre": "Euroliga",
+  "alias": [
+   "EUROLEAGUE",
+   "EUROLIGA"
+  ],
+  "color": "svg/euroliga.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:EuroLeague_logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "nba",
+  "tipo": "competicion",
+  "nombre": "NBA",
+  "pais": "us",
+  "alias": [
+   "NBA"
+  ],
+  "color": "svg/nba.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:National_Basketball_Association_logo_2017-present.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "atp",
+  "tipo": "competicion",
+  "nombre": "ATP Tour",
+  "alias": [
+   "ATP",
+   "ATP TOUR"
+  ],
+  "color": "svg/atp.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:ATP_Tour_logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "wta",
+  "tipo": "competicion",
+  "nombre": "WTA",
+  "alias": [
+   "WTA"
+  ],
+  "color": "svg/wta.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:WTA_2025.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "roland-garros",
+  "tipo": "competicion",
+  "nombre": "Roland Garros",
+  "pais": "fr",
+  "alias": [
+   "ROLAND GARROS"
+  ],
+  "color": "svg/roland-garros.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Logo_Roland-Garros.svg",
+   "licencia": "Fair use"
+  }
+ },
+ {
+  "id": "wimbledon",
+  "tipo": "competicion",
+  "nombre": "Wimbledon",
+  "pais": "gb",
+  "alias": [
+   "WIMBLEDON"
+  ],
+  "color": "svg/wimbledon.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Wimbledon.svg",
+   "licencia": "Fair use"
+  }
+ },
+ {
+  "id": "us-open",
+  "tipo": "competicion",
+  "nombre": "US Open",
+  "pais": "us",
+  "alias": [
+   "US OPEN"
+  ],
+  "color": "svg/us-open.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Usopen-horizontal-logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "open-australia",
+  "tipo": "competicion",
+  "nombre": "Open de Australia",
+  "pais": "au",
+  "alias": [
+   "AUSTRALIAN OPEN",
+   "OPEN DE AUSTRALIA"
+  ],
+  "color": "svg/open-australia.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Australian_Open_Logo_2017.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "ufc",
+  "tipo": "competicion",
+  "nombre": "UFC",
+  "alias": [
+   "UFC"
+  ],
+  "color": "svg/ufc.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:UFC_Logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "pga",
+  "tipo": "competicion",
+  "nombre": "PGA Tour",
+  "pais": "us",
+  "alias": [
+   "PGA",
+   "PGA TOUR"
+  ],
+  "color": "svg/pga.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:PGA_Tour_logo.svg",
+   "licencia": "Fair use"
+  }
+ },
+ {
+  "id": "nfl",
+  "tipo": "competicion",
+  "nombre": "NFL",
+  "pais": "us",
+  "alias": [
+   "NFL"
+  ],
+  "color": "svg/nfl.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:National_Football_League_logo.svg",
+   "licencia": "CC-BY-4.0"
+  }
+ },
+ {
+  "id": "nhl",
+  "tipo": "competicion",
+  "nombre": "NHL",
+  "pais": "us",
+  "alias": [
+   "NHL"
+  ],
+  "color": "svg/nhl.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:05_NHL_Shield.svg",
+   "licencia": "Fair use"
+  }
+ },
+ {
+  "id": "mlb",
+  "tipo": "competicion",
+  "nombre": "MLB",
+  "pais": "us",
+  "alias": [
+   "MLB"
+  ],
+  "color": "svg/mlb.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Major_League_Baseball_logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "ehf-champions",
+  "tipo": "competicion",
+  "nombre": "EHF Champions League",
+  "alias": [
+   "EHF CHAMPIONS LEAGUE"
+  ],
+  "color": "svg/ehf-champions.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:EHF_Champions_League_Logo_2020.svg",
+   "licencia": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "tour-de-francia",
+  "tipo": "competicion",
+  "nombre": "Tour de Francia",
+  "pais": "fr",
+  "alias": [
+   "TOUR DE FRANCE",
+   "TOUR DE FRANCIA"
+  ],
+  "color": "svg/tour-de-francia.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Tour_de_France_logo_(black_background).svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "vuelta",
+  "tipo": "competicion",
+  "nombre": "La Vuelta",
+  "pais": "es",
+  "alias": [
+   "LA VUELTA",
+   "VUELTA A ESPANA"
+  ],
+  "color": "svg/vuelta.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:La_Vuelta_(Spain)_logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "giro",
+  "tipo": "competicion",
+  "nombre": "Giro de Italia",
+  "pais": "it",
+  "alias": [
+   "GIRO D'ITALIA",
+   "GIRO DE ITALIA"
+  ],
+  "color": "svg/giro.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Giro_d%27Italia_-_Logo_2018.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "copa-davis",
+  "tipo": "competicion",
+  "nombre": "Copa Davis",
+  "alias": [
+   "COPA DAVIS",
+   "DAVIS CUP"
+  ],
+  "color": "svg/copa-davis.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Logo_Davis_Cup.svg",
+   "licencia": "Public domain"
   }
  }
 ]

@@ -8,6 +8,12 @@ por jsDelivr:
 
 ## Qué hay en `dist/`
 
+- 231 canales de España (`canales/`).
+- 73 escudos (`escudos/`): LaLiga, Segunda y los equipos de la Champions. Con el id de su
+  escudo en ESPN (`espn`), para casarlos con el calendario.
+- 35 competiciones (`competiciones/`): fútbol, F1, MotoGP, baloncesto, tenis, golf, ciclismo,
+  UFC y las ligas de EE. UU.
+
 `catalogo.json` lista cada entrada (id, tipo, nombre oficial, alias con los que sale en las
 listas, país y estilos que tiene). Cada imagen está en `dist/<carpeta del tipo>/<id>/`:
 
@@ -24,7 +30,8 @@ estilos de una entrada, la misma posición y el mismo tamaño.
 
 ## Cómo se hace
 
-Los originales están en `fuentes/svg/` (de Wikimedia, con su origen y licencia en
+Los originales están en `fuentes/svg/` (de Wikimedia) y `fuentes/png/` (canales de
+[tv-logos](https://github.com/tv-logo/tv-logos) y escudos de ESPN, con su origen y licencia en
 `fuentes/entradas.json`). `tools/build.py` genera todo:
 
     uv venv .venv && uv pip install --python .venv/bin/python resvg_py pillow numpy scipy

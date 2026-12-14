@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v1/dist/",
+ "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v2/dist/",
  "tipos": {
   "canal": {
    "carpeta": "canales",
@@ -4437,8 +4437,10 @@
    "alias": [
     "REAL MADRID",
     "R. MADRID",
-    "REAL MADRID CF"
+    "REAL MADRID CF",
+    "MAD"
    ],
+   "espn": "86",
    "estilos": [
     "color",
     "blanco",
@@ -4458,8 +4460,10 @@
     "BARCELONA",
     "FC BARCELONA",
     "BARÇA",
-    "FCB"
+    "FCB",
+    "BAR"
    ],
+   "espn": "83",
    "estilos": [
     "color",
     "blanco",
@@ -4478,8 +4482,12 @@
    "alias": [
     "ATLETICO MADRID",
     "ATLÉTICO DE MADRID",
-    "AT. MADRID"
+    "AT. MADRID",
+    "ATLÉTICO",
+    "ATLÉTICO MADRID",
+    "ATL"
    ],
+   "espn": "1068",
    "estilos": [
     "color",
     "blanco",
@@ -4497,8 +4505,10 @@
    "pais": "es",
    "alias": [
     "GETAFE",
-    "GETAFE CF"
+    "GETAFE CF",
+    "GET"
    ],
+   "espn": "2922",
    "estilos": [
     "color",
     "blanco",
@@ -4519,6 +4529,1997 @@
     "LEGANÉS",
     "CD LEGANES"
    ],
+   "espn": "17534",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "alaves",
+   "tipo": "escudo",
+   "nombre": "Alavés",
+   "pais": "es",
+   "alias": [
+    "ALAVÉS"
+   ],
+   "espn": "96",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "athletic-club",
+   "tipo": "escudo",
+   "nombre": "Athletic Club",
+   "pais": "es",
+   "alias": [
+    "ATHLETIC CLUB",
+    "ATHLETIC",
+    "ATH"
+   ],
+   "espn": "93",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "celta-vigo",
+   "tipo": "escudo",
+   "nombre": "Celta Vigo",
+   "pais": "es",
+   "alias": [
+    "CELTA VIGO",
+    "VIG"
+   ],
+   "espn": "85",
+   "estilos": [
+    "color",
+    "negativo",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "deportivo",
+   "tipo": "escudo",
+   "nombre": "Deportivo",
+   "pais": "es",
+   "alias": [
+    "DEPORTIVO LA CORUÑA",
+    "DEPORTIVO",
+    "DEP"
+   ],
+   "espn": "90",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "elche",
+   "tipo": "escudo",
+   "nombre": "Elche",
+   "pais": "es",
+   "alias": [
+    "ELCHE",
+    "ELC"
+   ],
+   "espn": "3751",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "espanyol",
+   "tipo": "escudo",
+   "nombre": "Espanyol",
+   "pais": "es",
+   "alias": [
+    "ESPANYOL",
+    "ESP"
+   ],
+   "espn": "88",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "levante",
+   "tipo": "escudo",
+   "nombre": "Levante",
+   "pais": "es",
+   "alias": [
+    "LEVANTE",
+    "LEV"
+   ],
+   "espn": "1538",
+   "estilos": [
+    "color",
+    "negativo",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "malaga",
+   "tipo": "escudo",
+   "nombre": "Málaga",
+   "pais": "es",
+   "alias": [
+    "MÁLAGA",
+    "MGA"
+   ],
+   "espn": "99",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "osasuna",
+   "tipo": "escudo",
+   "nombre": "Osasuna",
+   "pais": "es",
+   "alias": [
+    "OSASUNA",
+    "OSA"
+   ],
+   "espn": "97",
+   "estilos": [
+    "color",
+    "negativo",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "racing-santander",
+   "tipo": "escudo",
+   "nombre": "Racing Santander",
+   "pais": "es",
+   "alias": [
+    "RACING SANTANDER",
+    "RACING",
+    "RAC"
+   ],
+   "espn": "87",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "rayo-vallecano",
+   "tipo": "escudo",
+   "nombre": "Rayo Vallecano",
+   "pais": "es",
+   "alias": [
+    "RAYO VALLECANO",
+    "RAYO",
+    "RAY"
+   ],
+   "espn": "101",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "real-betis",
+   "tipo": "escudo",
+   "nombre": "Real Betis",
+   "pais": "es",
+   "alias": [
+    "REAL BETIS",
+    "BETIS"
+   ],
+   "espn": "244",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "real-sociedad",
+   "tipo": "escudo",
+   "nombre": "Real Sociedad",
+   "pais": "es",
+   "alias": [
+    "REAL SOCIEDAD",
+    "R SOCIEDAD",
+    "SOC"
+   ],
+   "espn": "89",
+   "estilos": [
+    "color",
+    "negativo",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sevilla",
+   "tipo": "escudo",
+   "nombre": "Sevilla",
+   "pais": "es",
+   "alias": [
+    "SEVILLA FC",
+    "SEVILLA",
+    "SEV"
+   ],
+   "espn": "243",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "valencia",
+   "tipo": "escudo",
+   "nombre": "Valencia",
+   "pais": "es",
+   "alias": [
+    "VALENCIA",
+    "VAL"
+   ],
+   "espn": "94",
+   "estilos": [
+    "color",
+    "negativo",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "villarreal",
+   "tipo": "escudo",
+   "nombre": "Villarreal",
+   "pais": "es",
+   "alias": [
+    "VILLARREAL",
+    "VLR"
+   ],
+   "espn": "102",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "albacete",
+   "tipo": "escudo",
+   "nombre": "Albacete",
+   "pais": "es",
+   "alias": [
+    "ALBACETE"
+   ],
+   "espn": "2737",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "almeria",
+   "tipo": "escudo",
+   "nombre": "Almería",
+   "pais": "es",
+   "alias": [
+    "ALMERÍA",
+    "ALM"
+   ],
+   "espn": "6832",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "burgos",
+   "tipo": "escudo",
+   "nombre": "Burgos",
+   "pais": "es",
+   "alias": [
+    "BURGOS",
+    "BUR"
+   ],
+   "espn": "12597",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sabadell",
+   "tipo": "escudo",
+   "nombre": "CD Sabadell",
+   "pais": "es",
+   "alias": [
+    "CD SABADELL"
+   ],
+   "espn": "11487",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "castellon",
+   "tipo": "escudo",
+   "nombre": "Castellón",
+   "pais": "es",
+   "alias": [
+    "CASTELLÓN",
+    "CAS"
+   ],
+   "espn": "4438",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ceuta",
+   "tipo": "escudo",
+   "nombre": "Ceuta",
+   "pais": "es",
+   "alias": [
+    "CEUTA",
+    "CEU"
+   ],
+   "espn": "5404",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cadiz",
+   "tipo": "escudo",
+   "nombre": "Cádiz",
+   "pais": "es",
+   "alias": [
+    "CÁDIZ",
+    "CAD"
+   ],
+   "espn": "3842",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cordoba",
+   "tipo": "escudo",
+   "nombre": "Córdoba",
+   "pais": "es",
+   "alias": [
+    "CÓRDOBA",
+    "COR"
+   ],
+   "espn": "8447",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "eibar",
+   "tipo": "escudo",
+   "nombre": "Eibar",
+   "pais": "es",
+   "alias": [
+    "EIBAR",
+    "EIB"
+   ],
+   "espn": "3752",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "eldense",
+   "tipo": "escudo",
+   "nombre": "Eldense",
+   "pais": "es",
+   "alias": [
+    "ELDENSE",
+    "ELD"
+   ],
+   "espn": "7320",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "fc-andorra",
+   "tipo": "escudo",
+   "nombre": "FC Andorra",
+   "pais": "ad",
+   "alias": [
+    "FC ANDORRA",
+    "AND"
+   ],
+   "espn": "20179",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "girona",
+   "tipo": "escudo",
+   "nombre": "Girona",
+   "pais": "es",
+   "alias": [
+    "GIRONA",
+    "GIR"
+   ],
+   "espn": "9812",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "granada",
+   "tipo": "escudo",
+   "nombre": "Granada",
+   "pais": "es",
+   "alias": [
+    "GRANADA",
+    "GRN"
+   ],
+   "espn": "3747",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "las-palmas",
+   "tipo": "escudo",
+   "nombre": "Las Palmas",
+   "pais": "es",
+   "alias": [
+    "LAS PALMAS",
+    "PAL"
+   ],
+   "espn": "98",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mallorca",
+   "tipo": "escudo",
+   "nombre": "Mallorca",
+   "pais": "es",
+   "alias": [
+    "MALLORCA",
+    "MLA"
+   ],
+   "espn": "84",
+   "estilos": [
+    "color",
+    "negativo",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "celta-fortuna",
+   "tipo": "escudo",
+   "nombre": "RC Celta Fortuna",
+   "pais": "es",
+   "alias": [
+    "RC CELTA FORTUNA",
+    "CELTA FORTUNA",
+    "CEL"
+   ],
+   "espn": "131858",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "real-oviedo",
+   "tipo": "escudo",
+   "nombre": "Real Oviedo",
+   "pais": "es",
+   "alias": [
+    "REAL OVIEDO",
+    "OVI"
+   ],
+   "espn": "92",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "real-sociedad-b",
+   "tipo": "escudo",
+   "nombre": "Real Sociedad II",
+   "pais": "es",
+   "alias": [
+    "REAL SOCIEDAD II",
+    "RSO2"
+   ],
+   "espn": "20983",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "valladolid",
+   "tipo": "escudo",
+   "nombre": "Real Valladolid",
+   "pais": "es",
+   "alias": [
+    "REAL VALLADOLID",
+    "VALLADOLID",
+    "VLD"
+   ],
+   "espn": "95",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sporting-gijon",
+   "tipo": "escudo",
+   "nombre": "Sporting Gijón",
+   "pais": "es",
+   "alias": [
+    "SPORTING GIJÓN",
+    "SPORTING",
+    "GIJÓN",
+    "GIJ"
+   ],
+   "espn": "3788",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tenerife",
+   "tipo": "escudo",
+   "nombre": "Tenerife",
+   "pais": "es",
+   "alias": [
+    "TENERIFE",
+    "TEN"
+   ],
+   "espn": "245",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "aek-athens",
+   "tipo": "escudo",
+   "nombre": "AEK Athens",
+   "pais": "gr",
+   "alias": [
+    "AEK ATHENS",
+    "AEK"
+   ],
+   "espn": "887",
+   "estilos": [
+    "color",
+    "negativo",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "roma",
+   "tipo": "escudo",
+   "nombre": "AS Roma",
+   "pais": "it",
+   "alias": [
+    "AS ROMA",
+    "ROM"
+   ],
+   "espn": "104",
+   "estilos": [
+    "color",
+    "negativo",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "arsenal",
+   "tipo": "escudo",
+   "nombre": "Arsenal",
+   "pais": "gb",
+   "alias": [
+    "ARSENAL",
+    "ARS"
+   ],
+   "espn": "359",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "aston-villa",
+   "tipo": "escudo",
+   "nombre": "Aston Villa",
+   "pais": "gb",
+   "alias": [
+    "ASTON VILLA",
+    "AVL"
+   ],
+   "espn": "362",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bayern-munich",
+   "tipo": "escudo",
+   "nombre": "Bayern München",
+   "pais": "de",
+   "alias": [
+    "BAYERN MÜNCHEN",
+    "BAYERN",
+    "BAYERN MUNICH",
+    "BMU"
+   ],
+   "espn": "132",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bodo-glimt",
+   "tipo": "escudo",
+   "nombre": "Bodo/Glimt",
+   "pais": "no",
+   "alias": [
+    "BODO/GLIMT",
+    "BODO"
+   ],
+   "espn": "2980",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "dortmund",
+   "tipo": "escudo",
+   "nombre": "Borussia Dortmund",
+   "pais": "de",
+   "alias": [
+    "BORUSSIA DORTMUND",
+    "DORTMUND",
+    "DOR"
+   ],
+   "espn": "124",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "club-brugge",
+   "tipo": "escudo",
+   "nombre": "Club Brujas",
+   "pais": "be",
+   "alias": [
+    "CLUB BRUJAS",
+    "CLUB BRUGGE"
+   ],
+   "espn": "570",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "como",
+   "tipo": "escudo",
+   "nombre": "Como",
+   "pais": "it",
+   "alias": [
+    "COMO"
+   ],
+   "espn": "2572",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "porto",
+   "tipo": "escudo",
+   "nombre": "FC Porto",
+   "pais": "pt",
+   "alias": [
+    "FC PORTO",
+    "FCP"
+   ],
+   "espn": "437",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "fenerbahce",
+   "tipo": "escudo",
+   "nombre": "Fenerbahçe",
+   "pais": "tr",
+   "alias": [
+    "FENERBAHÇE",
+    "FENERBAHCE",
+    "FEN"
+   ],
+   "espn": "436",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "feyenoord",
+   "tipo": "escudo",
+   "nombre": "Feyenoord Rotterdam",
+   "pais": "nl",
+   "alias": [
+    "FEYENOORD ROTTERDAM",
+    "FEYENOORD",
+    "FEY"
+   ],
+   "espn": "142",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "galatasaray",
+   "tipo": "escudo",
+   "nombre": "Galatasaray",
+   "pais": "tr",
+   "alias": [
+    "GALATASARAY",
+    "GAL"
+   ],
+   "espn": "432",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "inter",
+   "tipo": "escudo",
+   "nombre": "Internazionale",
+   "pais": "it",
+   "alias": [
+    "INTERNAZIONALE",
+    "INTER",
+    "INTER MILAN",
+    "INT"
+   ],
+   "espn": "110",
+   "estilos": [
+    "color",
+    "negativo",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "lask-linz",
+   "tipo": "escudo",
+   "nombre": "LASK Linz",
+   "pais": "at",
+   "alias": [
+    "LASK LINZ",
+    "LAS"
+   ],
+   "espn": "4411",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "lens",
+   "tipo": "escudo",
+   "nombre": "Lens",
+   "pais": "fr",
+   "alias": [
+    "LENS",
+    "LNS"
+   ],
+   "espn": "175",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "lille",
+   "tipo": "escudo",
+   "nombre": "Lille",
+   "pais": "fr",
+   "alias": [
+    "LILLE",
+    "LILL"
+   ],
+   "espn": "166",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "liverpool",
+   "tipo": "escudo",
+   "nombre": "Liverpool",
+   "pais": "gb",
+   "alias": [
+    "LIVERPOOL",
+    "LIV"
+   ],
+   "espn": "364",
+   "estilos": [
+    "color",
+    "negativo",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "manchester-city",
+   "tipo": "escudo",
+   "nombre": "Manchester City",
+   "pais": "gb",
+   "alias": [
+    "MANCHESTER CITY",
+    "MAN CITY",
+    "MCI"
+   ],
+   "espn": "382",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "manchester-united",
+   "tipo": "escudo",
+   "nombre": "Manchester United",
+   "pais": "gb",
+   "alias": [
+    "MANCHESTER UNITED",
+    "MAN UTD",
+    "MUN"
+   ],
+   "espn": "360",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "napoli",
+   "tipo": "escudo",
+   "nombre": "Napoli",
+   "pais": "it",
+   "alias": [
+    "NAPOLI",
+    "NAP"
+   ],
+   "espn": "114",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "psv",
+   "tipo": "escudo",
+   "nombre": "PSV Eindhoven",
+   "pais": "nl",
+   "alias": [
+    "PSV EINDHOVEN",
+    "PSV"
+   ],
+   "espn": "148",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "paris-saint-germain",
+   "tipo": "escudo",
+   "nombre": "Paris Saint-Germain",
+   "pais": "fr",
+   "alias": [
+    "PARIS SAINT-GERMAIN",
+    "PSG"
+   ],
+   "espn": "160",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "rb-leipzig",
+   "tipo": "escudo",
+   "nombre": "RB Leipzig",
+   "pais": "de",
+   "alias": [
+    "RB LEIPZIG",
+    "RBL"
+   ],
+   "espn": "11420",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sabah-fk",
+   "tipo": "escudo",
+   "nombre": "Sabah FK",
+   "pais": "az",
+   "alias": [
+    "SABAH FK",
+    "SABAH",
+    "SAB"
+   ],
+   "espn": "21922",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "shakhtar-donetsk",
+   "tipo": "escudo",
+   "nombre": "Shakhtar Donetsk",
+   "pais": "ua",
+   "alias": [
+    "SHAKHTAR DONETSK",
+    "SHAKHTAR",
+    "SHK"
+   ],
+   "espn": "493",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "slavia-prague",
+   "tipo": "escudo",
+   "nombre": "Slavia Prague",
+   "pais": "cz",
+   "alias": [
+    "SLAVIA PRAGUE",
+    "SLP"
+   ],
+   "espn": "494",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "slovan-bratislava",
+   "tipo": "escudo",
+   "nombre": "Slovan Bratislava",
+   "pais": "sk",
+   "alias": [
+    "SLOVAN BRATISLAVA",
+    "S BRATISLAVA",
+    "SLB"
+   ],
+   "espn": "521",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sporting-lisbon",
+   "tipo": "escudo",
+   "nombre": "Sporting CP",
+   "pais": "pt",
+   "alias": [
+    "SPORTING CP",
+    "SPORTING",
+    "SCP"
+   ],
+   "espn": "2250",
+   "estilos": [
+    "color",
+    "negativo",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "stuttgart",
+   "tipo": "escudo",
+   "nombre": "VfB Stuttgart",
+   "pais": "de",
+   "alias": [
+    "VFB STUTTGART",
+    "STUTTGART",
+    "VFB"
+   ],
+   "espn": "134",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "viking-fk",
+   "tipo": "escudo",
+   "nombre": "Viking FK",
+   "pais": "no",
+   "alias": [
+    "VIKING FK",
+    "VFK"
+   ],
+   "espn": "510",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "laliga-hypermotion",
+   "tipo": "competicion",
+   "nombre": "LaLiga Hypermotion",
+   "pais": "es",
+   "alias": [
+    "LALIGA 2",
+    "LALIGA HYPERMOTION",
+    "SEGUNDA DIVISION"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "copa-del-rey",
+   "tipo": "competicion",
+   "nombre": "Copa del Rey",
+   "pais": "es",
+   "alias": [
+    "COPA DEL REY"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "europa-league",
+   "tipo": "competicion",
+   "nombre": "UEFA Europa League",
+   "alias": [
+    "LIGA EUROPA",
+    "UEFA EUROPA LEAGUE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "conference-league",
+   "tipo": "competicion",
+   "nombre": "UEFA Conference League",
+   "alias": [
+    "UEFA CONFERENCE LEAGUE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "premier-league",
+   "tipo": "competicion",
+   "nombre": "Premier League",
+   "pais": "gb",
+   "alias": [
+    "PREMIER LEAGUE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "serie-a",
+   "tipo": "competicion",
+   "nombre": "Serie A",
+   "pais": "it",
+   "alias": [
+    "SERIE A"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bundesliga",
+   "tipo": "competicion",
+   "nombre": "Bundesliga",
+   "pais": "de",
+   "alias": [
+    "BUNDESLIGA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ligue-1",
+   "tipo": "competicion",
+   "nombre": "Ligue 1",
+   "pais": "fr",
+   "alias": [
+    "LIGUE 1"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mundial",
+   "tipo": "competicion",
+   "nombre": "Mundial 2026",
+   "alias": [
+    "COPA DEL MUNDO",
+    "MUNDIAL 2026",
+    "WORLD CUP"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "nations-league",
+   "tipo": "competicion",
+   "nombre": "UEFA Nations League",
+   "alias": [
+    "LIGA DE NACIONES",
+    "UEFA NATIONS LEAGUE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mundial-clubes",
+   "tipo": "competicion",
+   "nombre": "Mundial de Clubes",
+   "alias": [
+    "CLUB WORLD CUP",
+    "MUNDIAL DE CLUBES"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "fa-cup",
+   "tipo": "competicion",
+   "nombre": "FA Cup",
+   "pais": "gb",
+   "alias": [
+    "FA CUP"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "f1",
+   "tipo": "competicion",
+   "nombre": "Fórmula 1",
+   "alias": [
+    "F1",
+    "FORMULA 1",
+    "FÓRMULA 1"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "motogp",
+   "tipo": "competicion",
+   "nombre": "MotoGP",
+   "alias": [
+    "MOTOGP"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "acb",
+   "tipo": "competicion",
+   "nombre": "Liga Endesa",
+   "pais": "es",
+   "alias": [
+    "ACB",
+    "LIGA ENDESA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "euroliga",
+   "tipo": "competicion",
+   "nombre": "Euroliga",
+   "alias": [
+    "EUROLEAGUE",
+    "EUROLIGA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "nba",
+   "tipo": "competicion",
+   "nombre": "NBA",
+   "pais": "us",
+   "alias": [
+    "NBA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "atp",
+   "tipo": "competicion",
+   "nombre": "ATP Tour",
+   "alias": [
+    "ATP",
+    "ATP TOUR"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "wta",
+   "tipo": "competicion",
+   "nombre": "WTA",
+   "alias": [
+    "WTA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "roland-garros",
+   "tipo": "competicion",
+   "nombre": "Roland Garros",
+   "pais": "fr",
+   "alias": [
+    "ROLAND GARROS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "wimbledon",
+   "tipo": "competicion",
+   "nombre": "Wimbledon",
+   "pais": "gb",
+   "alias": [
+    "WIMBLEDON"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "us-open",
+   "tipo": "competicion",
+   "nombre": "US Open",
+   "pais": "us",
+   "alias": [
+    "US OPEN"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "open-australia",
+   "tipo": "competicion",
+   "nombre": "Open de Australia",
+   "pais": "au",
+   "alias": [
+    "AUSTRALIAN OPEN",
+    "OPEN DE AUSTRALIA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ufc",
+   "tipo": "competicion",
+   "nombre": "UFC",
+   "alias": [
+    "UFC"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "pga",
+   "tipo": "competicion",
+   "nombre": "PGA Tour",
+   "pais": "us",
+   "alias": [
+    "PGA",
+    "PGA TOUR"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "nfl",
+   "tipo": "competicion",
+   "nombre": "NFL",
+   "pais": "us",
+   "alias": [
+    "NFL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "nhl",
+   "tipo": "competicion",
+   "nombre": "NHL",
+   "pais": "us",
+   "alias": [
+    "NHL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mlb",
+   "tipo": "competicion",
+   "nombre": "MLB",
+   "pais": "us",
+   "alias": [
+    "MLB"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ehf-champions",
+   "tipo": "competicion",
+   "nombre": "EHF Champions League",
+   "alias": [
+    "EHF CHAMPIONS LEAGUE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tour-de-francia",
+   "tipo": "competicion",
+   "nombre": "Tour de Francia",
+   "pais": "fr",
+   "alias": [
+    "TOUR DE FRANCE",
+    "TOUR DE FRANCIA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "vuelta",
+   "tipo": "competicion",
+   "nombre": "La Vuelta",
+   "pais": "es",
+   "alias": [
+    "LA VUELTA",
+    "VUELTA A ESPANA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "giro",
+   "tipo": "competicion",
+   "nombre": "Giro de Italia",
+   "pais": "it",
+   "alias": [
+    "GIRO D'ITALIA",
+    "GIRO DE ITALIA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "copa-davis",
+   "tipo": "competicion",
+   "nombre": "Copa Davis",
+   "alias": [
+    "COPA DAVIS",
+    "DAVIS CUP"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -4530,5 +6531,5 @@
    ]
   }
  ],
- "version": 1
+ "version": 2
 }

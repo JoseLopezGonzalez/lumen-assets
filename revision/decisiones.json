@@ -3469,5 +3469,2232 @@
     "tinta": false
    }
   ]
+ },
+ "alaves": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#14349c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#dcdce4",
+    "tinta": false
+   },
+   {
+    "color": "#041494",
+    "tinta": false
+   }
+  ]
+ },
+ "athletic-club": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#241c1c",
+    "tinta": true
+   },
+   {
+    "color": "#ec1c24",
+    "tinta": true
+   },
+   {
+    "color": "#dcdcc4",
+    "tinta": false
+   },
+   {
+    "color": "#e48474",
+    "tinta": true
+   },
+   {
+    "color": "#549c6c",
+    "tinta": true
+   },
+   {
+    "color": "#fc9c74",
+    "tinta": false
+   },
+   {
+    "color": "#342c34",
+    "tinta": false
+   }
+  ]
+ },
+ "celta-vigo": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#d40434",
+    "tinta": true
+   },
+   {
+    "color": "#6cace4",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#c49c4c",
+    "tinta": false
+   }
+  ]
+ },
+ "deportivo": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#842c84",
+    "tinta": false
+   },
+   {
+    "color": "#a4844c",
+    "tinta": true
+   },
+   {
+    "color": "#ec3c5c",
+    "tinta": false
+   },
+   {
+    "color": "#6c94ac",
+    "tinta": false
+   }
+  ]
+ },
+ "elche": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#f4bc24",
+    "tinta": true
+   },
+   {
+    "color": "#ec2c34",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#046cb4",
+    "tinta": true
+   },
+   {
+    "color": "#d4ac7c",
+    "tinta": false
+   },
+   {
+    "color": "#f4d49c",
+    "tinta": false
+   },
+   {
+    "color": "#44ac4c",
+    "tinta": false
+   },
+   {
+    "color": "#241c24",
+    "tinta": true
+   },
+   {
+    "color": "#bc6464",
+    "tinta": false
+   },
+   {
+    "color": "#64bc44",
+    "tinta": false
+   }
+  ]
+ },
+ "espanyol": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#ec2424",
+    "tinta": true
+   },
+   {
+    "color": "#248ccc",
+    "tinta": false
+   },
+   {
+    "color": "#f4d42c",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   }
+  ]
+ },
+ "levante": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#241c04",
+    "tinta": true
+   },
+   {
+    "color": "#c40c44",
+    "tinta": false
+   },
+   {
+    "color": "#0464a4",
+    "tinta": false
+   },
+   {
+    "color": "#fccc04",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#a4acac",
+    "tinta": false
+   },
+   {
+    "color": "#e4b43c",
+    "tinta": false
+   }
+  ]
+ },
+ "malaga": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#1c5cac",
+    "tinta": false
+   },
+   {
+    "color": "#c4a404",
+    "tinta": true
+   },
+   {
+    "color": "#c4e4fc",
+    "tinta": false
+   },
+   {
+    "color": "#1c4c84",
+    "tinta": false
+   },
+   {
+    "color": "#8c7404",
+    "tinta": false
+   },
+   {
+    "color": "#040404",
+    "tinta": false
+   },
+   {
+    "color": "#a48c04",
+    "tinta": false
+   },
+   {
+    "color": "#dcc404",
+    "tinta": true
+   },
+   {
+    "color": "#745c0c",
+    "tinta": false
+   },
+   {
+    "color": "#1c345c",
+    "tinta": true
+   },
+   {
+    "color": "#dcd4d4",
+    "tinta": true
+   },
+   {
+    "color": "#ccc4bc",
+    "tinta": true
+   },
+   {
+    "color": "#5c440c",
+    "tinta": true
+   },
+   {
+    "color": "#ecece4",
+    "tinta": false
+   },
+   {
+    "color": "#141c3c",
+    "tinta": false
+   },
+   {
+    "color": "#ecdc2c",
+    "tinta": false
+   },
+   {
+    "color": "#b4aca4",
+    "tinta": true
+   },
+   {
+    "color": "#c46c1c",
+    "tinta": true
+   }
+  ]
+ },
+ "osasuna": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#c48c34",
+    "tinta": true
+   },
+   {
+    "color": "#e41c2c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#343484",
+    "tinta": false
+   }
+  ]
+ },
+ "racing-santander": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#5c945c",
+    "tinta": false
+   },
+   {
+    "color": "#343434",
+    "tinta": true
+   },
+   {
+    "color": "#a49444",
+    "tinta": false
+   },
+   {
+    "color": "#e45444",
+    "tinta": true
+   },
+   {
+    "color": "#e4945c",
+    "tinta": false
+   },
+   {
+    "color": "#9c643c",
+    "tinta": false
+   }
+  ]
+ },
+ "rayo-vallecano": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#ecac14",
+    "tinta": true
+   },
+   {
+    "color": "#ec3c34",
+    "tinta": false
+   },
+   {
+    "color": "#241c1c",
+    "tinta": false
+   },
+   {
+    "color": "#047c64",
+    "tinta": true
+   }
+  ]
+ },
+ "real-betis": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#049c54",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#bc8c0c",
+    "tinta": false
+   },
+   {
+    "color": "#cc1444",
+    "tinta": false
+   }
+  ]
+ },
+ "real-sociedad": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#2c2c84",
+    "tinta": false
+   },
+   {
+    "color": "#e4a414",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#241c1c",
+    "tinta": true
+   },
+   {
+    "color": "#eccc44",
+    "tinta": true
+   },
+   {
+    "color": "#ec1c24",
+    "tinta": false
+   }
+  ]
+ },
+ "sevilla": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#dc1c2c",
+    "tinta": false
+   },
+   {
+    "color": "#c48c24",
+    "tinta": true
+   },
+   {
+    "color": "#241c1c",
+    "tinta": true
+   },
+   {
+    "color": "#b46414",
+    "tinta": false
+   },
+   {
+    "color": "#844404",
+    "tinta": false
+   },
+   {
+    "color": "#4c2404",
+    "tinta": true
+   }
+  ]
+ },
+ "valencia": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#242424",
+    "tinta": true
+   },
+   {
+    "color": "#f4dc34",
+    "tinta": true
+   },
+   {
+    "color": "#ec342c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#cc8c24",
+    "tinta": true
+   },
+   {
+    "color": "#049cd4",
+    "tinta": false
+   },
+   {
+    "color": "#9c3424",
+    "tinta": true
+   }
+  ]
+ },
+ "villarreal": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#045484",
+    "tinta": true
+   },
+   {
+    "color": "#fce464",
+    "tinta": false
+   },
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#e40404",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#fcfc7c",
+    "tinta": true
+   },
+   {
+    "color": "#043474",
+    "tinta": false
+   }
+  ]
+ },
+ "albacete": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#040404",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#ac1c24",
+    "tinta": true
+   },
+   {
+    "color": "#fccc04",
+    "tinta": false
+   },
+   {
+    "color": "#a4040c",
+    "tinta": false
+   }
+  ]
+ },
+ "almeria": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcbc14",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#e40c1c",
+    "tinta": false
+   },
+   {
+    "color": "#04549c",
+    "tinta": false
+   },
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#bc6c14",
+    "tinta": true
+   }
+  ]
+ },
+ "burgos": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#040c14",
+    "tinta": true
+   },
+   {
+    "color": "#3cac4c",
+    "tinta": true
+   },
+   {
+    "color": "#f4e43c",
+    "tinta": false
+   },
+   {
+    "color": "#bcac04",
+    "tinta": true
+   },
+   {
+    "color": "#bc2c24",
+    "tinta": true
+   },
+   {
+    "color": "#64441c",
+    "tinta": false
+   },
+   {
+    "color": "#34743c",
+    "tinta": false
+   }
+  ]
+ },
+ "sabadell": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#e40424",
+    "tinta": false
+   },
+   {
+    "color": "#f4b414",
+    "tinta": false
+   },
+   {
+    "color": "#044c9c",
+    "tinta": true
+   },
+   {
+    "color": "#fcd414",
+    "tinta": false
+   }
+  ]
+ },
+ "castellon": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#f4442c",
+    "tinta": true
+   },
+   {
+    "color": "#fcdc14",
+    "tinta": false
+   },
+   {
+    "color": "#1c1c94",
+    "tinta": true
+   }
+  ]
+ },
+ "ceuta": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#fc0404",
+    "tinta": false
+   },
+   {
+    "color": "#fcc404",
+    "tinta": false
+   },
+   {
+    "color": "#0404fc",
+    "tinta": true
+   }
+  ]
+ },
+ "cadiz": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fce404",
+    "tinta": false
+   },
+   {
+    "color": "#0444a4",
+    "tinta": false
+   },
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#dcbc0c",
+    "tinta": true
+   },
+   {
+    "color": "#e4e4ec",
+    "tinta": true
+   },
+   {
+    "color": "#0454c4",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcd4",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#cc1424",
+    "tinta": false
+   },
+   {
+    "color": "#d49404",
+    "tinta": false
+   }
+  ]
+ },
+ "cordoba": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#04643c",
+    "tinta": true
+   },
+   {
+    "color": "#dcac14",
+    "tinta": false
+   },
+   {
+    "color": "#ac1c2c",
+    "tinta": false
+   },
+   {
+    "color": "#048454",
+    "tinta": false
+   }
+  ]
+ },
+ "eibar": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#044484",
+    "tinta": false
+   },
+   {
+    "color": "#ac5c34",
+    "tinta": true
+   },
+   {
+    "color": "#e42424",
+    "tinta": true
+   },
+   {
+    "color": "#040404",
+    "tinta": true
+   }
+  ]
+ },
+ "eldense": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#e40404",
+    "tinta": false
+   },
+   {
+    "color": "#04349c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#e49434",
+    "tinta": true
+   },
+   {
+    "color": "#ec5c04",
+    "tinta": true
+   },
+   {
+    "color": "#fc141c",
+    "tinta": true
+   },
+   {
+    "color": "#fcc404",
+    "tinta": false
+   },
+   {
+    "color": "#e4e4e4",
+    "tinta": true
+   },
+   {
+    "color": "#cca404",
+    "tinta": true
+   }
+  ]
+ },
+ "fc-andorra": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#0404ac",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#fcd404",
+    "tinta": false
+   },
+   {
+    "color": "#fc0c04",
+    "tinta": false
+   }
+  ]
+ },
+ "girona": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#cc1c3c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#fcb414",
+    "tinta": false
+   },
+   {
+    "color": "#cc0424",
+    "tinta": false
+   }
+  ]
+ },
+ "granada": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#ec2424",
+    "tinta": true
+   }
+  ]
+ },
+ "las-palmas": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#1c44bc",
+    "tinta": false
+   },
+   {
+    "color": "#f4d414",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#fcc44c",
+    "tinta": true
+   },
+   {
+    "color": "#1c1c1c",
+    "tinta": false
+   },
+   {
+    "color": "#e40c1c",
+    "tinta": true
+   },
+   {
+    "color": "#2494d4",
+    "tinta": true
+   },
+   {
+    "color": "#fcf414",
+    "tinta": true
+   },
+   {
+    "color": "#044c94",
+    "tinta": true
+   },
+   {
+    "color": "#c41c1c",
+    "tinta": false
+   },
+   {
+    "color": "#9c1c1c",
+    "tinta": true
+   }
+  ]
+ },
+ "mallorca": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#c40424",
+    "tinta": false
+   },
+   {
+    "color": "#f4e404",
+    "tinta": false
+   },
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#046c44",
+    "tinta": false
+   }
+  ]
+ },
+ "celta-fortuna": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#d40434",
+    "tinta": true
+   },
+   {
+    "color": "#6cace4",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#c49c4c",
+    "tinta": true
+   }
+  ]
+ },
+ "real-oviedo": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcd404",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#0c4ca4",
+    "tinta": false
+   },
+   {
+    "color": "#e43424",
+    "tinta": false
+   }
+  ]
+ },
+ "real-sociedad-b": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#143c8c",
+    "tinta": false
+   },
+   {
+    "color": "#e4a414",
+    "tinta": true
+   },
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#fce44c",
+    "tinta": true
+   },
+   {
+    "color": "#ec1c24",
+    "tinta": false
+   },
+   {
+    "color": "#fcbc14",
+    "tinta": true
+   }
+  ]
+ },
+ "valladolid": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#ec242c",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#247c4c",
+    "tinta": false
+   },
+   {
+    "color": "#942c8c",
+    "tinta": true
+   },
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#f4ec2c",
+    "tinta": true
+   }
+  ]
+ },
+ "sporting-gijon": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#ec1c24",
+    "tinta": true
+   },
+   {
+    "color": "#dcb404",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   }
+  ]
+ },
+ "tenerife": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#14349c",
+    "tinta": false
+   },
+   {
+    "color": "#e4bc5c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#349cfc",
+    "tinta": true
+   },
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#e4241c",
+    "tinta": false
+   },
+   {
+    "color": "#fcdc6c",
+    "tinta": false
+   },
+   {
+    "color": "#ccd404",
+    "tinta": true
+   }
+  ]
+ },
+ "aek-athens": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcd404",
+    "tinta": true
+   },
+   {
+    "color": "#241c24",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   }
+  ]
+ },
+ "roma": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#9c0c2c",
+    "tinta": false
+   },
+   {
+    "color": "#fcbc04",
+    "tinta": true
+   },
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#bcbcbc",
+    "tinta": true
+   }
+  ]
+ },
+ "arsenal": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#9c844c",
+    "tinta": true
+   },
+   {
+    "color": "#cc1c44",
+    "tinta": false
+   },
+   {
+    "color": "#ec242c",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#1c3c74",
+    "tinta": false
+   }
+  ]
+ },
+ "aston-villa": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#94bce4",
+    "tinta": true
+   },
+   {
+    "color": "#fce404",
+    "tinta": false
+   },
+   {
+    "color": "#4c0424",
+    "tinta": true
+   },
+   {
+    "color": "#7ca4cc",
+    "tinta": false
+   },
+   {
+    "color": "#f4f4f4",
+    "tinta": false
+   }
+  ]
+ },
+ "bayern-munich": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#dc042c",
+    "tinta": true
+   },
+   {
+    "color": "#0464b4",
+    "tinta": true
+   }
+  ]
+ },
+ "bodo-glimt": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#fcdc04",
+    "tinta": false
+   },
+   {
+    "color": "#fcfc04",
+    "tinta": true
+   }
+  ]
+ },
+ "dortmund": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcdc04",
+    "tinta": true
+   },
+   {
+    "color": "#040404",
+    "tinta": false
+   }
+  ]
+ },
+ "club-brugge": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#047cbc",
+    "tinta": false
+   },
+   {
+    "color": "#d49c0c",
+    "tinta": false
+   },
+   {
+    "color": "#b48c14",
+    "tinta": false
+   }
+  ]
+ },
+ "como": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#14446c",
+    "tinta": true
+   },
+   {
+    "color": "#042c5c",
+    "tinta": false
+   }
+  ]
+ },
+ "porto": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#043c74",
+    "tinta": false
+   },
+   {
+    "color": "#0484cc",
+    "tinta": false
+   },
+   {
+    "color": "#b4742c",
+    "tinta": true
+   },
+   {
+    "color": "#dc1c24",
+    "tinta": true
+   },
+   {
+    "color": "#04ac4c",
+    "tinta": true
+   },
+   {
+    "color": "#046cac",
+    "tinta": false
+   },
+   {
+    "color": "#04548c",
+    "tinta": true
+   },
+   {
+    "color": "#ecac54",
+    "tinta": false
+   },
+   {
+    "color": "#744414",
+    "tinta": true
+   },
+   {
+    "color": "#04843c",
+    "tinta": true
+   },
+   {
+    "color": "#042c04",
+    "tinta": false
+   },
+   {
+    "color": "#04642c",
+    "tinta": true
+   }
+  ]
+ },
+ "fenerbahce": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#e40424",
+    "tinta": false
+   },
+   {
+    "color": "#fcec04",
+    "tinta": false
+   },
+   {
+    "color": "#143c64",
+    "tinta": false
+   },
+   {
+    "color": "#3c444c",
+    "tinta": true
+   },
+   {
+    "color": "#3ca444",
+    "tinta": true
+   }
+  ]
+ },
+ "feyenoord": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#040404",
+    "tinta": false
+   },
+   {
+    "color": "#ac9c64",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#e4041c",
+    "tinta": false
+   }
+  ]
+ },
+ "galatasaray": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#940c2c",
+    "tinta": false
+   },
+   {
+    "color": "#fc9c04",
+    "tinta": false
+   },
+   {
+    "color": "#040404",
+    "tinta": true
+   }
+  ]
+ },
+ "inter": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#04249c",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#040404",
+    "tinta": true
+   }
+  ]
+ },
+ "lask-linz": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#040404",
+    "tinta": false
+   },
+   {
+    "color": "#cccccc",
+    "tinta": true
+   },
+   {
+    "color": "#dc041c",
+    "tinta": false
+   }
+  ]
+ },
+ "lens": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#ec1c24",
+    "tinta": true
+   },
+   {
+    "color": "#fcf404",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#241c1c",
+    "tinta": true
+   }
+  ]
+ },
+ "lille": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#1c246c",
+    "tinta": true
+   },
+   {
+    "color": "#e42c04",
+    "tinta": true
+   },
+   {
+    "color": "#e40c04",
+    "tinta": false
+   }
+  ]
+ },
+ "liverpool": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#dc0414",
+    "tinta": true
+   }
+  ]
+ },
+ "manchester-city": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#04245c",
+    "tinta": true
+   },
+   {
+    "color": "#6cacdc",
+    "tinta": false
+   },
+   {
+    "color": "#9cc4e4",
+    "tinta": true
+   },
+   {
+    "color": "#d4a41c",
+    "tinta": false
+   },
+   {
+    "color": "#fcc45c",
+    "tinta": true
+   },
+   {
+    "color": "#ec2c24",
+    "tinta": true
+   }
+  ]
+ },
+ "manchester-united": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#e41c24",
+    "tinta": true
+   },
+   {
+    "color": "#fcec0c",
+    "tinta": false
+   },
+   {
+    "color": "#241c24",
+    "tinta": true
+   },
+   {
+    "color": "#c42424",
+    "tinta": true
+   },
+   {
+    "color": "#a41c24",
+    "tinta": false
+   },
+   {
+    "color": "#f4a41c",
+    "tinta": true
+   },
+   {
+    "color": "#ec8424",
+    "tinta": false
+   },
+   {
+    "color": "#fccc0c",
+    "tinta": true
+   }
+  ]
+ },
+ "napoli": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#145c8c",
+    "tinta": true
+   },
+   {
+    "color": "#049cdc",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   }
+  ]
+ },
+ "psv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#b49444",
+    "tinta": false
+   },
+   {
+    "color": "#ec1c24",
+    "tinta": true
+   },
+   {
+    "color": "#241c24",
+    "tinta": true
+   }
+  ]
+ },
+ "paris-saint-germain": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#045494",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#ec3c44",
+    "tinta": false
+   },
+   {
+    "color": "#d4b45c",
+    "tinta": false
+   }
+  ]
+ },
+ "rb-leipzig": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#dc0444",
+    "tinta": true
+   },
+   {
+    "color": "#041c44",
+    "tinta": true
+   },
+   {
+    "color": "#dcdcdc",
+    "tinta": false
+   }
+  ]
+ },
+ "sabah-fk": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#141414",
+    "tinta": false
+   },
+   {
+    "color": "#e454a4",
+    "tinta": true
+   }
+  ]
+ },
+ "shakhtar-donetsk": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#040404",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#f46c24",
+    "tinta": false
+   }
+  ]
+ },
+ "slavia-prague": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#ec142c",
+    "tinta": true
+   },
+   {
+    "color": "#cca46c",
+    "tinta": true
+   }
+  ]
+ },
+ "slovan-bratislava": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#0c6494",
+    "tinta": true
+   },
+   {
+    "color": "#ec2c24",
+    "tinta": false
+   },
+   {
+    "color": "#2cb4e4",
+    "tinta": false
+   }
+  ]
+ },
+ "sporting-lisbon": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#048c64",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#f4bc4c",
+    "tinta": false
+   }
+  ]
+ },
+ "stuttgart": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#d40424",
+    "tinta": false
+   },
+   {
+    "color": "#fcdc04",
+    "tinta": true
+   },
+   {
+    "color": "#040404",
+    "tinta": false
+   }
+  ]
+ },
+ "viking-fk": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#ec3c44",
+    "tinta": true
+   },
+   {
+    "color": "#fcf404",
+    "tinta": false
+   }
+  ]
+ },
+ "laliga-hypermotion": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#04d4d4",
+    "tinta": true
+   }
+  ]
+ },
+ "copa-del-rey": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#241c34",
+    "tinta": true
+   },
+   {
+    "color": "#fc0c34",
+    "tinta": true
+   }
+  ]
+ },
+ "europa-league": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#fc6c04",
+    "tinta": true
+   }
+  ]
+ },
+ "conference-league": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#04b424",
+    "tinta": true
+   }
+  ]
+ },
+ "premier-league": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3c1c5c",
+    "tinta": true
+   }
+  ]
+ },
+ "serie-a": {
+  "modo": "silueta",
+  "hueco": [
+   "#ffffff"
+  ]
+ },
+ "bundesliga": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#d40414",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#1c1c14",
+    "tinta": true
+   }
+  ]
+ },
+ "ligue-1": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#242424",
+    "tinta": true
+   },
+   {
+    "color": "#fcbc0c",
+    "tinta": true
+   }
+  ]
+ },
+ "mundial": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#f4c414",
+    "tinta": false
+   },
+   {
+    "color": "#f4dc34",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#046c34",
+    "tinta": false
+   }
+  ]
+ },
+ "nations-league": {
+  "modo": "silueta",
+  "hueco": [
+   "#ffffff"
+  ]
+ },
+ "mundial-clubes": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#040404",
+    "tinta": true
+   }
+  ]
+ },
+ "fa-cup": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#d41c24",
+    "tinta": false
+   },
+   {
+    "color": "#e40414",
+    "tinta": true
+   },
+   {
+    "color": "#b41c24",
+    "tinta": true
+   }
+  ]
+ },
+ "f1": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#dc1404",
+    "tinta": true
+   }
+  ]
+ },
+ "motogp": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#040404",
+    "tinta": true
+   }
+  ]
+ },
+ "acb": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#046cbc",
+    "tinta": true
+   },
+   {
+    "color": "#141404",
+    "tinta": true
+   },
+   {
+    "color": "#ec540c",
+    "tinta": true
+   },
+   {
+    "color": "#b43c0c",
+    "tinta": true
+   },
+   {
+    "color": "#4c443c",
+    "tinta": true
+   }
+  ]
+ },
+ "euroliga": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#141c24",
+    "tinta": true
+   },
+   {
+    "color": "#fc5404",
+    "tinta": true
+   }
+  ]
+ },
+ "nba": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#14448c",
+    "tinta": false
+   },
+   {
+    "color": "#cc0c2c",
+    "tinta": false
+   }
+  ]
+ },
+ "atp": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#04044c",
+    "tinta": true
+   }
+  ]
+ },
+ "wta": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#2c0444",
+    "tinta": true
+   }
+  ]
+ },
+ "roland-garros": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#044c2c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#d45424",
+    "tinta": false
+   }
+  ]
+ },
+ "wimbledon": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#5c3c84",
+    "tinta": false
+   },
+   {
+    "color": "#04744c",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "us-open": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcd404",
+    "tinta": true
+   },
+   {
+    "color": "#042c8c",
+    "tinta": true
+   }
+  ]
+ },
+ "open-australia": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#1c94d4",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   }
+  ]
+ },
+ "ufc": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#d40c0c",
+    "tinta": true
+   }
+  ]
+ },
+ "pga": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#043c6c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#e4040c",
+    "tinta": true
+   }
+  ]
+ },
+ "nfl": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#04346c",
+    "tinta": false
+   },
+   {
+    "color": "#d40c0c",
+    "tinta": false
+   }
+  ]
+ },
+ "nhl": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#241c1c",
+    "tinta": true
+   },
+   {
+    "color": "#e4e4e4",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#949c9c",
+    "tinta": true
+   },
+   {
+    "color": "#cccccc",
+    "tinta": true
+   },
+   {
+    "color": "#acb4b4",
+    "tinta": true
+   }
+  ]
+ },
+ "mlb": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#041c44",
+    "tinta": false
+   },
+   {
+    "color": "#bc0c3c",
+    "tinta": false
+   }
+  ]
+ },
+ "ehf-champions": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#14142c",
+    "tinta": true
+   },
+   {
+    "color": "#bcac54",
+    "tinta": true
+   },
+   {
+    "color": "#8c743c",
+    "tinta": true
+   },
+   {
+    "color": "#d4c45c",
+    "tinta": true
+   },
+   {
+    "color": "#a48c44",
+    "tinta": true
+   }
+  ]
+ },
+ "tour-de-francia": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#fcec04",
+    "tinta": true
+   }
+  ]
+ },
+ "vuelta": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#e42414",
+    "tinta": true
+   }
+  ]
+ },
+ "giro": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#fc2c6c",
+    "tinta": true
+   }
+  ]
+ },
+ "copa-davis": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#249474",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
  }
 }
