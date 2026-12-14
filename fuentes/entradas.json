@@ -1,0 +1,274 @@
+[
+ {
+  "id": "dazn-1",
+  "tipo": "canal",
+  "nombre": "DAZN 1",
+  "pais": "es",
+  "alias": [
+   "DAZN 1",
+   "DAZN1"
+  ],
+  "color": "dazn-1.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:DAZN_1_Logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "la-1",
+  "tipo": "canal",
+  "nombre": "La 1",
+  "pais": "es",
+  "alias": [
+   "LA 1",
+   "LA1",
+   "TVE 1",
+   "TVE1"
+  ],
+  "color": "la-1.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Logo_La_1.svg",
+   "licencia": "Public domain"
+  },
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#ffffff"
+   ],
+   "tolerancia": 90
+  },
+  "escala": 1.3
+ },
+ {
+  "id": "telecinco",
+  "tipo": "canal",
+  "nombre": "Telecinco",
+  "pais": "es",
+  "alias": [
+   "TELECINCO",
+   "T5"
+  ],
+  "color": "telecinco.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Telecinco_2024_Logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "antena-3",
+  "tipo": "canal",
+  "nombre": "Antena 3",
+  "pais": "es",
+  "alias": [
+   "ANTENA 3",
+   "A3"
+  ],
+  "color": "antena-3.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Antena_3_(2017).svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "la-sexta",
+  "tipo": "canal",
+  "nombre": "laSexta",
+  "pais": "es",
+  "alias": [
+   "LA SEXTA",
+   "LASEXTA",
+   "LA 6"
+  ],
+  "color": "la-sexta.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:LaSexta_2024_Logo.svg",
+   "licencia": "Public domain"
+  },
+  "negativo_desde": {
+   "#0a001e": "#ffffff"
+  }
+ },
+ {
+  "id": "movistar-plus",
+  "tipo": "canal",
+  "nombre": "Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "MOVISTAR PLUS+",
+   "MOVISTAR+",
+   "M+",
+   "#0"
+  ],
+  "color": "movistar-plus.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Movistar_Plus%2B_2022_logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "laliga-tv-m",
+  "tipo": "canal",
+  "nombre": "LaLiga TV por M+",
+  "pais": "es",
+  "alias": [
+   "LALIGA TV POR M+",
+   "M+ LALIGA TV",
+   "MOVISTAR LALIGA",
+   "LALIGA POR M+"
+  ],
+  "color": "laliga-tv-m.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:LaLigaTV_por_Movistar_Plus%2B_2023_Logo.svg",
+   "licencia": "Public domain"
+  },
+  "negativo_desde": {
+   "#010101": "#ffffff"
+  }
+ },
+ {
+  "id": "eurosport-1",
+  "tipo": "canal",
+  "nombre": "Eurosport 1",
+  "pais": "es",
+  "alias": [
+   "EUROSPORT 1",
+   "EUROSPORT1"
+  ],
+  "color": "eurosport-1.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Eurosport_1_Logo_2015.svg",
+   "licencia": "Public domain"
+  },
+  "negativo_desde": {
+   "#141b4d": "#ffffff"
+  }
+ },
+ {
+  "id": "tdp",
+  "tipo": "canal",
+  "nombre": "Teledeporte",
+  "pais": "es",
+  "alias": [
+   "TELEDEPORTE",
+   "TDP"
+  ],
+  "color": "tdp.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:TDP_2026.svg",
+   "licencia": "Public domain"
+  },
+  "escala": 0.85
+ },
+ {
+  "id": "laliga",
+  "tipo": "competicion",
+  "nombre": "LaLiga EA Sports",
+  "pais": "es",
+  "alias": [
+   "LALIGA",
+   "LA LIGA",
+   "PRIMERA DIVISION"
+  ],
+  "color": "laliga.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:LaLiga_EA_Sports_2023_Vertical_Logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "champions",
+  "tipo": "competicion",
+  "nombre": "Liga de Campeones",
+  "pais": "es",
+  "alias": [
+   "CHAMPIONS LEAGUE",
+   "UEFA CHAMPIONS LEAGUE",
+   "LIGA DE CAMPEONES"
+  ],
+  "color": "champions.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:UEFA_Champions_League_logo_no_text.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "real-madrid",
+  "tipo": "escudo",
+  "nombre": "Real Madrid",
+  "pais": "es",
+  "alias": [
+   "REAL MADRID",
+   "R. MADRID",
+   "REAL MADRID CF"
+  ],
+  "color": "real-madrid.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Real_Madrid_CF.svg",
+   "licencia": "Fair use"
+  }
+ },
+ {
+  "id": "barcelona",
+  "tipo": "escudo",
+  "nombre": "FC Barcelona",
+  "pais": "es",
+  "alias": [
+   "BARCELONA",
+   "FC BARCELONA",
+   "BARÇA",
+   "FCB"
+  ],
+  "color": "barcelona.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:FC_Barcelona_(crest).svg",
+   "licencia": "PD"
+  }
+ },
+ {
+  "id": "atletico-madrid",
+  "tipo": "escudo",
+  "nombre": "Atlético de Madrid",
+  "pais": "es",
+  "alias": [
+   "ATLETICO MADRID",
+   "ATLÉTICO DE MADRID",
+   "AT. MADRID"
+  ],
+  "color": "atletico-madrid.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Atletico_Madrid_Logo_2024.svg",
+   "licencia": "Fair use"
+  }
+ },
+ {
+  "id": "getafe",
+  "tipo": "escudo",
+  "nombre": "Getafe",
+  "pais": "es",
+  "alias": [
+   "GETAFE",
+   "GETAFE CF"
+  ],
+  "color": "getafe.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Getafe_logo.svg",
+   "licencia": "Fair use"
+  }
+ },
+ {
+  "id": "leganes",
+  "tipo": "escudo",
+  "nombre": "Leganés",
+  "pais": "es",
+  "alias": [
+   "LEGANES",
+   "LEGANÉS",
+   "CD LEGANES"
+  ],
+  "color": "leganes.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Club_Deportivo_Legan%C3%A9s_logo.svg",
+   "licencia": "Fair use"
+  }
+ }
+]

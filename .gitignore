@@ -1,0 +1,4 @@
+.venv/
+build/
+revision/dist
+__pycache__/

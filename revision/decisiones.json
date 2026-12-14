@@ -1,0 +1,327 @@
+{
+ "dazn-1": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#0c141c",
+    "tinta": true
+   }
+  ]
+ },
+ "la-1": {
+  "modo": "silueta",
+  "hueco": [
+   "#ffffff"
+  ]
+ },
+ "telecinco": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#243c8c",
+    "tinta": true
+   }
+  ]
+ },
+ "antena-3": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fc742c",
+    "tinta": true
+   }
+  ]
+ },
+ "la-sexta": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#0cd47c",
+    "tinta": true
+   },
+   {
+    "color": "#0c041c",
+    "tinta": true
+   }
+  ]
+ },
+ "movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#040404",
+    "tinta": true
+   }
+  ]
+ },
+ "laliga-tv-m": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#1cc43c",
+    "tinta": true
+   },
+   {
+    "color": "#040404",
+    "tinta": true
+   }
+  ]
+ },
+ "eurosport-1": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#141c4c",
+    "tinta": true
+   },
+   {
+    "color": "#d40434",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   }
+  ]
+ },
+ "tdp": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fc7c04",
+    "tinta": true
+   }
+  ]
+ },
+ "laliga": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fc4c44",
+    "tinta": true
+   }
+  ]
+ },
+ "champions": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#34346c",
+    "tinta": true
+   }
+  ]
+ },
+ "real-madrid": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcbc04",
+    "tinta": true
+   },
+   {
+    "color": "#044c94",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#e42444",
+    "tinta": false
+   }
+  ]
+ },
+ "barcelona": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#ecbc04",
+    "tinta": false
+   },
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#dc0434",
+    "tinta": false
+   },
+   {
+    "color": "#044c9c",
+    "tinta": false
+   },
+   {
+    "color": "#a40444",
+    "tinta": false
+   },
+   {
+    "color": "#fcec04",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   }
+  ]
+ },
+ "atletico-madrid": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#2c2c6c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#ec141c",
+    "tinta": false
+   },
+   {
+    "color": "#046c3c",
+    "tinta": true
+   },
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#7c4c3c",
+    "tinta": false
+   }
+  ]
+ },
+ "getafe": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#5cac44",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#ec3c34",
+    "tinta": true
+   },
+   {
+    "color": "#fcf404",
+    "tinta": false
+   },
+   {
+    "color": "#047cbc",
+    "tinta": true
+   },
+   {
+    "color": "#044c94",
+    "tinta": true
+   },
+   {
+    "color": "#d4d4d4",
+    "tinta": true
+   },
+   {
+    "color": "#bcbcbc",
+    "tinta": true
+   },
+   {
+    "color": "#0494d4",
+    "tinta": true
+   },
+   {
+    "color": "#e4e4ec",
+    "tinta": true
+   },
+   {
+    "color": "#1c241c",
+    "tinta": false
+   },
+   {
+    "color": "#aca4ac",
+    "tinta": true
+   },
+   {
+    "color": "#5c6464",
+    "tinta": true
+   },
+   {
+    "color": "#243c8c",
+    "tinta": true
+   },
+   {
+    "color": "#e41c24",
+    "tinta": false
+   }
+  ]
+ },
+ "leganes": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#cc9c04",
+    "tinta": true
+   },
+   {
+    "color": "#0c1c6c",
+    "tinta": false
+   },
+   {
+    "color": "#246c1c",
+    "tinta": false
+   },
+   {
+    "color": "#1c4c0c",
+    "tinta": true
+   },
+   {
+    "color": "#34942c",
+    "tinta": false
+   },
+   {
+    "color": "#e4c444",
+    "tinta": true
+   },
+   {
+    "color": "#7c5c0c",
+    "tinta": false
+   },
+   {
+    "color": "#3c3404",
+    "tinta": false
+   },
+   {
+    "color": "#dcdcdc",
+    "tinta": true
+   },
+   {
+    "color": "#245c9c",
+    "tinta": true
+   },
+   {
+    "color": "#04144c",
+    "tinta": false
+   },
+   {
+    "color": "#a47404",
+    "tinta": false
+   },
+   {
+    "color": "#04ac34",
+    "tinta": true
+   },
+   {
+    "color": "#f40404",
+    "tinta": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,350 @@
+{
+ "formato": 1,
+ "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@main/dist/",
+ "tipos": {
+  "canal": {
+   "carpeta": "canales",
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  "escudo": {
+   "carpeta": "escudos",
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  "competicion": {
+   "carpeta": "competiciones",
+   "lienzo": [
+    384,
+    384
+   ]
+  }
+ },
+ "entradas": [
+  {
+   "id": "dazn-1",
+   "tipo": "canal",
+   "nombre": "DAZN 1",
+   "pais": "es",
+   "alias": [
+    "DAZN 1",
+    "DAZN1"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "la-1",
+   "tipo": "canal",
+   "nombre": "La 1",
+   "pais": "es",
+   "alias": [
+    "LA 1",
+    "LA1",
+    "TVE 1",
+    "TVE1"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "telecinco",
+   "tipo": "canal",
+   "nombre": "Telecinco",
+   "pais": "es",
+   "alias": [
+    "TELECINCO",
+    "T5"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "antena-3",
+   "tipo": "canal",
+   "nombre": "Antena 3",
+   "pais": "es",
+   "alias": [
+    "ANTENA 3",
+    "A3"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "la-sexta",
+   "tipo": "canal",
+   "nombre": "laSexta",
+   "pais": "es",
+   "alias": [
+    "LA SEXTA",
+    "LASEXTA",
+    "LA 6"
+   ],
+   "estilos": [
+    "color",
+    "negativo",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "movistar-plus",
+   "tipo": "canal",
+   "nombre": "Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "MOVISTAR PLUS+",
+    "MOVISTAR+",
+    "M+",
+    "#0"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "laliga-tv-m",
+   "tipo": "canal",
+   "nombre": "LaLiga TV por M+",
+   "pais": "es",
+   "alias": [
+    "LALIGA TV POR M+",
+    "M+ LALIGA TV",
+    "MOVISTAR LALIGA",
+    "LALIGA POR M+"
+   ],
+   "estilos": [
+    "color",
+    "negativo",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "eurosport-1",
+   "tipo": "canal",
+   "nombre": "Eurosport 1",
+   "pais": "es",
+   "alias": [
+    "EUROSPORT 1",
+    "EUROSPORT1"
+   ],
+   "estilos": [
+    "color",
+    "negativo",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "tdp",
+   "tipo": "canal",
+   "nombre": "Teledeporte",
+   "pais": "es",
+   "alias": [
+    "TELEDEPORTE",
+    "TDP"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "laliga",
+   "tipo": "competicion",
+   "nombre": "LaLiga EA Sports",
+   "pais": "es",
+   "alias": [
+    "LALIGA",
+    "LA LIGA",
+    "PRIMERA DIVISION"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "champions",
+   "tipo": "competicion",
+   "nombre": "Liga de Campeones",
+   "pais": "es",
+   "alias": [
+    "CHAMPIONS LEAGUE",
+    "UEFA CHAMPIONS LEAGUE",
+    "LIGA DE CAMPEONES"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "real-madrid",
+   "tipo": "escudo",
+   "nombre": "Real Madrid",
+   "pais": "es",
+   "alias": [
+    "REAL MADRID",
+    "R. MADRID",
+    "REAL MADRID CF"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "barcelona",
+   "tipo": "escudo",
+   "nombre": "FC Barcelona",
+   "pais": "es",
+   "alias": [
+    "BARCELONA",
+    "FC BARCELONA",
+    "BARÇA",
+    "FCB"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "atletico-madrid",
+   "tipo": "escudo",
+   "nombre": "Atlético de Madrid",
+   "pais": "es",
+   "alias": [
+    "ATLETICO MADRID",
+    "ATLÉTICO DE MADRID",
+    "AT. MADRID"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "getafe",
+   "tipo": "escudo",
+   "nombre": "Getafe",
+   "pais": "es",
+   "alias": [
+    "GETAFE",
+    "GETAFE CF"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "leganes",
+   "tipo": "escudo",
+   "nombre": "Leganés",
+   "pais": "es",
+   "alias": [
+    "LEGANES",
+    "LEGANÉS",
+    "CD LEGANES"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  }
+ ]
+}
