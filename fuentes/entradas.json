@@ -1,5 +1,754 @@
 [
  {
+  "id": "24h",
+  "tipo": "canal",
+  "nombre": "24 Horas",
+  "pais": "es",
+  "alias": [
+   "24 HORAS"
+  ],
+  "color": "png/24h.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/24h-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "3-24",
+  "tipo": "canal",
+  "nombre": "3/24",
+  "pais": "es",
+  "alias": [
+   "3/24"
+  ],
+  "color": "png/3-24.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/3-24-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "7-television-region-de-murcia",
+  "tipo": "canal",
+  "nombre": "7 Región de Murcia",
+  "pais": "es",
+  "alias": [
+   "7 REGIÓN DE MURCIA"
+  ],
+  "color": "png/7-television-region-de-murcia.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/7-television-region-de-murcia-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "8tv",
+  "tipo": "canal",
+  "nombre": "8tv",
+  "pais": "es",
+  "alias": [
+   "8TV"
+  ],
+  "color": "png/8tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/8tv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "a-punt",
+  "tipo": "canal",
+  "nombre": "À Punt",
+  "pais": "es",
+  "alias": [
+   "À PUNT"
+  ],
+  "color": "png/a-punt.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/a-punt-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "accion-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Acción por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "ACCIÓN POR MOVISTAR PLUS+",
+   "ACCIÓN POR M+",
+   "M+ ACCIÓN",
+   "MOVISTAR ACCIÓN",
+   "MOVISTAR+ ACCIÓN"
+  ],
+  "color": "png/accion-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/accion-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "all-flamenco-4k",
+  "tipo": "canal",
+  "nombre": "All Flamenco",
+  "pais": "es",
+  "alias": [
+   "ALL FLAMENCO"
+  ],
+  "color": "png/all-flamenco-4k.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/all-flamenco-4k-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "amc-break",
+  "tipo": "canal",
+  "nombre": "AMC Break",
+  "pais": "es",
+  "alias": [
+   "AMC BREAK"
+  ],
+  "color": "png/amc-break.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/amc-break-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "amc-crime",
+  "tipo": "canal",
+  "nombre": "AMC Crime",
+  "pais": "es",
+  "alias": [
+   "AMC CRIME"
+  ],
+  "color": "png/amc-crime.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/amc-crime-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "amc",
+  "tipo": "canal",
+  "nombre": "AMC",
+  "pais": "es",
+  "alias": [
+   "AMC"
+  ],
+  "color": "png/amc.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/amc-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "amc-selekt",
+  "tipo": "canal",
+  "nombre": "AMC Selekt",
+  "pais": "es",
+  "alias": [
+   "AMC SELEKT"
+  ],
+  "color": "png/amc-selekt.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/amc-selekt-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "andalucia-tv",
+  "tipo": "canal",
+  "nombre": "Andalucía TV",
+  "pais": "es",
+  "alias": [
+   "ANDALUCÍA TV"
+  ],
+  "color": "png/andalucia-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/andalucia-tv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "antena-3",
+  "tipo": "canal",
+  "nombre": "Antena 3",
+  "pais": "es",
+  "alias": [
+   "ANTENA 3",
+   "A3"
+  ],
+  "color": "svg/antena-3.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Antena_3_(2017).svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "aragon-tv",
+  "tipo": "canal",
+  "nombre": "Aragón TV",
+  "pais": "es",
+  "alias": [
+   "ARAGÓN TV"
+  ],
+  "color": "png/aragon-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/aragon-tv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "atreseries",
+  "tipo": "canal",
+  "nombre": "Atreseries",
+  "pais": "es",
+  "alias": [
+   "ATRESERIES"
+  ],
+  "color": "png/atreseries.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/atreseries-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "axn",
+  "tipo": "canal",
+  "nombre": "AXN",
+  "pais": "es",
+  "alias": [
+   "AXN"
+  ],
+  "color": "png/axn.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/axn-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "axn-movies",
+  "tipo": "canal",
+  "nombre": "AXN Movies",
+  "pais": "es",
+  "alias": [
+   "AXN MOVIES"
+  ],
+  "color": "png/axn-movies.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/axn-movies-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "axn-white",
+  "tipo": "canal",
+  "nombre": "AXN White",
+  "pais": "es",
+  "alias": [
+   "AXN WHITE"
+  ],
+  "color": "png/axn-white.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/axn-white-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "baby-tv",
+  "tipo": "canal",
+  "nombre": "BabyTV",
+  "pais": "es",
+  "alias": [
+   "BABYTV"
+  ],
+  "color": "png/baby-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/baby-tv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "barca-tv",
+  "tipo": "canal",
+  "nombre": "Barça TV",
+  "pais": "es",
+  "alias": [
+   "BARÇA TV"
+  ],
+  "color": "png/barca-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/barca-tv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "be-mad-tv",
+  "tipo": "canal",
+  "nombre": "Be Mad",
+  "pais": "es",
+  "alias": [
+   "BE MAD"
+  ],
+  "color": "png/be-mad-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/be-mad-tv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "beteve",
+  "tipo": "canal",
+  "nombre": "betevé",
+  "pais": "es",
+  "alias": [
+   "BETEVÉ"
+  ],
+  "color": "png/beteve.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/beteve-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "betis-tv",
+  "tipo": "canal",
+  "nombre": "Betis TV",
+  "pais": "es",
+  "alias": [
+   "BETIS TV"
+  ],
+  "color": "png/betis-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/betis-tv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "blaze",
+  "tipo": "canal",
+  "nombre": "Blaze",
+  "pais": "es",
+  "alias": [
+   "BLAZE"
+  ],
+  "color": "png/blaze.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/blaze-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "boing",
+  "tipo": "canal",
+  "nombre": "Boing",
+  "pais": "es",
+  "alias": [
+   "BOING"
+  ],
+  "color": "png/boing.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/boing-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "bom-cine",
+  "tipo": "canal",
+  "nombre": "Bom Cine",
+  "pais": "es",
+  "alias": [
+   "BOM CINE"
+  ],
+  "color": "png/bom-cine.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/bom-cine-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "calle-13",
+  "tipo": "canal",
+  "nombre": "Calle 13",
+  "pais": "es",
+  "alias": [
+   "CALLE 13"
+  ],
+  "color": "png/calle-13.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/calle-13-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "canal-11-la-palma",
+  "tipo": "canal",
+  "nombre": "Canal 11 La Palma",
+  "pais": "es",
+  "alias": [
+   "CANAL 11 LA PALMA"
+  ],
+  "color": "png/canal-11-la-palma.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/canal-11-la-palma-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "canal-4-tenerife",
+  "tipo": "canal",
+  "nombre": "Canal 4 Tenerife",
+  "pais": "es",
+  "alias": [
+   "CANAL 4 TENERIFE"
+  ],
+  "color": "png/canal-4-tenerife.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/canal-4-tenerife-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "canal-cocina",
+  "tipo": "canal",
+  "nombre": "Canal Cocina",
+  "pais": "es",
+  "alias": [
+   "CANAL COCINA"
+  ],
+  "color": "png/canal-cocina.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/canal-cocina-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "canal-extremadura",
+  "tipo": "canal",
+  "nombre": "Canal Extremadura",
+  "pais": "es",
+  "alias": [
+   "CANAL EXTREMADURA"
+  ],
+  "color": "png/canal-extremadura.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/canal-extremadura-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "canal-futbol-replay",
+  "tipo": "canal",
+  "nombre": "Canal Fútbol Replay",
+  "pais": "es",
+  "alias": [
+   "CANAL FÚTBOL REPLAY"
+  ],
+  "color": "png/canal-futbol-replay.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/canal-futbol-replay-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "canal-galeria",
+  "tipo": "canal",
+  "nombre": "Canal Galería",
+  "pais": "es",
+  "alias": [
+   "CANAL GALERÍA"
+  ],
+  "color": "png/canal-galeria.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/canal-galeria-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "canal-hollywood",
+  "tipo": "canal",
+  "nombre": "Canal Hollywood",
+  "pais": "es",
+  "alias": [
+   "CANAL HOLLYWOOD"
+  ],
+  "color": "png/canal-hollywood.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/canal-hollywood-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "canal-panda",
+  "tipo": "canal",
+  "nombre": "Canal Panda",
+  "pais": "es",
+  "alias": [
+   "CANAL PANDA"
+  ],
+  "color": "png/canal-panda.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/canal-panda-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "canal-sur-1",
+  "tipo": "canal",
+  "nombre": "Canal Sur",
+  "pais": "es",
+  "alias": [
+   "CANAL SUR"
+  ],
+  "color": "png/canal-sur-1.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/canal-sur-1-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "canal-sur-2",
+  "tipo": "canal",
+  "nombre": "Canal Sur 2",
+  "pais": "es",
+  "alias": [
+   "CANAL SUR 2"
+  ],
+  "color": "png/canal-sur-2.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/canal-sur-2-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "canal-sur-andalucia",
+  "tipo": "canal",
+  "nombre": "Canal Sur Andalucía",
+  "pais": "es",
+  "alias": [
+   "CANAL SUR ANDALUCÍA"
+  ],
+  "color": "png/canal-sur-andalucia.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/canal-sur-andalucia-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "castilla-de-mancha",
+  "tipo": "canal",
+  "nombre": "CMM TV",
+  "pais": "es",
+  "alias": [
+   "CMM TV"
+  ],
+  "color": "png/castilla-de-mancha.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/castilla-de-mancha-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "caza-y-pesca",
+  "tipo": "canal",
+  "nombre": "Caza y Pesca",
+  "pais": "es",
+  "alias": [
+   "CAZA Y PESCA"
+  ],
+  "color": "png/caza-y-pesca.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/caza-y-pesca-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "cazavision",
+  "tipo": "canal",
+  "nombre": "Cazavisión",
+  "pais": "es",
+  "alias": [
+   "CAZAVISIÓN"
+  ],
+  "color": "png/cazavision.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/cazavision-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "cero",
+  "tipo": "canal",
+  "nombre": "#0",
+  "pais": "es",
+  "alias": [
+   "#0"
+  ],
+  "color": "png/cero.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/cero-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "cgtn-espanol",
+  "tipo": "canal",
+  "nombre": "CGTN Español",
+  "pais": "es",
+  "alias": [
+   "CGTN ESPAÑOL"
+  ],
+  "color": "png/cgtn-espanol.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/cgtn-espanol-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "cine-espanol-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Cine Español por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "CINE ESPAÑOL POR MOVISTAR PLUS+",
+   "CINE ESPAÑOL POR M+",
+   "M+ CINE ESPAÑOL",
+   "MOVISTAR CINE ESPAÑOL",
+   "MOVISTAR+ CINE ESPAÑOL"
+  ],
+  "color": "png/cine-espanol-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/cine-espanol-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "cine-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Cine por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "CINE POR MOVISTAR PLUS+",
+   "CINE POR M+",
+   "M+ CINE",
+   "MOVISTAR CINE",
+   "MOVISTAR+ CINE"
+  ],
+  "color": "png/cine-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/cine-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "clan",
+  "tipo": "canal",
+  "nombre": "Clan",
+  "pais": "es",
+  "alias": [
+   "CLAN"
+  ],
+  "color": "png/clan.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/clan-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "clasicos-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Clásicos por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "CLÁSICOS POR MOVISTAR PLUS+",
+   "CLÁSICOS POR M+",
+   "M+ CLÁSICOS",
+   "MOVISTAR CLÁSICOS",
+   "MOVISTAR+ CLÁSICOS"
+  ],
+  "color": "png/clasicos-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/clasicos-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "comedia-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Comedia por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "COMEDIA POR MOVISTAR PLUS+",
+   "COMEDIA POR M+",
+   "M+ COMEDIA",
+   "MOVISTAR COMEDIA",
+   "MOVISTAR+ COMEDIA"
+  ],
+  "color": "png/comedia-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/comedia-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "comedy-central",
+  "tipo": "canal",
+  "nombre": "Comedy Central",
+  "pais": "es",
+  "alias": [
+   "COMEDY CENTRAL"
+  ],
+  "color": "png/comedy-central.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/comedy-central-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "cosmo",
+  "tipo": "canal",
+  "nombre": "Cosmo",
+  "pais": "es",
+  "alias": [
+   "COSMO"
+  ],
+  "color": "png/cosmo.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/cosmo-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "cuatro",
+  "tipo": "canal",
+  "nombre": "Cuatro",
+  "pais": "es",
+  "alias": [
+   "CUATRO"
+  ],
+  "color": "png/cuatro.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/cuatro-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "dark",
+  "tipo": "canal",
+  "nombre": "Dark",
+  "pais": "es",
+  "alias": [
+   "DARK"
+  ],
+  "color": "png/dark.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/dark-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
   "id": "dazn-1",
   "tipo": "canal",
   "nombre": "DAZN 1",
@@ -8,14 +757,2550 @@
    "DAZN 1",
    "DAZN1"
   ],
-  "color": "dazn-1.svg",
+  "color": "svg/dazn-1.svg",
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:DAZN_1_Logo.svg",
    "licencia": "Public domain"
   }
  },
  {
-  "id": "la-1",
+  "id": "dazn-2",
+  "tipo": "canal",
+  "nombre": "DAZN 2",
+  "pais": "es",
+  "alias": [
+   "DAZN 2"
+  ],
+  "color": "png/dazn-2.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/dazn-2-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "dazn-3",
+  "tipo": "canal",
+  "nombre": "DAZN 3",
+  "pais": "es",
+  "alias": [
+   "DAZN 3"
+  ],
+  "color": "png/dazn-3.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/dazn-3-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "dazn-4",
+  "tipo": "canal",
+  "nombre": "DAZN 4",
+  "pais": "es",
+  "alias": [
+   "DAZN 4"
+  ],
+  "color": "png/dazn-4.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/dazn-4-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "dazn",
+  "tipo": "canal",
+  "nombre": "DAZN",
+  "pais": "es",
+  "alias": [
+   "DAZN"
+  ],
+  "color": "png/dazn.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/dazn-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "dazn-f1",
+  "tipo": "canal",
+  "nombre": "DAZN F1",
+  "pais": "es",
+  "alias": [
+   "DAZN F1"
+  ],
+  "color": "png/dazn-f1.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/dazn-f1-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "dazn-laliga-2",
+  "tipo": "canal",
+  "nombre": "DAZN LaLiga 2",
+  "pais": "es",
+  "alias": [
+   "DAZN LALIGA 2"
+  ],
+  "color": "png/dazn-laliga-2.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/dazn-laliga-2-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "dazn-laliga-3",
+  "tipo": "canal",
+  "nombre": "DAZN LaLiga 3",
+  "pais": "es",
+  "alias": [
+   "DAZN LALIGA 3"
+  ],
+  "color": "png/dazn-laliga-3.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/dazn-laliga-3-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "dazn-laliga-4",
+  "tipo": "canal",
+  "nombre": "DAZN LaLiga 4",
+  "pais": "es",
+  "alias": [
+   "DAZN LALIGA 4"
+  ],
+  "color": "png/dazn-laliga-4.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/dazn-laliga-4-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "dazn-laliga-5",
+  "tipo": "canal",
+  "nombre": "DAZN LaLiga 5",
+  "pais": "es",
+  "alias": [
+   "DAZN LALIGA 5"
+  ],
+  "color": "png/dazn-laliga-5.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/dazn-laliga-5-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "dazn-laliga",
+  "tipo": "canal",
+  "nombre": "DAZN LaLiga",
+  "pais": "es",
+  "alias": [
+   "DAZN LALIGA"
+  ],
+  "color": "png/dazn-laliga.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/dazn-laliga-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "decasa",
+  "tipo": "canal",
+  "nombre": "Decasa",
+  "pais": "es",
+  "alias": [
+   "DECASA"
+  ],
+  "color": "png/decasa.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/decasa-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "deportes-2-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Deportes 2 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "DEPORTES 2 POR MOVISTAR PLUS+",
+   "DEPORTES 2 POR M+",
+   "M+ DEPORTES 2",
+   "MOVISTAR DEPORTES 2",
+   "MOVISTAR+ DEPORTES 2"
+  ],
+  "color": "png/deportes-2-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/deportes-2-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "deportes-3-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Deportes 3 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "DEPORTES 3 POR MOVISTAR PLUS+",
+   "DEPORTES 3 POR M+",
+   "M+ DEPORTES 3",
+   "MOVISTAR DEPORTES 3",
+   "MOVISTAR+ DEPORTES 3"
+  ],
+  "color": "png/deportes-3-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/deportes-3-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "deportes-4-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Deportes 4 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "DEPORTES 4 POR MOVISTAR PLUS+",
+   "DEPORTES 4 POR M+",
+   "M+ DEPORTES 4",
+   "MOVISTAR DEPORTES 4",
+   "MOVISTAR+ DEPORTES 4"
+  ],
+  "color": "png/deportes-4-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/deportes-4-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "deportes-5-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Deportes 5 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "DEPORTES 5 POR MOVISTAR PLUS+",
+   "DEPORTES 5 POR M+",
+   "M+ DEPORTES 5",
+   "MOVISTAR DEPORTES 5",
+   "MOVISTAR+ DEPORTES 5"
+  ],
+  "color": "png/deportes-5-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/deportes-5-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "deportes-6-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Deportes 6 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "DEPORTES 6 POR MOVISTAR PLUS+",
+   "DEPORTES 6 POR M+",
+   "M+ DEPORTES 6",
+   "MOVISTAR DEPORTES 6",
+   "MOVISTAR+ DEPORTES 6"
+  ],
+  "color": "png/deportes-6-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/deportes-6-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "deportes-7-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Deportes 7 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "DEPORTES 7 POR MOVISTAR PLUS+",
+   "DEPORTES 7 POR M+",
+   "M+ DEPORTES 7",
+   "MOVISTAR DEPORTES 7",
+   "MOVISTAR+ DEPORTES 7"
+  ],
+  "color": "png/deportes-7-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/deportes-7-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "deportes-8-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Deportes 8 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "DEPORTES 8 POR MOVISTAR PLUS+",
+   "DEPORTES 8 POR M+",
+   "M+ DEPORTES 8",
+   "MOVISTAR DEPORTES 8",
+   "MOVISTAR+ DEPORTES 8"
+  ],
+  "color": "png/deportes-8-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/deportes-8-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "deportes-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Deportes por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "DEPORTES POR MOVISTAR PLUS+",
+   "DEPORTES POR M+",
+   "M+ DEPORTES",
+   "MOVISTAR DEPORTES",
+   "MOVISTAR+ DEPORTES"
+  ],
+  "color": "png/deportes-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/deportes-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "discovery-channel",
+  "tipo": "canal",
+  "nombre": "Discovery Channel",
+  "pais": "es",
+  "alias": [
+   "DISCOVERY CHANNEL"
+  ],
+  "color": "png/discovery-channel.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/discovery-channel-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "disney-channel",
+  "tipo": "canal",
+  "nombre": "Disney Channel",
+  "pais": "es",
+  "alias": [
+   "DISNEY CHANNEL"
+  ],
+  "color": "png/disney-channel.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/disney-channel-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "disney-jr",
+  "tipo": "canal",
+  "nombre": "Disney Junior",
+  "pais": "es",
+  "alias": [
+   "DISNEY JUNIOR"
+  ],
+  "color": "png/disney-jr.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/disney-jr-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "divinity",
+  "tipo": "canal",
+  "nombre": "Divinity",
+  "pais": "es",
+  "alias": [
+   "DIVINITY"
+  ],
+  "color": "png/divinity.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/divinity-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "dkiss",
+  "tipo": "canal",
+  "nombre": "DKISS",
+  "pais": "es",
+  "alias": [
+   "DKISS"
+  ],
+  "color": "png/dkiss.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/dkiss-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "dmax",
+  "tipo": "canal",
+  "nombre": "DMAX",
+  "pais": "es",
+  "alias": [
+   "DMAX"
+  ],
+  "color": "png/dmax.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/dmax-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "documentales-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Documentales por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "DOCUMENTALES POR MOVISTAR PLUS+",
+   "DOCUMENTALES POR M+",
+   "M+ DOCUMENTALES",
+   "MOVISTAR DOCUMENTALES",
+   "MOVISTAR+ DOCUMENTALES"
+  ],
+  "color": "png/documentales-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/documentales-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "drama-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Drama por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "DRAMA POR MOVISTAR PLUS+",
+   "DRAMA POR M+",
+   "M+ DRAMA",
+   "MOVISTAR DRAMA",
+   "MOVISTAR+ DRAMA"
+  ],
+  "color": "png/drama-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/drama-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "dreamworks-channel",
+  "tipo": "canal",
+  "nombre": "DreamWorks",
+  "pais": "es",
+  "alias": [
+   "DREAMWORKS"
+  ],
+  "color": "png/dreamworks-channel.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/dreamworks-channel-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "el-33",
+  "tipo": "canal",
+  "nombre": "El 33",
+  "pais": "es",
+  "alias": [
+   "EL 33"
+  ],
+  "color": "png/el-33.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/el-33-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "el-toro-tv",
+  "tipo": "canal",
+  "nombre": "El Toro TV",
+  "pais": "es",
+  "alias": [
+   "EL TORO TV"
+  ],
+  "color": "png/el-toro-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/el-toro-tv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "ellas-vamos-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Ellas Vamos por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "ELLAS VAMOS POR MOVISTAR PLUS+",
+   "ELLAS VAMOS POR M+",
+   "M+ ELLAS VAMOS",
+   "MOVISTAR ELLAS VAMOS",
+   "MOVISTAR+ ELLAS VAMOS"
+  ],
+  "color": "png/ellas-vamos-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/ellas-vamos-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "energy",
+  "tipo": "canal",
+  "nombre": "Energy",
+  "pais": "es",
+  "alias": [
+   "ENERGY"
+  ],
+  "color": "png/energy.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/energy-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "escapa-tv",
+  "tipo": "canal",
+  "nombre": "Escapa TV",
+  "pais": "es",
+  "alias": [
+   "ESCAPA TV"
+  ],
+  "color": "png/escapa-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/escapa-tv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "esport-3",
+  "tipo": "canal",
+  "nombre": "Esport3",
+  "pais": "es",
+  "alias": [
+   "ESPORT3"
+  ],
+  "color": "png/esport-3.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/esport-3-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "etb-basque",
+  "tipo": "canal",
+  "nombre": "ETB Basque",
+  "pais": "es",
+  "alias": [
+   "ETB BASQUE"
+  ],
+  "color": "png/etb-basque.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/etb-basque-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "etb1",
+  "tipo": "canal",
+  "nombre": "ETB 1",
+  "pais": "es",
+  "alias": [
+   "ETB 1"
+  ],
+  "color": "png/etb1.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/etb1-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "etb2",
+  "tipo": "canal",
+  "nombre": "ETB 2",
+  "pais": "es",
+  "alias": [
+   "ETB 2"
+  ],
+  "color": "png/etb2.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/etb2-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "etb3",
+  "tipo": "canal",
+  "nombre": "ETB 3",
+  "pais": "es",
+  "alias": [
+   "ETB 3"
+  ],
+  "color": "png/etb3.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/etb3-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "etb4",
+  "tipo": "canal",
+  "nombre": "ETB 4",
+  "pais": "es",
+  "alias": [
+   "ETB 4"
+  ],
+  "color": "png/etb4.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/etb4-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "eurosport-1",
+  "tipo": "canal",
+  "nombre": "Eurosport 1",
+  "pais": "es",
+  "alias": [
+   "EUROSPORT 1",
+   "EUROSPORT1"
+  ],
+  "color": "svg/eurosport-1.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Eurosport_1_Logo_2015.svg",
+   "licencia": "Public domain"
+  },
+  "negativo_desde": {
+   "#141b4d": "#ffffff"
+  }
+ },
+ {
+  "id": "eurosport-2",
+  "tipo": "canal",
+  "nombre": "Eurosport 2",
+  "pais": "es",
+  "alias": [
+   "EUROSPORT 2"
+  ],
+  "color": "png/eurosport-2.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/eurosport-2-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "extreme-sports-channel",
+  "tipo": "canal",
+  "nombre": "Extreme Sports Channel",
+  "pais": "es",
+  "alias": [
+   "EXTREME SPORTS CHANNEL"
+  ],
+  "color": "png/extreme-sports-channel.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/extreme-sports-channel-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "fashion-tv",
+  "tipo": "canal",
+  "nombre": "Fashion TV",
+  "pais": "es",
+  "alias": [
+   "FASHION TV"
+  ],
+  "color": "png/fashion-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/fashion-tv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "fast-and-fun-box",
+  "tipo": "canal",
+  "nombre": "Fast&FunBox",
+  "pais": "es",
+  "alias": [
+   "FAST&FUNBOX"
+  ],
+  "color": "png/fast-and-fun-box.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/fast-and-fun-box-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "fdf",
+  "tipo": "canal",
+  "nombre": "FDF",
+  "pais": "es",
+  "alias": [
+   "FDF"
+  ],
+  "color": "png/fdf.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/fdf-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "fibracat-tv",
+  "tipo": "canal",
+  "nombre": "Fibracat TV",
+  "pais": "es",
+  "alias": [
+   "FIBRACAT TV"
+  ],
+  "color": "png/fibracat-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/fibracat-tv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "fibwi4",
+  "tipo": "canal",
+  "nombre": "Fibwi4",
+  "pais": "es",
+  "alias": [
+   "FIBWI4"
+  ],
+  "color": "png/fibwi4.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/fibwi4-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "fight-box",
+  "tipo": "canal",
+  "nombre": "FightBox",
+  "pais": "es",
+  "alias": [
+   "FIGHTBOX"
+  ],
+  "color": "png/fight-box.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/fight-box-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "fight-sports",
+  "tipo": "canal",
+  "nombre": "Fight Sports",
+  "pais": "es",
+  "alias": [
+   "FIGHT SPORTS"
+  ],
+  "color": "png/fight-sports.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/fight-sports-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "fox",
+  "tipo": "canal",
+  "nombre": "Fox",
+  "pais": "es",
+  "alias": [
+   "FOX"
+  ],
+  "color": "png/fox.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/fox-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "fox-life",
+  "tipo": "canal",
+  "nombre": "Fox Life",
+  "pais": "es",
+  "alias": [
+   "FOX LIFE"
+  ],
+  "color": "png/fox-life.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/fox-life-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "galicia-2",
+  "tipo": "canal",
+  "nombre": "TVG 2",
+  "pais": "es",
+  "alias": [
+   "TVG 2"
+  ],
+  "color": "png/galicia-2.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/galicia-2-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "galicia",
+  "tipo": "canal",
+  "nombre": "TVG",
+  "pais": "es",
+  "alias": [
+   "TVG"
+  ],
+  "color": "png/galicia.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/galicia-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "game-toon",
+  "tipo": "canal",
+  "nombre": "Gametoon",
+  "pais": "es",
+  "alias": [
+   "GAMETOON"
+  ],
+  "color": "png/game-toon.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/game-toon-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "garage-tv",
+  "tipo": "canal",
+  "nombre": "Garage TV",
+  "pais": "es",
+  "alias": [
+   "GARAGE TV"
+  ],
+  "color": "png/garage-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/garage-tv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "gol",
+  "tipo": "canal",
+  "nombre": "GOL",
+  "pais": "es",
+  "alias": [
+   "GOL"
+  ],
+  "color": "png/gol.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/gol-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "gol-play",
+  "tipo": "canal",
+  "nombre": "GOL PLAY",
+  "pais": "es",
+  "alias": [
+   "GOL PLAY"
+  ],
+  "color": "png/gol-play.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/gol-play-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "golf-2-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Golf 2 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "GOLF 2 POR MOVISTAR PLUS+",
+   "GOLF 2 POR M+",
+   "M+ GOLF 2",
+   "MOVISTAR GOLF 2",
+   "MOVISTAR+ GOLF 2"
+  ],
+  "color": "png/golf-2-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/golf-2-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "golf-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Golf por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "GOLF POR MOVISTAR PLUS+",
+   "GOLF POR M+",
+   "M+ GOLF",
+   "MOVISTAR GOLF",
+   "MOVISTAR+ GOLF"
+  ],
+  "color": "png/golf-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/golf-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "horse-tv",
+  "tipo": "canal",
+  "nombre": "Horse TV",
+  "pais": "es",
+  "alias": [
+   "HORSE TV"
+  ],
+  "color": "png/horse-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/horse-tv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "ib3",
+  "tipo": "canal",
+  "nombre": "IB3",
+  "pais": "es",
+  "alias": [
+   "IB3"
+  ],
+  "color": "png/ib3.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/ib3-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "iberalia-tv",
+  "tipo": "canal",
+  "nombre": "Iberalia TV",
+  "pais": "es",
+  "alias": [
+   "IBERALIA TV"
+  ],
+  "color": "png/iberalia-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/iberalia-tv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "indie-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Indie por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "INDIE POR MOVISTAR PLUS+",
+   "INDIE POR M+",
+   "M+ INDIE",
+   "MOVISTAR INDIE",
+   "MOVISTAR+ INDIE"
+  ],
+  "color": "png/indie-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/indie-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "inti",
+  "tipo": "canal",
+  "nombre": "Inti TV",
+  "pais": "es",
+  "alias": [
+   "INTI TV"
+  ],
+  "color": "png/inti.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/inti-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "la-ocho",
+  "tipo": "canal",
+  "nombre": "La Ocho",
+  "pais": "es",
+  "alias": [
+   "LA OCHO"
+  ],
+  "color": "png/la-ocho.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/la-ocho-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "la7",
+  "tipo": "canal",
+  "nombre": "La 7",
+  "pais": "es",
+  "alias": [
+   "LA 7"
+  ],
+  "color": "png/la7.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/la7-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "la8",
+  "tipo": "canal",
+  "nombre": "La 8",
+  "pais": "es",
+  "alias": [
+   "LA 8"
+  ],
+  "color": "png/la8.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/la8-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "laliga-tv-2-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "LaLiga TV 2 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "LALIGA TV 2 POR MOVISTAR PLUS+",
+   "LALIGA TV 2 POR M+",
+   "M+ LALIGA TV 2",
+   "MOVISTAR LALIGA TV 2",
+   "MOVISTAR+ LALIGA TV 2"
+  ],
+  "color": "png/laliga-tv-2-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/laliga-tv-2-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "laliga-tv-3-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "LaLiga TV 3 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "LALIGA TV 3 POR MOVISTAR PLUS+",
+   "LALIGA TV 3 POR M+",
+   "M+ LALIGA TV 3",
+   "MOVISTAR LALIGA TV 3",
+   "MOVISTAR+ LALIGA TV 3"
+  ],
+  "color": "png/laliga-tv-3-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/laliga-tv-3-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "laliga-tv-4-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "LaLiga TV 4 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "LALIGA TV 4 POR MOVISTAR PLUS+",
+   "LALIGA TV 4 POR M+",
+   "M+ LALIGA TV 4",
+   "MOVISTAR LALIGA TV 4",
+   "MOVISTAR+ LALIGA TV 4"
+  ],
+  "color": "png/laliga-tv-4-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/laliga-tv-4-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "laliga-tv-5-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "LaLiga TV 5 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "LALIGA TV 5 POR MOVISTAR PLUS+",
+   "LALIGA TV 5 POR M+",
+   "M+ LALIGA TV 5",
+   "MOVISTAR LALIGA TV 5",
+   "MOVISTAR+ LALIGA TV 5"
+  ],
+  "color": "png/laliga-tv-5-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/laliga-tv-5-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "laliga-tv-6-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "LaLiga TV 6 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "LALIGA TV 6 POR MOVISTAR PLUS+",
+   "LALIGA TV 6 POR M+",
+   "M+ LALIGA TV 6",
+   "MOVISTAR LALIGA TV 6",
+   "MOVISTAR+ LALIGA TV 6"
+  ],
+  "color": "png/laliga-tv-6-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/laliga-tv-6-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "laliga-tv-7-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "LaLiga TV 7 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "LALIGA TV 7 POR MOVISTAR PLUS+",
+   "LALIGA TV 7 POR M+",
+   "M+ LALIGA TV 7",
+   "MOVISTAR LALIGA TV 7",
+   "MOVISTAR+ LALIGA TV 7"
+  ],
+  "color": "png/laliga-tv-7-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/laliga-tv-7-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "laliga-tv-hypermotion-2",
+  "tipo": "canal",
+  "nombre": "LaLiga TV Hypermotion 2",
+  "pais": "es",
+  "alias": [
+   "LALIGA TV HYPERMOTION 2"
+  ],
+  "color": "png/laliga-tv-hypermotion-2.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/laliga-tv-hypermotion-2-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "laliga-tv-hypermotion-3",
+  "tipo": "canal",
+  "nombre": "LaLiga TV Hypermotion 3",
+  "pais": "es",
+  "alias": [
+   "LALIGA TV HYPERMOTION 3"
+  ],
+  "color": "png/laliga-tv-hypermotion-3.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/laliga-tv-hypermotion-3-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "laliga-tv-hypermotion-4",
+  "tipo": "canal",
+  "nombre": "LaLiga TV Hypermotion 4",
+  "pais": "es",
+  "alias": [
+   "LALIGA TV HYPERMOTION 4"
+  ],
+  "color": "png/laliga-tv-hypermotion-4.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/laliga-tv-hypermotion-4-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "laliga-tv-hypermotion-5",
+  "tipo": "canal",
+  "nombre": "LaLiga TV Hypermotion 5",
+  "pais": "es",
+  "alias": [
+   "LALIGA TV HYPERMOTION 5"
+  ],
+  "color": "png/laliga-tv-hypermotion-5.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/laliga-tv-hypermotion-5-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "laliga-tv-hypermotion",
+  "tipo": "canal",
+  "nombre": "LaLiga TV Hypermotion",
+  "pais": "es",
+  "alias": [
+   "LALIGA TV HYPERMOTION"
+  ],
+  "color": "png/laliga-tv-hypermotion.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/laliga-tv-hypermotion-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "laliga-tv-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "LaLiga TV por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "LALIGA TV POR M+",
+   "M+ LALIGA TV",
+   "MOVISTAR LALIGA",
+   "LALIGA POR M+",
+   "LALIGA TV POR MOVISTAR PLUS+",
+   "MOVISTAR LALIGA TV",
+   "MOVISTAR+ LALIGA TV"
+  ],
+  "color": "svg/laliga-tv-por-movistar-plus.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:LaLigaTV_por_Movistar_Plus%2B_2023_Logo.svg",
+   "licencia": "Public domain"
+  },
+  "negativo_desde": {
+   "#010101": "#ffffff"
+  }
+ },
+ {
+  "id": "laotra",
+  "tipo": "canal",
+  "nombre": "LaOtra",
+  "pais": "es",
+  "alias": [
+   "LAOTRA"
+  ],
+  "color": "png/laotra.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/laotra-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "lasexta",
+  "tipo": "canal",
+  "nombre": "laSexta",
+  "pais": "es",
+  "alias": [
+   "LA SEXTA",
+   "LASEXTA",
+   "LA 6"
+  ],
+  "color": "svg/lasexta.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:LaSexta_2024_Logo.svg",
+   "licencia": "Public domain"
+  },
+  "negativo_desde": {
+   "#0a001e": "#ffffff"
+  }
+ },
+ {
+  "id": "liga-de-campeones-10-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Liga de Campeones 10 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "LIGA DE CAMPEONES 10 POR MOVISTAR PLUS+",
+   "LIGA DE CAMPEONES 10 POR M+",
+   "M+ LIGA DE CAMPEONES 10",
+   "MOVISTAR LIGA DE CAMPEONES 10",
+   "MOVISTAR+ LIGA DE CAMPEONES 10"
+  ],
+  "color": "png/liga-de-campeones-10-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/liga-de-campeones-10-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "liga-de-campeones-11-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Liga de Campeones 11 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "LIGA DE CAMPEONES 11 POR MOVISTAR PLUS+",
+   "LIGA DE CAMPEONES 11 POR M+",
+   "M+ LIGA DE CAMPEONES 11",
+   "MOVISTAR LIGA DE CAMPEONES 11",
+   "MOVISTAR+ LIGA DE CAMPEONES 11"
+  ],
+  "color": "png/liga-de-campeones-11-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/liga-de-campeones-11-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "liga-de-campeones-12-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Liga de Campeones 12 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "LIGA DE CAMPEONES 12 POR MOVISTAR PLUS+",
+   "LIGA DE CAMPEONES 12 POR M+",
+   "M+ LIGA DE CAMPEONES 12",
+   "MOVISTAR LIGA DE CAMPEONES 12",
+   "MOVISTAR+ LIGA DE CAMPEONES 12"
+  ],
+  "color": "png/liga-de-campeones-12-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/liga-de-campeones-12-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "liga-de-campeones-13-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Liga de Campeones 13 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "LIGA DE CAMPEONES 13 POR MOVISTAR PLUS+",
+   "LIGA DE CAMPEONES 13 POR M+",
+   "M+ LIGA DE CAMPEONES 13",
+   "MOVISTAR LIGA DE CAMPEONES 13",
+   "MOVISTAR+ LIGA DE CAMPEONES 13"
+  ],
+  "color": "png/liga-de-campeones-13-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/liga-de-campeones-13-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "liga-de-campeones-14-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Liga de Campeones 14 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "LIGA DE CAMPEONES 14 POR MOVISTAR PLUS+",
+   "LIGA DE CAMPEONES 14 POR M+",
+   "M+ LIGA DE CAMPEONES 14",
+   "MOVISTAR LIGA DE CAMPEONES 14",
+   "MOVISTAR+ LIGA DE CAMPEONES 14"
+  ],
+  "color": "png/liga-de-campeones-14-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/liga-de-campeones-14-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "liga-de-campeones-15-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Liga de Campeones 15 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "LIGA DE CAMPEONES 15 POR MOVISTAR PLUS+",
+   "LIGA DE CAMPEONES 15 POR M+",
+   "M+ LIGA DE CAMPEONES 15",
+   "MOVISTAR LIGA DE CAMPEONES 15",
+   "MOVISTAR+ LIGA DE CAMPEONES 15"
+  ],
+  "color": "png/liga-de-campeones-15-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/liga-de-campeones-15-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "liga-de-campeones-16-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Liga de Campeones 16 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "LIGA DE CAMPEONES 16 POR MOVISTAR PLUS+",
+   "LIGA DE CAMPEONES 16 POR M+",
+   "M+ LIGA DE CAMPEONES 16",
+   "MOVISTAR LIGA DE CAMPEONES 16",
+   "MOVISTAR+ LIGA DE CAMPEONES 16"
+  ],
+  "color": "png/liga-de-campeones-16-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/liga-de-campeones-16-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "liga-de-campeones-17-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Liga de Campeones 17 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "LIGA DE CAMPEONES 17 POR MOVISTAR PLUS+",
+   "LIGA DE CAMPEONES 17 POR M+",
+   "M+ LIGA DE CAMPEONES 17",
+   "MOVISTAR LIGA DE CAMPEONES 17",
+   "MOVISTAR+ LIGA DE CAMPEONES 17"
+  ],
+  "color": "png/liga-de-campeones-17-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/liga-de-campeones-17-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "liga-de-campeones-3-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Liga de Campeones 3 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "LIGA DE CAMPEONES 3 POR MOVISTAR PLUS+",
+   "LIGA DE CAMPEONES 3 POR M+",
+   "M+ LIGA DE CAMPEONES 3",
+   "MOVISTAR LIGA DE CAMPEONES 3",
+   "MOVISTAR+ LIGA DE CAMPEONES 3"
+  ],
+  "color": "png/liga-de-campeones-3-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/liga-de-campeones-3-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "liga-de-campeones-4-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Liga de Campeones 4 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "LIGA DE CAMPEONES 4 POR MOVISTAR PLUS+",
+   "LIGA DE CAMPEONES 4 POR M+",
+   "M+ LIGA DE CAMPEONES 4",
+   "MOVISTAR LIGA DE CAMPEONES 4",
+   "MOVISTAR+ LIGA DE CAMPEONES 4"
+  ],
+  "color": "png/liga-de-campeones-4-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/liga-de-campeones-4-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "liga-de-campeones-5-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Liga de Campeones 5 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "LIGA DE CAMPEONES 5 POR MOVISTAR PLUS+",
+   "LIGA DE CAMPEONES 5 POR M+",
+   "M+ LIGA DE CAMPEONES 5",
+   "MOVISTAR LIGA DE CAMPEONES 5",
+   "MOVISTAR+ LIGA DE CAMPEONES 5"
+  ],
+  "color": "png/liga-de-campeones-5-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/liga-de-campeones-5-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "liga-de-campeones-6-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Liga de Campeones 6 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "LIGA DE CAMPEONES 6 POR MOVISTAR PLUS+",
+   "LIGA DE CAMPEONES 6 POR M+",
+   "M+ LIGA DE CAMPEONES 6",
+   "MOVISTAR LIGA DE CAMPEONES 6",
+   "MOVISTAR+ LIGA DE CAMPEONES 6"
+  ],
+  "color": "png/liga-de-campeones-6-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/liga-de-campeones-6-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "liga-de-campeones-7-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Liga de Campeones 7 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "LIGA DE CAMPEONES 7 POR MOVISTAR PLUS+",
+   "LIGA DE CAMPEONES 7 POR M+",
+   "M+ LIGA DE CAMPEONES 7",
+   "MOVISTAR LIGA DE CAMPEONES 7",
+   "MOVISTAR+ LIGA DE CAMPEONES 7"
+  ],
+  "color": "png/liga-de-campeones-7-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/liga-de-campeones-7-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "liga-de-campeones-8-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Liga de Campeones 8 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "LIGA DE CAMPEONES 8 POR MOVISTAR PLUS+",
+   "LIGA DE CAMPEONES 8 POR M+",
+   "M+ LIGA DE CAMPEONES 8",
+   "MOVISTAR LIGA DE CAMPEONES 8",
+   "MOVISTAR+ LIGA DE CAMPEONES 8"
+  ],
+  "color": "png/liga-de-campeones-8-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/liga-de-campeones-8-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "liga-de-campeones-9-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Liga de Campeones 9 por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "LIGA DE CAMPEONES 9 POR MOVISTAR PLUS+",
+   "LIGA DE CAMPEONES 9 POR M+",
+   "M+ LIGA DE CAMPEONES 9",
+   "MOVISTAR LIGA DE CAMPEONES 9",
+   "MOVISTAR+ LIGA DE CAMPEONES 9"
+  ],
+  "color": "png/liga-de-campeones-9-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/liga-de-campeones-9-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "liga-de-campeones-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Liga de Campeones por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "LIGA DE CAMPEONES POR MOVISTAR PLUS+",
+   "LIGA DE CAMPEONES POR M+",
+   "M+ LIGA DE CAMPEONES",
+   "MOVISTAR LIGA DE CAMPEONES",
+   "MOVISTAR+ LIGA DE CAMPEONES"
+  ],
+  "color": "png/liga-de-campeones-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/liga-de-campeones-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "localia",
+  "tipo": "canal",
+  "nombre": "Localia",
+  "pais": "es",
+  "alias": [
+   "LOCALIA"
+  ],
+  "color": "png/localia.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/localia-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "lolly-kids",
+  "tipo": "canal",
+  "nombre": "Lolly Kids",
+  "pais": "es",
+  "alias": [
+   "LOLLY KIDS"
+  ],
+  "color": "png/lolly-kids.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/lolly-kids-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "love-nature",
+  "tipo": "canal",
+  "nombre": "Love Nature",
+  "pais": "es",
+  "alias": [
+   "LOVE NATURE"
+  ],
+  "color": "png/love-nature.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/love-nature-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "lux-mallorca-tv",
+  "tipo": "canal",
+  "nombre": "Lux Mallorca",
+  "pais": "es",
+  "alias": [
+   "LUX MALLORCA"
+  ],
+  "color": "png/lux-mallorca-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/lux-mallorca-tv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "mega",
+  "tipo": "canal",
+  "nombre": "Mega",
+  "pais": "es",
+  "alias": [
+   "MEGA"
+  ],
+  "color": "png/mega.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/mega-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "mezzo",
+  "tipo": "canal",
+  "nombre": "Mezzo",
+  "pais": "es",
+  "alias": [
+   "MEZZO"
+  ],
+  "color": "png/mezzo.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/mezzo-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "mezzo-live",
+  "tipo": "canal",
+  "nombre": "Mezzo Live",
+  "pais": "es",
+  "alias": [
+   "MEZZO LIVE"
+  ],
+  "color": "png/mezzo-live.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/mezzo-live-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "mirame-tv",
+  "tipo": "canal",
+  "nombre": "Mírame TV",
+  "pais": "es",
+  "alias": [
+   "MÍRAME TV"
+  ],
+  "color": "png/mirame-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/mirame-tv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "moto-adv",
+  "tipo": "canal",
+  "nombre": "Moto Adv",
+  "pais": "es",
+  "alias": [
+   "MOTO ADV"
+  ],
+  "color": "png/moto-adv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/moto-adv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "movistar-plus",
+  "tipo": "canal",
+  "nombre": "Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "MOVISTAR PLUS+",
+   "MOVISTAR+",
+   "M+",
+   "#0"
+  ],
+  "color": "svg/movistar-plus.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Movistar_Plus%2B_2022_logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "mtv-00s",
+  "tipo": "canal",
+  "nombre": "MTV 00s",
+  "pais": "es",
+  "alias": [
+   "MTV 00S"
+  ],
+  "color": "png/mtv-00s.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/mtv-00s-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "mtv",
+  "tipo": "canal",
+  "nombre": "MTV",
+  "pais": "es",
+  "alias": [
+   "MTV"
+  ],
+  "color": "png/mtv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/mtv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "mtv-live",
+  "tipo": "canal",
+  "nombre": "MTV Live",
+  "pais": "es",
+  "alias": [
+   "MTV LIVE"
+  ],
+  "color": "png/mtv-live.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/mtv-live-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "musica-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Música por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "MÚSICA POR MOVISTAR PLUS+",
+   "MÚSICA POR M+",
+   "M+ MÚSICA",
+   "MOVISTAR MÚSICA",
+   "MOVISTAR+ MÚSICA"
+  ],
+  "color": "png/musica-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/musica-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "my-zen-tv",
+  "tipo": "canal",
+  "nombre": "MyZen TV",
+  "pais": "es",
+  "alias": [
+   "MYZEN TV"
+  ],
+  "color": "png/my-zen-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/my-zen-tv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "national-geographic",
+  "tipo": "canal",
+  "nombre": "National Geographic",
+  "pais": "es",
+  "alias": [
+   "NATIONAL GEOGRAPHIC"
+  ],
+  "color": "png/national-geographic.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/national-geographic-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "national-geographic-wild",
+  "tipo": "canal",
+  "nombre": "Nat Geo Wild",
+  "pais": "es",
+  "alias": [
+   "NAT GEO WILD"
+  ],
+  "color": "png/national-geographic-wild.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/national-geographic-wild-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "nautical-channel",
+  "tipo": "canal",
+  "nombre": "Nautical Channel",
+  "pais": "es",
+  "alias": [
+   "NAUTICAL CHANNEL"
+  ],
+  "color": "png/nautical-channel.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/nautical-channel-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "navarra-television-2",
+  "tipo": "canal",
+  "nombre": "Navarra TV 2",
+  "pais": "es",
+  "alias": [
+   "NAVARRA TV 2"
+  ],
+  "color": "png/navarra-television-2.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/navarra-television-2-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "navarra-television",
+  "tipo": "canal",
+  "nombre": "Navarra TV",
+  "pais": "es",
+  "alias": [
+   "NAVARRA TV"
+  ],
+  "color": "png/navarra-television.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/navarra-television-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "negocios",
+  "tipo": "canal",
+  "nombre": "Negocios TV",
+  "pais": "es",
+  "alias": [
+   "NEGOCIOS TV"
+  ],
+  "color": "png/negocios.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/negocios-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "neox",
+  "tipo": "canal",
+  "nombre": "Neox",
+  "pais": "es",
+  "alias": [
+   "NEOX"
+  ],
+  "color": "png/neox.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/neox-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "nick-jr",
+  "tipo": "canal",
+  "nombre": "Nick Jr.",
+  "pais": "es",
+  "alias": [
+   "NICK JR."
+  ],
+  "color": "png/nick-jr.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/nick-jr-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "nickelodeon",
+  "tipo": "canal",
+  "nombre": "Nickelodeon",
+  "pais": "es",
+  "alias": [
+   "NICKELODEON"
+  ],
+  "color": "png/nickelodeon.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/nickelodeon-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "nova",
+  "tipo": "canal",
+  "nombre": "Nova",
+  "pais": "es",
+  "alias": [
+   "NOVA"
+  ],
+  "color": "png/nova.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/nova-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "odisea",
+  "tipo": "canal",
+  "nombre": "Odisea",
+  "pais": "es",
+  "alias": [
+   "ODISEA"
+  ],
+  "color": "png/odisea.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/odisea-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "originales-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Originales por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "ORIGINALES POR MOVISTAR PLUS+",
+   "ORIGINALES POR M+",
+   "M+ ORIGINALES",
+   "MOVISTAR ORIGINALES",
+   "MOVISTAR+ ORIGINALES"
+  ],
+  "color": "png/originales-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/originales-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "out-tv",
+  "tipo": "canal",
+  "nombre": "OUTtv",
+  "pais": "es",
+  "alias": [
+   "OUTTV"
+  ],
+  "color": "png/out-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/out-tv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "paramount-network",
+  "tipo": "canal",
+  "nombre": "Paramount Network",
+  "pais": "es",
+  "alias": [
+   "PARAMOUNT NETWORK"
+  ],
+  "color": "png/paramount-network.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/paramount-network-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "playboy-tv",
+  "tipo": "canal",
+  "nombre": "Playboy TV",
+  "pais": "es",
+  "alias": [
+   "PLAYBOY TV"
+  ],
+  "color": "png/playboy-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/playboy-tv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "popular-tv-cantabria",
+  "tipo": "canal",
+  "nombre": "Popular TV Cantabria",
+  "pais": "es",
+  "alias": [
+   "POPULAR TV CANTABRIA"
+  ],
+  "color": "png/popular-tv-cantabria.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/popular-tv-cantabria-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "popular-tv-la-rioja",
+  "tipo": "canal",
+  "nombre": "Popular TV La Rioja",
+  "pais": "es",
+  "alias": [
+   "POPULAR TV LA RIOJA"
+  ],
+  "color": "png/popular-tv-la-rioja.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/popular-tv-la-rioja-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "popular-tv-melilla",
+  "tipo": "canal",
+  "nombre": "Popular TV Melilla",
+  "pais": "es",
+  "alias": [
+   "POPULAR TV MELILLA"
+  ],
+  "color": "png/popular-tv-melilla.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/popular-tv-melilla-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "qwest-tv-mix",
+  "tipo": "canal",
+  "nombre": "Qwest TV Mix",
+  "pais": "es",
+  "alias": [
+   "QWEST TV MIX"
+  ],
+  "color": "png/qwest-tv-mix.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/qwest-tv-mix-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "real-madrid-tv",
+  "tipo": "canal",
+  "nombre": "Real Madrid TV",
+  "pais": "es",
+  "alias": [
+   "REAL MADRID TV"
+  ],
+  "color": "png/real-madrid-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/real-madrid-tv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "rtvce",
+  "tipo": "canal",
+  "nombre": "RTVCE",
+  "pais": "es",
+  "alias": [
+   "RTVCE"
+  ],
+  "color": "png/rtvce.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/rtvce-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "run-time",
+  "tipo": "canal",
+  "nombre": "Runtime",
+  "pais": "es",
+  "alias": [
+   "RUNTIME"
+  ],
+  "color": "png/run-time.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/run-time-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "selekt",
+  "tipo": "canal",
+  "nombre": "Selekt",
+  "pais": "es",
+  "alias": [
+   "SELEKT"
+  ],
+  "color": "png/selekt.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/selekt-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "series-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Series por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "SERIES POR MOVISTAR PLUS+",
+   "SERIES POR M+",
+   "M+ SERIES",
+   "MOVISTAR SERIES",
+   "MOVISTAR+ SERIES"
+  ],
+  "color": "png/series-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/series-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "sol-musica",
+  "tipo": "canal",
+  "nombre": "Sol Música",
+  "pais": "es",
+  "alias": [
+   "SOL MÚSICA"
+  ],
+  "color": "png/sol-musica.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/sol-musica-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "somos",
+  "tipo": "canal",
+  "nombre": "Somos",
+  "pais": "es",
+  "alias": [
+   "SOMOS"
+  ],
+  "color": "png/somos.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/somos-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "speed-factor",
+  "tipo": "canal",
+  "nombre": "Speed Factor",
+  "pais": "es",
+  "alias": [
+   "SPEED FACTOR"
+  ],
+  "color": "png/speed-factor.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/speed-factor-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "squirrel-dos",
+  "tipo": "canal",
+  "nombre": "Squirrel Dos",
+  "pais": "es",
+  "alias": [
+   "SQUIRREL DOS"
+  ],
+  "color": "png/squirrel-dos.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/squirrel-dos-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "star",
+  "tipo": "canal",
+  "nombre": "Star Channel",
+  "pais": "es",
+  "alias": [
+   "STAR CHANNEL"
+  ],
+  "color": "png/star.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/star-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "stingray-classica",
+  "tipo": "canal",
+  "nombre": "Stingray Classica",
+  "pais": "es",
+  "alias": [
+   "STINGRAY CLASSICA"
+  ],
+  "color": "png/stingray-classica.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/stingray-classica-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "stingray-djazz",
+  "tipo": "canal",
+  "nombre": "Stingray Djazz",
+  "pais": "es",
+  "alias": [
+   "STINGRAY DJAZZ"
+  ],
+  "color": "png/stingray-djazz.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/stingray-djazz-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "stingray-festival-4k",
+  "tipo": "canal",
+  "nombre": "Stingray Festival 4K",
+  "pais": "es",
+  "alias": [
+   "STINGRAY FESTIVAL 4K"
+  ],
+  "color": "png/stingray-festival-4k.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/stingray-festival-4k-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "stingray-iconcerts",
+  "tipo": "canal",
+  "nombre": "Stingray iConcerts",
+  "pais": "es",
+  "alias": [
+   "STINGRAY ICONCERTS"
+  ],
+  "color": "png/stingray-iconcerts.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/stingray-iconcerts-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "sundance-tv",
+  "tipo": "canal",
+  "nombre": "SundanceTV",
+  "pais": "es",
+  "alias": [
+   "SUNDANCETV"
+  ],
+  "color": "png/sundance-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/sundance-tv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "super3-el-33",
+  "tipo": "canal",
+  "nombre": "Super3 / El 33",
+  "pais": "es",
+  "alias": [
+   "SUPER3 / EL 33"
+  ],
+  "color": "png/super3-el-33.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/super3-el-33-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "super3",
+  "tipo": "canal",
+  "nombre": "Super3",
+  "pais": "es",
+  "alias": [
+   "SUPER3"
+  ],
+  "color": "png/super3.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/super3-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "suspense-por-movistar-plus",
+  "tipo": "canal",
+  "nombre": "Suspense por Movistar Plus+",
+  "pais": "es",
+  "alias": [
+   "SUSPENSE POR MOVISTAR PLUS+",
+   "SUSPENSE POR M+",
+   "M+ SUSPENSE",
+   "MOVISTAR SUSPENSE",
+   "MOVISTAR+ SUSPENSE"
+  ],
+  "color": "png/suspense-por-movistar-plus.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/suspense-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "syfy",
+  "tipo": "canal",
+  "nombre": "SYFY",
+  "pais": "es",
+  "alias": [
+   "SYFY"
+  ],
+  "color": "png/syfy.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/syfy-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "tcm",
+  "tipo": "canal",
+  "nombre": "TCM",
+  "pais": "es",
+  "alias": [
+   "TCM"
+  ],
+  "color": "png/tcm.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/tcm-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "tdp",
+  "tipo": "canal",
+  "nombre": "Teledeporte",
+  "pais": "es",
+  "alias": [
+   "TELEDEPORTE",
+   "TDP"
+  ],
+  "color": "svg/tdp.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:TDP_2026.svg",
+   "licencia": "Public domain"
+  },
+  "escala": 0.85
+ },
+ {
+  "id": "tef-televisio-deivissa-i-formentera",
+  "tipo": "canal",
+  "nombre": "TEF Televisió d'Eivissa i Formentera",
+  "pais": "es",
+  "alias": [
+   "TEF TELEVISIÓ D'EIVISSA I FORMENTERA"
+  ],
+  "color": "png/tef-televisio-deivissa-i-formentera.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/tef-televisio-deivissa-i-formentera-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "tele-madrid",
+  "tipo": "canal",
+  "nombre": "Telemadrid",
+  "pais": "es",
+  "alias": [
+   "TELEMADRID"
+  ],
+  "color": "png/tele-madrid.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/tele-madrid-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "telecinco",
+  "tipo": "canal",
+  "nombre": "Telecinco",
+  "pais": "es",
+  "alias": [
+   "TELECINCO",
+   "T5"
+  ],
+  "color": "svg/telecinco.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Telecinco_2024_Logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "television-canaria",
+  "tipo": "canal",
+  "nombre": "Televisión Canaria",
+  "pais": "es",
+  "alias": [
+   "TELEVISIÓN CANARIA"
+  ],
+  "color": "png/television-canaria.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/television-canaria-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "television-melilla",
+  "tipo": "canal",
+  "nombre": "Televisión Melilla",
+  "pais": "es",
+  "alias": [
+   "TELEVISIÓN MELILLA"
+  ],
+  "color": "png/television-melilla.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/television-melilla-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "television-murciana",
+  "tipo": "canal",
+  "nombre": "Televisión Murciana",
+  "pais": "es",
+  "alias": [
+   "TELEVISIÓN MURCIANA"
+  ],
+  "color": "png/television-murciana.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/television-murciana-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "ten",
+  "tipo": "canal",
+  "nombre": "TEN",
+  "pais": "es",
+  "alias": [
+   "TEN"
+  ],
+  "color": "png/ten.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/ten-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "tnt",
+  "tipo": "canal",
+  "nombre": "TNT",
+  "pais": "es",
+  "alias": [
+   "TNT"
+  ],
+  "color": "png/tnt.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/tnt-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "toros",
+  "tipo": "canal",
+  "nombre": "Toros",
+  "pais": "es",
+  "alias": [
+   "TOROS"
+  ],
+  "color": "png/toros.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/toros-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "tpa",
+  "tipo": "canal",
+  "nombre": "TPA",
+  "pais": "es",
+  "alias": [
+   "TPA"
+  ],
+  "color": "png/tpa.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/tpa-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "tpa7",
+  "tipo": "canal",
+  "nombre": "TPA7",
+  "pais": "es",
+  "alias": [
+   "TPA7"
+  ],
+  "color": "png/tpa7.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/tpa7-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "tpa8",
+  "tipo": "canal",
+  "nombre": "TPA8",
+  "pais": "es",
+  "alias": [
+   "TPA8"
+  ],
+  "color": "png/tpa8.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/tpa8-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "tpa9",
+  "tipo": "canal",
+  "nombre": "TPA9",
+  "pais": "es",
+  "alias": [
+   "TPA9"
+  ],
+  "color": "png/tpa9.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/tpa9-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "trace-sport-stars",
+  "tipo": "canal",
+  "nombre": "Trace Sport Stars",
+  "pais": "es",
+  "alias": [
+   "TRACE SPORT STARS"
+  ],
+  "color": "png/trace-sport-stars.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/trace-sport-stars-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "trece",
+  "tipo": "canal",
+  "nombre": "TRECE",
+  "pais": "es",
+  "alias": [
+   "TRECE"
+  ],
+  "color": "png/trece.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/trece-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "tv3-cat",
+  "tipo": "canal",
+  "nombre": "TV3",
+  "pais": "es",
+  "alias": [
+   "TV3"
+  ],
+  "color": "png/tv3-cat.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/tv3-cat-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "tve-1",
   "tipo": "canal",
   "nombre": "La 1",
   "pais": "es",
@@ -25,7 +3310,7 @@
    "TVE 1",
    "TVE1"
   ],
-  "color": "la-1.svg",
+  "color": "svg/tve-1.svg",
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:Logo_La_1.svg",
    "licencia": "Public domain"
@@ -40,124 +3325,134 @@
   "escala": 1.3
  },
  {
-  "id": "telecinco",
+  "id": "tve-2-cat",
   "tipo": "canal",
-  "nombre": "Telecinco",
+  "nombre": "La 2 Cat",
   "pais": "es",
   "alias": [
-   "TELECINCO",
-   "T5"
+   "LA 2 CAT"
   ],
-  "color": "telecinco.svg",
+  "color": "png/tve-2-cat.png",
   "origen": {
-   "url": "https://commons.wikimedia.org/wiki/File:Telecinco_2024_Logo.svg",
-   "licencia": "Public domain"
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/tve-2-cat-es.png",
+   "licencia": "tv-logos"
   }
  },
  {
-  "id": "antena-3",
+  "id": "tve-2",
   "tipo": "canal",
-  "nombre": "Antena 3",
+  "nombre": "La 2",
   "pais": "es",
   "alias": [
-   "ANTENA 3",
-   "A3"
+   "LA 2"
   ],
-  "color": "antena-3.svg",
+  "color": "png/tve-2.png",
   "origen": {
-   "url": "https://commons.wikimedia.org/wiki/File:Antena_3_(2017).svg",
-   "licencia": "Public domain"
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/tve-2-es.png",
+   "licencia": "tv-logos"
   }
  },
  {
-  "id": "la-sexta",
+  "id": "tvr",
   "tipo": "canal",
-  "nombre": "laSexta",
+  "nombre": "TVR",
   "pais": "es",
   "alias": [
-   "LA SEXTA",
-   "LASEXTA",
-   "LA 6"
+   "TVR"
   ],
-  "color": "la-sexta.svg",
+  "color": "png/tvr.png",
   "origen": {
-   "url": "https://commons.wikimedia.org/wiki/File:LaSexta_2024_Logo.svg",
-   "licencia": "Public domain"
-  },
-  "negativo_desde": {
-   "#0a001e": "#ffffff"
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/tvr-es.png",
+   "licencia": "tv-logos"
   }
  },
  {
-  "id": "movistar-plus",
+  "id": "u-beat",
   "tipo": "canal",
-  "nombre": "Movistar Plus+",
+  "nombre": "U-Beat",
   "pais": "es",
   "alias": [
-   "MOVISTAR PLUS+",
-   "MOVISTAR+",
-   "M+",
-   "#0"
+   "U-BEAT"
   ],
-  "color": "movistar-plus.svg",
+  "color": "png/u-beat.png",
   "origen": {
-   "url": "https://commons.wikimedia.org/wiki/File:Movistar_Plus%2B_2022_logo.svg",
-   "licencia": "Public domain"
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/u-beat-es.png",
+   "licencia": "tv-logos"
   }
  },
  {
-  "id": "laliga-tv-m",
+  "id": "vamos-por-movistar-plus",
   "tipo": "canal",
-  "nombre": "LaLiga TV por M+",
+  "nombre": "Vamos por Movistar Plus+",
   "pais": "es",
   "alias": [
-   "LALIGA TV POR M+",
-   "M+ LALIGA TV",
-   "MOVISTAR LALIGA",
-   "LALIGA POR M+"
+   "VAMOS POR MOVISTAR PLUS+",
+   "VAMOS POR M+",
+   "M+ VAMOS",
+   "MOVISTAR VAMOS",
+   "MOVISTAR+ VAMOS"
   ],
-  "color": "laliga-tv-m.svg",
+  "color": "png/vamos-por-movistar-plus.png",
   "origen": {
-   "url": "https://commons.wikimedia.org/wiki/File:LaLigaTV_por_Movistar_Plus%2B_2023_Logo.svg",
-   "licencia": "Public domain"
-  },
-  "negativo_desde": {
-   "#010101": "#ffffff"
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/vamos-por-movistar-plus-es.png",
+   "licencia": "tv-logos"
   }
  },
  {
-  "id": "eurosport-1",
+  "id": "veo7",
   "tipo": "canal",
-  "nombre": "Eurosport 1",
+  "nombre": "Veo7",
   "pais": "es",
   "alias": [
-   "EUROSPORT 1",
-   "EUROSPORT1"
+   "VEO7"
   ],
-  "color": "eurosport-1.svg",
+  "color": "png/veo7.png",
   "origen": {
-   "url": "https://commons.wikimedia.org/wiki/File:Eurosport_1_Logo_2015.svg",
-   "licencia": "Public domain"
-  },
-  "negativo_desde": {
-   "#141b4d": "#ffffff"
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/veo7-es.png",
+   "licencia": "tv-logos"
   }
  },
  {
-  "id": "tdp",
+  "id": "viajar",
   "tipo": "canal",
-  "nombre": "Teledeporte",
+  "nombre": "Viajar",
   "pais": "es",
   "alias": [
-   "TELEDEPORTE",
-   "TDP"
+   "VIAJAR"
   ],
-  "color": "tdp.svg",
+  "color": "png/viajar.png",
   "origen": {
-   "url": "https://commons.wikimedia.org/wiki/File:TDP_2026.svg",
-   "licencia": "Public domain"
-  },
-  "escala": 0.85
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/viajar-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "warner-tv",
+  "tipo": "canal",
+  "nombre": "Warner TV",
+  "pais": "es",
+  "alias": [
+   "WARNER TV"
+  ],
+  "color": "png/warner-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/warner-tv-es.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "xtrm",
+  "tipo": "canal",
+  "nombre": "XTRM",
+  "pais": "es",
+  "alias": [
+   "XTRM"
+  ],
+  "color": "png/xtrm.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/xtrm-es.png",
+   "licencia": "tv-logos"
+  }
  },
  {
   "id": "laliga",
@@ -169,7 +3464,7 @@
    "LA LIGA",
    "PRIMERA DIVISION"
   ],
-  "color": "laliga.svg",
+  "color": "svg/laliga.svg",
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:LaLiga_EA_Sports_2023_Vertical_Logo.svg",
    "licencia": "Public domain"
@@ -185,7 +3480,7 @@
    "UEFA CHAMPIONS LEAGUE",
    "LIGA DE CAMPEONES"
   ],
-  "color": "champions.svg",
+  "color": "svg/champions.svg",
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:UEFA_Champions_League_logo_no_text.svg",
    "licencia": "Public domain"
@@ -201,7 +3496,7 @@
    "R. MADRID",
    "REAL MADRID CF"
   ],
-  "color": "real-madrid.svg",
+  "color": "svg/real-madrid.svg",
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:Real_Madrid_CF.svg",
    "licencia": "Fair use"
@@ -218,7 +3513,7 @@
    "BARÇA",
    "FCB"
   ],
-  "color": "barcelona.svg",
+  "color": "svg/barcelona.svg",
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:FC_Barcelona_(crest).svg",
    "licencia": "PD"
@@ -234,7 +3529,7 @@
    "ATLÉTICO DE MADRID",
    "AT. MADRID"
   ],
-  "color": "atletico-madrid.svg",
+  "color": "svg/atletico-madrid.svg",
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:Atletico_Madrid_Logo_2024.svg",
    "licencia": "Fair use"
@@ -249,7 +3544,7 @@
    "GETAFE",
    "GETAFE CF"
   ],
-  "color": "getafe.svg",
+  "color": "svg/getafe.svg",
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:Getafe_logo.svg",
    "licencia": "Fair use"
@@ -265,7 +3560,7 @@
    "LEGANÉS",
    "CD LEGANES"
   ],
-  "color": "leganes.svg",
+  "color": "svg/leganes.svg",
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:Club_Deportivo_Legan%C3%A9s_logo.svg",
    "licencia": "Fair use"

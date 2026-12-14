@@ -1,24 +1,180 @@
 {
- "dazn-1": {
+ "24h": {
   "modo": "auto",
   "colores": [
    {
-    "color": "#0c141c",
+    "color": "#bc0c1c",
     "tinta": true
    }
   ]
  },
- "la-1": {
-  "modo": "silueta",
-  "hueco": [
-   "#ffffff"
-  ]
- },
- "telecinco": {
+ "3-24": {
   "modo": "auto",
   "colores": [
    {
-    "color": "#243c8c",
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#c45434",
+    "tinta": true
+   },
+   {
+    "color": "#cc742c",
+    "tinta": false
+   },
+   {
+    "color": "#d47c4c",
+    "tinta": false
+   },
+   {
+    "color": "#dc9c44",
+    "tinta": false
+   },
+   {
+    "color": "#dc9424",
+    "tinta": false
+   }
+  ]
+ },
+ "7-television-region-de-murcia": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#fc8434",
+    "tinta": false
+   },
+   {
+    "color": "#fc642c",
+    "tinta": true
+   },
+   {
+    "color": "#34dcec",
+    "tinta": true
+   },
+   {
+    "color": "#2cc4d4",
+    "tinta": false
+   },
+   {
+    "color": "#fca444",
+    "tinta": true
+   },
+   {
+    "color": "#f4ec74",
+    "tinta": false
+   },
+   {
+    "color": "#fccc5c",
+    "tinta": false
+   },
+   {
+    "color": "#24acbc",
+    "tinta": false
+   }
+  ]
+ },
+ "8tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#bcfc34",
+    "tinta": true
+   },
+   {
+    "color": "#f4f4f4",
+    "tinta": true
+   }
+  ]
+ },
+ "a-punt": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#040404",
+    "tinta": false
+   }
+  ]
+ },
+ "accion-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#f43c3c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "all-flamenco-4k": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#bc2c2c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "amc-break": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcec4c",
+    "tinta": true
+   }
+  ]
+ },
+ "amc-crime": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#cc1c4c",
+    "tinta": true
+   }
+  ]
+ },
+ "amc": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "amc-selekt": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "andalucia-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#249444",
+    "tinta": true
+   },
+   {
+    "color": "#74bc54",
     "tinta": true
    }
   ]
@@ -32,37 +188,1145 @@
    }
   ]
  },
- "la-sexta": {
+ "aragon-tv": {
   "modo": "auto",
   "colores": [
    {
-    "color": "#0cd47c",
+    "color": "#fcfcfc",
     "tinta": true
    },
    {
-    "color": "#0c041c",
+    "color": "#f4842c",
+    "tinta": false
+   },
+   {
+    "color": "#fc4c34",
+    "tinta": true
+   },
+   {
+    "color": "#f4ac2c",
+    "tinta": false
+   },
+   {
+    "color": "#fc2c34",
     "tinta": true
    }
   ]
  },
- "movistar-plus": {
+ "atreseries": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#ece4d4",
+    "tinta": true
+   },
+   {
+    "color": "#f44c2c",
+    "tinta": true
+   }
+  ]
+ },
+ "axn": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#e4242c",
+    "tinta": true
+   },
+   {
+    "color": "#842424",
+    "tinta": false
+   },
+   {
+    "color": "#e4e4e4",
+    "tinta": true
+   },
+   {
+    "color": "#c4c4c4",
+    "tinta": true
+   },
+   {
+    "color": "#a4a4a4",
+    "tinta": false
+   },
+   {
+    "color": "#7c7c7c",
+    "tinta": true
+   },
+   {
+    "color": "#8c9494",
+    "tinta": false
+   }
+  ]
+ },
+ "axn-movies": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#5c5ca4",
+    "tinta": true
+   },
+   {
+    "color": "#2c2c74",
+    "tinta": true
+   },
+   {
+    "color": "#dcdcdc",
+    "tinta": true
+   },
+   {
+    "color": "#c4c4c4",
+    "tinta": true
+   },
+   {
+    "color": "#acacac",
+    "tinta": true
+   },
+   {
+    "color": "#949494",
+    "tinta": true
+   },
+   {
+    "color": "#7c7c7c",
+    "tinta": false
+   }
+  ]
+ },
+ "axn-white": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#e4d494",
+    "tinta": false
+   },
+   {
+    "color": "#f4e4c4",
+    "tinta": false
+   },
+   {
+    "color": "#ccbc8c",
+    "tinta": true
+   },
+   {
+    "color": "#e4e4e4",
+    "tinta": true
+   },
+   {
+    "color": "#c4c4c4",
+    "tinta": true
+   },
+   {
+    "color": "#a4a4a4",
+    "tinta": true
+   },
+   {
+    "color": "#7c7c7c",
+    "tinta": true
+   }
+  ]
+ },
+ "baby-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#cc042c",
+    "tinta": true
+   },
+   {
+    "color": "#cc2424",
+    "tinta": true
+   },
+   {
+    "color": "#fcac04",
+    "tinta": false
+   },
+   {
+    "color": "#a4c44c",
+    "tinta": false
+   },
+   {
+    "color": "#6cb444",
+    "tinta": true
+   },
+   {
+    "color": "#f49c4c",
+    "tinta": true
+   },
+   {
+    "color": "#fce4b4",
+    "tinta": false
+   },
+   {
+    "color": "#bccc6c",
+    "tinta": false
+   },
+   {
+    "color": "#040404",
+    "tinta": false
+   },
+   {
+    "color": "#ec8434",
+    "tinta": false
+   }
+  ]
+ },
+ "barca-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#ecbc2c",
+    "tinta": true
+   },
+   {
+    "color": "#045494",
+    "tinta": false
+   },
+   {
+    "color": "#d41434",
+    "tinta": false
+   },
+   {
+    "color": "#a40c44",
+    "tinta": false
+   },
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#fcec34",
+    "tinta": true
+   }
+  ]
+ },
+ "be-mad-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#04449c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "beteve": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#f45c44",
+    "tinta": true
+   }
+  ]
+ },
+ "betis-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#04543c",
+    "tinta": true
+   }
+  ]
+ },
+ "blaze": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#f45c2c",
+    "tinta": true
+   }
+  ]
+ },
+ "boing": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#04acfc",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   }
+  ]
+ },
+ "bom-cine": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "calle-13": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "canal-11-la-palma": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#d4cc4c",
+    "tinta": true
+   },
+   {
+    "color": "#4c4cec",
+    "tinta": true
+   },
+   {
+    "color": "#24a424",
+    "tinta": true
+   }
+  ]
+ },
+ "canal-4-tenerife": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#045ca4",
+    "tinta": true
+   },
+   {
+    "color": "#acb4b4",
+    "tinta": true
+   }
+  ]
+ },
+ "canal-cocina": {
   "modo": "auto",
   "colores": [
    {
     "color": "#040404",
     "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#f4bc2c",
+    "tinta": false
    }
   ]
  },
- "laliga-tv-m": {
+ "canal-extremadura": {
   "modo": "auto",
   "colores": [
    {
-    "color": "#1cc43c",
+    "color": "#bc3454",
+    "tinta": true
+   },
+   {
+    "color": "#e4e4dc",
+    "tinta": false
+   }
+  ]
+ },
+ "canal-futbol-replay": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#c4145c",
+    "tinta": true
+   }
+  ]
+ },
+ "canal-galeria": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#0c5c34",
+    "tinta": true
+   }
+  ]
+ },
+ "canal-hollywood": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#049cd4",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#b4b4b4",
+    "tinta": true
+   }
+  ]
+ },
+ "canal-panda": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#fcb41c",
     "tinta": true
    },
    {
     "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#5ca444",
+    "tinta": false
+   },
+   {
+    "color": "#f46c24",
+    "tinta": false
+   },
+   {
+    "color": "#149cdc",
+    "tinta": true
+   },
+   {
+    "color": "#e42c2c",
+    "tinta": true
+   }
+  ]
+ },
+ "canal-sur-1": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#5cb454",
+    "tinta": false
+   },
+   {
+    "color": "#7cbc64",
+    "tinta": false
+   }
+  ]
+ },
+ "canal-sur-2": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#5cb454",
+    "tinta": false
+   },
+   {
+    "color": "#7cbc64",
+    "tinta": false
+   }
+  ]
+ },
+ "canal-sur-andalucia": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#5cb454",
+    "tinta": false
+   },
+   {
+    "color": "#7cbc64",
+    "tinta": false
+   }
+  ]
+ },
+ "castilla-de-mancha": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#a42c5c",
+    "tinta": true
+   }
+  ]
+ },
+ "caza-y-pesca": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "cazavision": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#bc0c24",
+    "tinta": true
+   }
+  ]
+ },
+ "cero": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "cgtn-espanol": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#bcac64",
+    "tinta": true
+   }
+  ]
+ },
+ "cine-espanol-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#f43c3c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "cine-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#f43c3c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "clan": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#f434fc",
+    "tinta": true
+   }
+  ]
+ },
+ "clasicos-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#f43c3c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "comedia-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#f4642c",
+    "tinta": false
+   },
+   {
+    "color": "#f44434",
+    "tinta": true
+   }
+  ]
+ },
+ "comedy-central": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#fcbc14",
+    "tinta": true
+   }
+  ]
+ },
+ "cosmo": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#e42c8c",
+    "tinta": true
+   }
+  ]
+ },
+ "cuatro": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fc141c",
+    "tinta": true
+   }
+  ]
+ },
+ "dark": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "dazn-1": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#0c141c",
+    "tinta": true
+   }
+  ]
+ },
+ "dazn-2": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "dazn-3": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "dazn-4": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "dazn": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "dazn-f1": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#ec141c",
+    "tinta": false
+   }
+  ]
+ },
+ "dazn-laliga-2": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "dazn-laliga-3": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "dazn-laliga-4": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "dazn-laliga-5": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "dazn-laliga": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "decasa": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#146464",
+    "tinta": true
+   },
+   {
+    "color": "#e4e4e4",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   }
+  ]
+ },
+ "deportes-2-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "deportes-3-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "deportes-4-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "deportes-5-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "deportes-6-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "deportes-7-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "deportes-8-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "deportes-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "discovery-channel": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "disney-channel": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#1c6ccc",
+    "tinta": true
+   },
+   {
+    "color": "#f4f4f4",
+    "tinta": false
+   }
+  ]
+ },
+ "disney-jr": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#148ce4",
+    "tinta": true
+   },
+   {
+    "color": "#dc242c",
+    "tinta": true
+   }
+  ]
+ },
+ "divinity": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#ec3494",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   }
+  ]
+ },
+ "dkiss": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#54347c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   }
+  ]
+ },
+ "dmax": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "documentales-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#9c74fc",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "drama-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#f43c3c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "dreamworks-channel": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "el-33": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "el-toro-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "ellas-vamos-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "energy": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#1c1c24",
+    "tinta": false
+   }
+  ]
+ },
+ "escapa-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "esport-3": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#040404",
+    "tinta": false
+   },
+   {
+    "color": "#f4dc34",
+    "tinta": false
+   },
+   {
+    "color": "#e4b42c",
+    "tinta": false
+   },
+   {
+    "color": "#3c3424",
+    "tinta": false
+   },
+   {
+    "color": "#1c1c14",
+    "tinta": false
+   },
+   {
+    "color": "#ececec",
+    "tinta": true
+   },
+   {
+    "color": "#5c4c34",
+    "tinta": true
+   },
+   {
+    "color": "#cc9c24",
+    "tinta": true
+   },
+   {
+    "color": "#ccccc4",
+    "tinta": true
+   },
+   {
+    "color": "#aca494",
+    "tinta": true
+   },
+   {
+    "color": "#bcbcac",
+    "tinta": false
+   },
+   {
+    "color": "#84846c",
+    "tinta": true
+   }
+  ]
+ },
+ "etb-basque": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#146cc4",
+    "tinta": true
+   },
+   {
+    "color": "#84b42c",
+    "tinta": true
+   },
+   {
+    "color": "#ec3c24",
+    "tinta": true
+   }
+  ]
+ },
+ "etb1": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#ec3c24",
+    "tinta": true
+   }
+  ]
+ },
+ "etb2": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#1c9cdc",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "etb3": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#ec8424",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "etb4": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#7ca434",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
     "tinta": true
    }
   ]
@@ -84,11 +1348,1893 @@
    }
   ]
  },
+ "eurosport-2": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#d41434",
+    "tinta": true
+   }
+  ]
+ },
+ "extreme-sports-channel": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "fashion-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#046cec",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   }
+  ]
+ },
+ "fast-and-fun-box": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#e47c34",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "fdf": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#74b444",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   }
+  ]
+ },
+ "fibracat-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "fibwi4": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "fight-box": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#144494",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "fight-sports": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#1c4c8c",
+    "tinta": true
+   },
+   {
+    "color": "#a4acac",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "fox": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#f49424",
+    "tinta": true
+   }
+  ]
+ },
+ "fox-life": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "galicia-2": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#1c94a4",
+    "tinta": true
+   },
+   {
+    "color": "#6cbccc",
+    "tinta": true
+   }
+  ]
+ },
+ "galicia": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#24b4bc",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "game-toon": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#e44c34",
+    "tinta": true
+   }
+  ]
+ },
+ "garage-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#3c3c3c",
+    "tinta": false
+   },
+   {
+    "color": "#141414",
+    "tinta": true
+   },
+   {
+    "color": "#e4e4e4",
+    "tinta": true
+   },
+   {
+    "color": "#545454",
+    "tinta": false
+   },
+   {
+    "color": "#747474",
+    "tinta": true
+   },
+   {
+    "color": "#cccccc",
+    "tinta": false
+   },
+   {
+    "color": "#8c8c8c",
+    "tinta": true
+   },
+   {
+    "color": "#f4c48c",
+    "tinta": false
+   },
+   {
+    "color": "#b4b4b4",
+    "tinta": true
+   },
+   {
+    "color": "#f48c04",
+    "tinta": false
+   },
+   {
+    "color": "#242c24",
+    "tinta": false
+   },
+   {
+    "color": "#cc6c0c",
+    "tinta": true
+   }
+  ]
+ },
+ "gol": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#a42c34",
+    "tinta": true
+   }
+  ]
+ },
+ "gol-play": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#f42424",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   }
+  ]
+ },
+ "golf-2-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "golf-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "horse-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "ib3": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#cc1c84",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   }
+  ]
+ },
+ "iberalia-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "indie-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#f43c3c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "inti": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "la-ocho": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#1c9cdc",
+    "tinta": true
+   }
+  ]
+ },
+ "la7": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#dc1414",
+    "tinta": true
+   },
+   {
+    "color": "#fc1c1c",
+    "tinta": false
+   }
+  ]
+ },
+ "la8": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#cc2434",
+    "tinta": true
+   }
+  ]
+ },
+ "laliga-tv-2-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cc444",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "laliga-tv-3-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cc444",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "laliga-tv-4-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cc444",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "laliga-tv-5-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cc444",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "laliga-tv-6-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cc444",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "laliga-tv-7-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cc444",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "laliga-tv-hypermotion-2": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#34d4d4",
+    "tinta": true
+   }
+  ]
+ },
+ "laliga-tv-hypermotion-3": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#34d4d4",
+    "tinta": true
+   }
+  ]
+ },
+ "laliga-tv-hypermotion-4": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#34d4d4",
+    "tinta": true
+   }
+  ]
+ },
+ "laliga-tv-hypermotion-5": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#34d4d4",
+    "tinta": true
+   }
+  ]
+ },
+ "laliga-tv-hypermotion": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#34d4d4",
+    "tinta": true
+   }
+  ]
+ },
+ "laliga-tv-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#1cc43c",
+    "tinta": true
+   },
+   {
+    "color": "#040404",
+    "tinta": true
+   }
+  ]
+ },
+ "laotra": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fc1444",
+    "tinta": true
+   }
+  ]
+ },
+ "lasexta": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#0cd47c",
+    "tinta": true
+   },
+   {
+    "color": "#0c041c",
+    "tinta": true
+   }
+  ]
+ },
+ "liga-de-campeones-10-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "liga-de-campeones-11-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "liga-de-campeones-12-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "liga-de-campeones-13-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "liga-de-campeones-14-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "liga-de-campeones-15-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "liga-de-campeones-16-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "liga-de-campeones-17-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "liga-de-campeones-3-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "liga-de-campeones-4-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "liga-de-campeones-5-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "liga-de-campeones-6-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "liga-de-campeones-7-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "liga-de-campeones-8-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "liga-de-campeones-9-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "liga-de-campeones-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "localia": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcac04",
+    "tinta": false
+   },
+   {
+    "color": "#040404",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "lolly-kids": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fc24a4",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#0434bc",
+    "tinta": false
+   },
+   {
+    "color": "#d41c8c",
+    "tinta": true
+   },
+   {
+    "color": "#b4147c",
+    "tinta": true
+   },
+   {
+    "color": "#f44cac",
+    "tinta": true
+   },
+   {
+    "color": "#f474bc",
+    "tinta": true
+   }
+  ]
+ },
+ "love-nature": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "lux-mallorca-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "mega": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#d4141c",
+    "tinta": true
+   }
+  ]
+ },
+ "mezzo": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "mezzo-live": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "mirame-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#f48404",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "moto-adv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#bc6424",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#dcb48c",
+    "tinta": false
+   }
+  ]
+ },
+ "movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#040404",
+    "tinta": true
+   }
+  ]
+ },
+ "mtv-00s": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fca4fc",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   }
+  ]
+ },
+ "mtv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#f4fc04",
+    "tinta": true
+   },
+   {
+    "color": "#fc3434",
+    "tinta": true
+   },
+   {
+    "color": "#04accc",
+    "tinta": true
+   }
+  ]
+ },
+ "mtv-live": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#cc3444",
+    "tinta": true
+   },
+   {
+    "color": "#040404",
+    "tinta": false
+   }
+  ]
+ },
+ "musica-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#f4347c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "my-zen-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#4c94cc",
+    "tinta": false
+   },
+   {
+    "color": "#5c74b4",
+    "tinta": true
+   },
+   {
+    "color": "#6c5ca4",
+    "tinta": true
+   }
+  ]
+ },
+ "national-geographic": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#fcd424",
+    "tinta": true
+   }
+  ]
+ },
+ "national-geographic-wild": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#fcd424",
+    "tinta": true
+   }
+  ]
+ },
+ "nautical-channel": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#849cac",
+    "tinta": true
+   }
+  ]
+ },
+ "navarra-television-2": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#d43434",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#8c1c24",
+    "tinta": true
+   },
+   {
+    "color": "#b4242c",
+    "tinta": false
+   }
+  ]
+ },
+ "navarra-television": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#d43434",
+    "tinta": false
+   },
+   {
+    "color": "#8c1c24",
+    "tinta": true
+   },
+   {
+    "color": "#b4242c",
+    "tinta": false
+   }
+  ]
+ },
+ "negocios": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "neox": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#e4cc24",
+    "tinta": true
+   }
+  ]
+ },
+ "nick-jr": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#f47c2c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#2cbccc",
+    "tinta": true
+   }
+  ]
+ },
+ "nickelodeon": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#f47c2c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "nova": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#e4446c",
+    "tinta": true
+   }
+  ]
+ },
+ "odisea": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#345cac",
+    "tinta": false
+   },
+   {
+    "color": "#544ca4",
+    "tinta": true
+   },
+   {
+    "color": "#ec3454",
+    "tinta": false
+   },
+   {
+    "color": "#843c9c",
+    "tinta": false
+   },
+   {
+    "color": "#ac3c7c",
+    "tinta": false
+   },
+   {
+    "color": "#cc3464",
+    "tinta": true
+   }
+  ]
+ },
+ "originales-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#24acfc",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "out-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#b4347c",
+    "tinta": false
+   },
+   {
+    "color": "#fce4cc",
+    "tinta": false
+   },
+   {
+    "color": "#dceccc",
+    "tinta": true
+   },
+   {
+    "color": "#943484",
+    "tinta": true
+   },
+   {
+    "color": "#dce4f4",
+    "tinta": true
+   },
+   {
+    "color": "#d42c74",
+    "tinta": true
+   },
+   {
+    "color": "#cccce4",
+    "tinta": true
+   },
+   {
+    "color": "#fce434",
+    "tinta": true
+   },
+   {
+    "color": "#6cb4dc",
+    "tinta": true
+   },
+   {
+    "color": "#3ca4dc",
+    "tinta": true
+   },
+   {
+    "color": "#ccd434",
+    "tinta": false
+   },
+   {
+    "color": "#fcc42c",
+    "tinta": false
+   },
+   {
+    "color": "#a4c43c",
+    "tinta": true
+   },
+   {
+    "color": "#84bc44",
+    "tinta": true
+   },
+   {
+    "color": "#5cac54",
+    "tinta": false
+   },
+   {
+    "color": "#3ca45c",
+    "tinta": true
+   }
+  ]
+ },
+ "paramount-network": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "playboy-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#bc1c24",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   }
+  ]
+ },
+ "popular-tv-cantabria": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#4464a4",
+    "tinta": true
+   },
+   {
+    "color": "#ec843c",
+    "tinta": true
+   },
+   {
+    "color": "#64b44c",
+    "tinta": true
+   }
+  ]
+ },
+ "popular-tv-la-rioja": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#1c9cdc",
+    "tinta": true
+   },
+   {
+    "color": "#ecac34",
+    "tinta": true
+   },
+   {
+    "color": "#64b44c",
+    "tinta": true
+   }
+  ]
+ },
+ "popular-tv-melilla": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#049ce4",
+    "tinta": true
+   },
+   {
+    "color": "#04b43c",
+    "tinta": true
+   },
+   {
+    "color": "#fcac04",
+    "tinta": true
+   }
+  ]
+ },
+ "qwest-tv-mix": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fc9404",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   }
+  ]
+ },
+ "real-madrid-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "rtvce": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#040404",
+    "tinta": false
+   }
+  ]
+ },
+ "run-time": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcdc04",
+    "tinta": true
+   }
+  ]
+ },
+ "selekt": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "series-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#f47424",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "sol-musica": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#dc2c2c",
+    "tinta": true
+   }
+  ]
+ },
+ "somos": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#145c9c",
+    "tinta": true
+   }
+  ]
+ },
+ "speed-factor": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#040404",
+    "tinta": false
+   },
+   {
+    "color": "#fcd414",
+    "tinta": true
+   }
+  ]
+ },
+ "squirrel-dos": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "star": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#2cc454",
+    "tinta": true
+   }
+  ]
+ },
+ "stingray-classica": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#b49464",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "stingray-djazz": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#dc242c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "stingray-festival-4k": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#e42464",
+    "tinta": true
+   }
+  ]
+ },
+ "stingray-iconcerts": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#34c4fc",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "sundance-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#84aca4",
+    "tinta": true
+   }
+  ]
+ },
+ "super3-el-33": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#fc9c24",
+    "tinta": false
+   },
+   {
+    "color": "#041444",
+    "tinta": true
+   },
+   {
+    "color": "#a41c1c",
+    "tinta": false
+   }
+  ]
+ },
+ "super3": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fc9c24",
+    "tinta": false
+   },
+   {
+    "color": "#041444",
+    "tinta": true
+   },
+   {
+    "color": "#a41c1c",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   }
+  ]
+ },
+ "suspense-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#f45434",
+    "tinta": true
+   },
+   {
+    "color": "#f47424",
+    "tinta": false
+   }
+  ]
+ },
+ "syfy": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#e4fc04",
+    "tinta": true
+   }
+  ]
+ },
+ "tcm": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
  "tdp": {
   "modo": "auto",
   "colores": [
    {
     "color": "#fc7c04",
+    "tinta": true
+   }
+  ]
+ },
+ "tef-televisio-deivissa-i-formentera": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#e4e4e4",
+    "tinta": false
+   },
+   {
+    "color": "#e4a444",
+    "tinta": true
+   },
+   {
+    "color": "#1494d4",
+    "tinta": false
+   },
+   {
+    "color": "#2474bc",
+    "tinta": false
+   },
+   {
+    "color": "#04bcec",
+    "tinta": false
+   },
+   {
+    "color": "#2c54ac",
+    "tinta": false
+   },
+   {
+    "color": "#047cc4",
+    "tinta": true
+   }
+  ]
+ },
+ "tele-madrid": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fc1434",
+    "tinta": true
+   }
+  ]
+ },
+ "telecinco": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#243c8c",
+    "tinta": true
+   }
+  ]
+ },
+ "television-canaria": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#44fc34",
+    "tinta": true
+   }
+  ]
+ },
+ "television-melilla": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#04b4d4",
+    "tinta": true
+   },
+   {
+    "color": "#4cdcec",
+    "tinta": true
+   }
+  ]
+ },
+ "television-murciana": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3c6c8c",
+    "tinta": true
+   },
+   {
+    "color": "#d46c2c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "ten": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#5cdcac",
+    "tinta": true
+   }
+  ]
+ },
+ "tnt": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "toros": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#e4bc44",
+    "tinta": true
+   },
+   {
+    "color": "#144cac",
+    "tinta": true
+   }
+  ]
+ },
+ "tpa": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#147cbc",
+    "tinta": false
+   },
+   {
+    "color": "#1c4484",
+    "tinta": true
+   }
+  ]
+ },
+ "tpa7": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#147cbc",
+    "tinta": false
+   },
+   {
+    "color": "#1c4484",
+    "tinta": true
+   }
+  ]
+ },
+ "tpa8": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#4c9c34",
+    "tinta": false
+   },
+   {
+    "color": "#146c34",
+    "tinta": true
+   }
+  ]
+ },
+ "tpa9": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#fcb42c",
+    "tinta": false
+   },
+   {
+    "color": "#f4642c",
+    "tinta": false
+   }
+  ]
+ },
+ "trace-sport-stars": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#24acec",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#14140c",
+    "tinta": true
+   }
+  ]
+ },
+ "trece": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "tv3-cat": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#cc242c",
+    "tinta": true
+   }
+  ]
+ },
+ "tve-1": {
+  "modo": "silueta",
+  "hueco": [
+   "#ffffff"
+  ]
+ },
+ "tve-2-cat": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#f4443c",
+    "tinta": true
+   }
+  ]
+ },
+ "tve-2": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cf4f4",
+    "tinta": true
+   }
+  ]
+ },
+ "tvr": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#2474ac",
+    "tinta": true
+   },
+   {
+    "color": "#8c1424",
+    "tinta": false
+   },
+   {
+    "color": "#b41424",
+    "tinta": false
+   },
+   {
+    "color": "#d41424",
+    "tinta": false
+   },
+   {
+    "color": "#6c1424",
+    "tinta": true
+   }
+  ]
+ },
+ "u-beat": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#3cecfc",
+    "tinta": true
+   }
+  ]
+ },
+ "vamos-por-movistar-plus": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#3cbc44",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "veo7": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#34bcec",
+    "tinta": true
+   },
+   {
+    "color": "#040404",
+    "tinta": false
+   }
+  ]
+ },
+ "viajar": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#bc1c2c",
+    "tinta": false
+   },
+   {
+    "color": "#94142c",
+    "tinta": false
+   },
+   {
+    "color": "#74141c",
+    "tinta": false
+   }
+  ]
+ },
+ "warner-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "xtrm": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fc3c1c",
     "tinta": true
    }
   ]

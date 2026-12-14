@@ -50,7 +50,17 @@ INK = {"blanco": (255, 255, 255), "negro": (0, 0, 0)}
 
 
 def render(path: Path, long_side: int) -> np.ndarray:
-    """Dibuja el SVG con el logo (ya recortado) a `long_side` píxeles de lado largo."""
+    """Dibuja el logo (ya recortado) a `long_side` píxeles de lado largo. Un SVG se dibuja a
+    ese tamaño; un PNG (tv-logos, 512 px) se amplía, y los bordes salen algo más blandos."""
+    if path.suffix.lower() == ".png":
+        img = np.array(Image.open(path).convert("RGBA"))
+        x0, y0, x1, y1 = bbox(img[..., 3])
+        img = img[y0:y1, x0:x1]
+        f = long_side / max(img.shape[:2])
+        im = Image.fromarray(img).resize((round(img.shape[1] * f), round(img.shape[0] * f)), Image.BICUBIC)
+        out = np.zeros((im.height + 4, im.width + 4, 4), np.uint8)
+        out[2:-2, 2:-2] = np.array(im)
+        return out
     probe = rgba(resvg_py.svg_to_bytes(svg_path=str(path), width=1024))
     x0, y0, x1, y1 = bbox(probe[..., 3])
     frac = max((x1 - x0) / probe.shape[1], (y1 - y0) * 1.0 / probe.shape[1])
@@ -303,7 +313,7 @@ def build(entry: dict) -> dict:
     t = TYPES[entry["tipo"]]
     folder = DIST / t["dir"] / entry["id"]
     scale = entry.get("escala", 1.0)
-    color = render(SRC / "svg" / entry["color"], WORK)
+    color = render(SRC / entry["color"], WORK)
     color_img = Image.fromarray(color)
     placed, box = place(color_img, t["canvas"], t["pad"], t["k"], scale, a=t["a"])
     save(placed, folder, "color")
@@ -311,10 +321,10 @@ def build(entry: dict) -> dict:
 
     neg_path = None
     if entry.get("negativo"):
-        neg_path = SRC / "svg" / entry["negativo"]
+        neg_path = SRC / entry["negativo"]
     elif entry.get("negativo_desde"):
         # Negativo hecho como lo hace la marca: sus colores oscuros pasan a blanco.
-        text = (SRC / "svg" / entry["color"]).read_text()
+        text = (SRC / entry["color"]).read_text()
         for old, new in entry["negativo_desde"].items():
             text = re.sub(re.escape(old), new, text, flags=re.IGNORECASE)
         neg_path = BUILD / f"{entry['id']}-negativo.svg"
@@ -328,7 +338,7 @@ def build(entry: dict) -> dict:
 
     mono_src = color
     if entry.get("mono_desde"):
-        mono_src = render(SRC / "svg" / entry["mono_desde"], WORK)
+        mono_src = render(SRC / entry["mono_desde"], WORK)
     mask, info = mono_mask(mono_src, entry.get("mono", {}))
     for style, ink in INK.items():
         placed, _ = place(mono_image(mask, ink), t["canvas"], t["pad"], t["k"], scale, box)

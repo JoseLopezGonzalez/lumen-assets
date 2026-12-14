@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@main/dist/",
+ "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v1/dist/",
  "tipos": {
   "canal": {
    "carpeta": "canales",
@@ -26,13 +26,12 @@
  },
  "entradas": [
   {
-   "id": "dazn-1",
+   "id": "24h",
    "tipo": "canal",
-   "nombre": "DAZN 1",
+   "nombre": "24 Horas",
    "pais": "es",
    "alias": [
-    "DAZN 1",
-    "DAZN1"
+    "24 HORAS"
    ],
    "estilos": [
     "color",
@@ -45,15 +44,12 @@
    ]
   },
   {
-   "id": "la-1",
+   "id": "3-24",
    "tipo": "canal",
-   "nombre": "La 1",
+   "nombre": "3/24",
    "pais": "es",
    "alias": [
-    "LA 1",
-    "LA1",
-    "TVE 1",
-    "TVE1"
+    "3/24"
    ],
    "estilos": [
     "color",
@@ -66,13 +62,178 @@
    ]
   },
   {
-   "id": "telecinco",
+   "id": "7-television-region-de-murcia",
    "tipo": "canal",
-   "nombre": "Telecinco",
+   "nombre": "7 Región de Murcia",
    "pais": "es",
    "alias": [
-    "TELECINCO",
-    "T5"
+    "7 REGIÓN DE MURCIA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "8tv",
+   "tipo": "canal",
+   "nombre": "8tv",
+   "pais": "es",
+   "alias": [
+    "8TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "a-punt",
+   "tipo": "canal",
+   "nombre": "À Punt",
+   "pais": "es",
+   "alias": [
+    "À PUNT"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "accion-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Acción por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "ACCIÓN POR MOVISTAR PLUS+",
+    "ACCIÓN POR M+",
+    "M+ ACCIÓN",
+    "MOVISTAR ACCIÓN",
+    "MOVISTAR+ ACCIÓN"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "all-flamenco-4k",
+   "tipo": "canal",
+   "nombre": "All Flamenco",
+   "pais": "es",
+   "alias": [
+    "ALL FLAMENCO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "amc-break",
+   "tipo": "canal",
+   "nombre": "AMC Break",
+   "pais": "es",
+   "alias": [
+    "AMC BREAK"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "amc-crime",
+   "tipo": "canal",
+   "nombre": "AMC Crime",
+   "pais": "es",
+   "alias": [
+    "AMC CRIME"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "amc",
+   "tipo": "canal",
+   "nombre": "AMC",
+   "pais": "es",
+   "alias": [
+    "AMC"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "amc-selekt",
+   "tipo": "canal",
+   "nombre": "AMC Selekt",
+   "pais": "es",
+   "alias": [
+    "AMC SELEKT"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "andalucia-tv",
+   "tipo": "canal",
+   "nombre": "Andalucía TV",
+   "pais": "es",
+   "alias": [
+    "ANDALUCÍA TV"
    ],
    "estilos": [
     "color",
@@ -104,7 +265,2273 @@
    ]
   },
   {
-   "id": "la-sexta",
+   "id": "aragon-tv",
+   "tipo": "canal",
+   "nombre": "Aragón TV",
+   "pais": "es",
+   "alias": [
+    "ARAGÓN TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "atreseries",
+   "tipo": "canal",
+   "nombre": "Atreseries",
+   "pais": "es",
+   "alias": [
+    "ATRESERIES"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "axn",
+   "tipo": "canal",
+   "nombre": "AXN",
+   "pais": "es",
+   "alias": [
+    "AXN"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "axn-movies",
+   "tipo": "canal",
+   "nombre": "AXN Movies",
+   "pais": "es",
+   "alias": [
+    "AXN MOVIES"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "axn-white",
+   "tipo": "canal",
+   "nombre": "AXN White",
+   "pais": "es",
+   "alias": [
+    "AXN WHITE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "baby-tv",
+   "tipo": "canal",
+   "nombre": "BabyTV",
+   "pais": "es",
+   "alias": [
+    "BABYTV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "barca-tv",
+   "tipo": "canal",
+   "nombre": "Barça TV",
+   "pais": "es",
+   "alias": [
+    "BARÇA TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "be-mad-tv",
+   "tipo": "canal",
+   "nombre": "Be Mad",
+   "pais": "es",
+   "alias": [
+    "BE MAD"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "beteve",
+   "tipo": "canal",
+   "nombre": "betevé",
+   "pais": "es",
+   "alias": [
+    "BETEVÉ"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "betis-tv",
+   "tipo": "canal",
+   "nombre": "Betis TV",
+   "pais": "es",
+   "alias": [
+    "BETIS TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "blaze",
+   "tipo": "canal",
+   "nombre": "Blaze",
+   "pais": "es",
+   "alias": [
+    "BLAZE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "boing",
+   "tipo": "canal",
+   "nombre": "Boing",
+   "pais": "es",
+   "alias": [
+    "BOING"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "bom-cine",
+   "tipo": "canal",
+   "nombre": "Bom Cine",
+   "pais": "es",
+   "alias": [
+    "BOM CINE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "calle-13",
+   "tipo": "canal",
+   "nombre": "Calle 13",
+   "pais": "es",
+   "alias": [
+    "CALLE 13"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "canal-11-la-palma",
+   "tipo": "canal",
+   "nombre": "Canal 11 La Palma",
+   "pais": "es",
+   "alias": [
+    "CANAL 11 LA PALMA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "canal-4-tenerife",
+   "tipo": "canal",
+   "nombre": "Canal 4 Tenerife",
+   "pais": "es",
+   "alias": [
+    "CANAL 4 TENERIFE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "canal-cocina",
+   "tipo": "canal",
+   "nombre": "Canal Cocina",
+   "pais": "es",
+   "alias": [
+    "CANAL COCINA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "canal-extremadura",
+   "tipo": "canal",
+   "nombre": "Canal Extremadura",
+   "pais": "es",
+   "alias": [
+    "CANAL EXTREMADURA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "canal-futbol-replay",
+   "tipo": "canal",
+   "nombre": "Canal Fútbol Replay",
+   "pais": "es",
+   "alias": [
+    "CANAL FÚTBOL REPLAY"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "canal-galeria",
+   "tipo": "canal",
+   "nombre": "Canal Galería",
+   "pais": "es",
+   "alias": [
+    "CANAL GALERÍA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "canal-hollywood",
+   "tipo": "canal",
+   "nombre": "Canal Hollywood",
+   "pais": "es",
+   "alias": [
+    "CANAL HOLLYWOOD"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "canal-panda",
+   "tipo": "canal",
+   "nombre": "Canal Panda",
+   "pais": "es",
+   "alias": [
+    "CANAL PANDA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "canal-sur-1",
+   "tipo": "canal",
+   "nombre": "Canal Sur",
+   "pais": "es",
+   "alias": [
+    "CANAL SUR"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "canal-sur-2",
+   "tipo": "canal",
+   "nombre": "Canal Sur 2",
+   "pais": "es",
+   "alias": [
+    "CANAL SUR 2"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "canal-sur-andalucia",
+   "tipo": "canal",
+   "nombre": "Canal Sur Andalucía",
+   "pais": "es",
+   "alias": [
+    "CANAL SUR ANDALUCÍA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "castilla-de-mancha",
+   "tipo": "canal",
+   "nombre": "CMM TV",
+   "pais": "es",
+   "alias": [
+    "CMM TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "caza-y-pesca",
+   "tipo": "canal",
+   "nombre": "Caza y Pesca",
+   "pais": "es",
+   "alias": [
+    "CAZA Y PESCA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "cazavision",
+   "tipo": "canal",
+   "nombre": "Cazavisión",
+   "pais": "es",
+   "alias": [
+    "CAZAVISIÓN"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "cero",
+   "tipo": "canal",
+   "nombre": "#0",
+   "pais": "es",
+   "alias": [
+    "#0"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "cgtn-espanol",
+   "tipo": "canal",
+   "nombre": "CGTN Español",
+   "pais": "es",
+   "alias": [
+    "CGTN ESPAÑOL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "cine-espanol-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Cine Español por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "CINE ESPAÑOL POR MOVISTAR PLUS+",
+    "CINE ESPAÑOL POR M+",
+    "M+ CINE ESPAÑOL",
+    "MOVISTAR CINE ESPAÑOL",
+    "MOVISTAR+ CINE ESPAÑOL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "cine-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Cine por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "CINE POR MOVISTAR PLUS+",
+    "CINE POR M+",
+    "M+ CINE",
+    "MOVISTAR CINE",
+    "MOVISTAR+ CINE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "clan",
+   "tipo": "canal",
+   "nombre": "Clan",
+   "pais": "es",
+   "alias": [
+    "CLAN"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "clasicos-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Clásicos por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "CLÁSICOS POR MOVISTAR PLUS+",
+    "CLÁSICOS POR M+",
+    "M+ CLÁSICOS",
+    "MOVISTAR CLÁSICOS",
+    "MOVISTAR+ CLÁSICOS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "comedia-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Comedia por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "COMEDIA POR MOVISTAR PLUS+",
+    "COMEDIA POR M+",
+    "M+ COMEDIA",
+    "MOVISTAR COMEDIA",
+    "MOVISTAR+ COMEDIA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "comedy-central",
+   "tipo": "canal",
+   "nombre": "Comedy Central",
+   "pais": "es",
+   "alias": [
+    "COMEDY CENTRAL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "cosmo",
+   "tipo": "canal",
+   "nombre": "Cosmo",
+   "pais": "es",
+   "alias": [
+    "COSMO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "cuatro",
+   "tipo": "canal",
+   "nombre": "Cuatro",
+   "pais": "es",
+   "alias": [
+    "CUATRO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "dark",
+   "tipo": "canal",
+   "nombre": "Dark",
+   "pais": "es",
+   "alias": [
+    "DARK"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "dazn-1",
+   "tipo": "canal",
+   "nombre": "DAZN 1",
+   "pais": "es",
+   "alias": [
+    "DAZN 1",
+    "DAZN1"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "dazn-2",
+   "tipo": "canal",
+   "nombre": "DAZN 2",
+   "pais": "es",
+   "alias": [
+    "DAZN 2"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "dazn-3",
+   "tipo": "canal",
+   "nombre": "DAZN 3",
+   "pais": "es",
+   "alias": [
+    "DAZN 3"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "dazn-4",
+   "tipo": "canal",
+   "nombre": "DAZN 4",
+   "pais": "es",
+   "alias": [
+    "DAZN 4"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "dazn",
+   "tipo": "canal",
+   "nombre": "DAZN",
+   "pais": "es",
+   "alias": [
+    "DAZN"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "dazn-f1",
+   "tipo": "canal",
+   "nombre": "DAZN F1",
+   "pais": "es",
+   "alias": [
+    "DAZN F1"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "dazn-laliga-2",
+   "tipo": "canal",
+   "nombre": "DAZN LaLiga 2",
+   "pais": "es",
+   "alias": [
+    "DAZN LALIGA 2"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "dazn-laliga-3",
+   "tipo": "canal",
+   "nombre": "DAZN LaLiga 3",
+   "pais": "es",
+   "alias": [
+    "DAZN LALIGA 3"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "dazn-laliga-4",
+   "tipo": "canal",
+   "nombre": "DAZN LaLiga 4",
+   "pais": "es",
+   "alias": [
+    "DAZN LALIGA 4"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "dazn-laliga-5",
+   "tipo": "canal",
+   "nombre": "DAZN LaLiga 5",
+   "pais": "es",
+   "alias": [
+    "DAZN LALIGA 5"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "dazn-laliga",
+   "tipo": "canal",
+   "nombre": "DAZN LaLiga",
+   "pais": "es",
+   "alias": [
+    "DAZN LALIGA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "decasa",
+   "tipo": "canal",
+   "nombre": "Decasa",
+   "pais": "es",
+   "alias": [
+    "DECASA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "deportes-2-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Deportes 2 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "DEPORTES 2 POR MOVISTAR PLUS+",
+    "DEPORTES 2 POR M+",
+    "M+ DEPORTES 2",
+    "MOVISTAR DEPORTES 2",
+    "MOVISTAR+ DEPORTES 2"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "deportes-3-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Deportes 3 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "DEPORTES 3 POR MOVISTAR PLUS+",
+    "DEPORTES 3 POR M+",
+    "M+ DEPORTES 3",
+    "MOVISTAR DEPORTES 3",
+    "MOVISTAR+ DEPORTES 3"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "deportes-4-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Deportes 4 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "DEPORTES 4 POR MOVISTAR PLUS+",
+    "DEPORTES 4 POR M+",
+    "M+ DEPORTES 4",
+    "MOVISTAR DEPORTES 4",
+    "MOVISTAR+ DEPORTES 4"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "deportes-5-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Deportes 5 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "DEPORTES 5 POR MOVISTAR PLUS+",
+    "DEPORTES 5 POR M+",
+    "M+ DEPORTES 5",
+    "MOVISTAR DEPORTES 5",
+    "MOVISTAR+ DEPORTES 5"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "deportes-6-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Deportes 6 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "DEPORTES 6 POR MOVISTAR PLUS+",
+    "DEPORTES 6 POR M+",
+    "M+ DEPORTES 6",
+    "MOVISTAR DEPORTES 6",
+    "MOVISTAR+ DEPORTES 6"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "deportes-7-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Deportes 7 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "DEPORTES 7 POR MOVISTAR PLUS+",
+    "DEPORTES 7 POR M+",
+    "M+ DEPORTES 7",
+    "MOVISTAR DEPORTES 7",
+    "MOVISTAR+ DEPORTES 7"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "deportes-8-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Deportes 8 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "DEPORTES 8 POR MOVISTAR PLUS+",
+    "DEPORTES 8 POR M+",
+    "M+ DEPORTES 8",
+    "MOVISTAR DEPORTES 8",
+    "MOVISTAR+ DEPORTES 8"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "deportes-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Deportes por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "DEPORTES POR MOVISTAR PLUS+",
+    "DEPORTES POR M+",
+    "M+ DEPORTES",
+    "MOVISTAR DEPORTES",
+    "MOVISTAR+ DEPORTES"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "discovery-channel",
+   "tipo": "canal",
+   "nombre": "Discovery Channel",
+   "pais": "es",
+   "alias": [
+    "DISCOVERY CHANNEL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "disney-channel",
+   "tipo": "canal",
+   "nombre": "Disney Channel",
+   "pais": "es",
+   "alias": [
+    "DISNEY CHANNEL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "disney-jr",
+   "tipo": "canal",
+   "nombre": "Disney Junior",
+   "pais": "es",
+   "alias": [
+    "DISNEY JUNIOR"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "divinity",
+   "tipo": "canal",
+   "nombre": "Divinity",
+   "pais": "es",
+   "alias": [
+    "DIVINITY"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "dkiss",
+   "tipo": "canal",
+   "nombre": "DKISS",
+   "pais": "es",
+   "alias": [
+    "DKISS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "dmax",
+   "tipo": "canal",
+   "nombre": "DMAX",
+   "pais": "es",
+   "alias": [
+    "DMAX"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "documentales-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Documentales por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "DOCUMENTALES POR MOVISTAR PLUS+",
+    "DOCUMENTALES POR M+",
+    "M+ DOCUMENTALES",
+    "MOVISTAR DOCUMENTALES",
+    "MOVISTAR+ DOCUMENTALES"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "drama-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Drama por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "DRAMA POR MOVISTAR PLUS+",
+    "DRAMA POR M+",
+    "M+ DRAMA",
+    "MOVISTAR DRAMA",
+    "MOVISTAR+ DRAMA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "dreamworks-channel",
+   "tipo": "canal",
+   "nombre": "DreamWorks",
+   "pais": "es",
+   "alias": [
+    "DREAMWORKS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "el-33",
+   "tipo": "canal",
+   "nombre": "El 33",
+   "pais": "es",
+   "alias": [
+    "EL 33"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "el-toro-tv",
+   "tipo": "canal",
+   "nombre": "El Toro TV",
+   "pais": "es",
+   "alias": [
+    "EL TORO TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "ellas-vamos-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Ellas Vamos por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "ELLAS VAMOS POR MOVISTAR PLUS+",
+    "ELLAS VAMOS POR M+",
+    "M+ ELLAS VAMOS",
+    "MOVISTAR ELLAS VAMOS",
+    "MOVISTAR+ ELLAS VAMOS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "energy",
+   "tipo": "canal",
+   "nombre": "Energy",
+   "pais": "es",
+   "alias": [
+    "ENERGY"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "escapa-tv",
+   "tipo": "canal",
+   "nombre": "Escapa TV",
+   "pais": "es",
+   "alias": [
+    "ESCAPA TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "esport-3",
+   "tipo": "canal",
+   "nombre": "Esport3",
+   "pais": "es",
+   "alias": [
+    "ESPORT3"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "etb-basque",
+   "tipo": "canal",
+   "nombre": "ETB Basque",
+   "pais": "es",
+   "alias": [
+    "ETB BASQUE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "etb1",
+   "tipo": "canal",
+   "nombre": "ETB 1",
+   "pais": "es",
+   "alias": [
+    "ETB 1"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "etb2",
+   "tipo": "canal",
+   "nombre": "ETB 2",
+   "pais": "es",
+   "alias": [
+    "ETB 2"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "etb3",
+   "tipo": "canal",
+   "nombre": "ETB 3",
+   "pais": "es",
+   "alias": [
+    "ETB 3"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "etb4",
+   "tipo": "canal",
+   "nombre": "ETB 4",
+   "pais": "es",
+   "alias": [
+    "ETB 4"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "eurosport-1",
+   "tipo": "canal",
+   "nombre": "Eurosport 1",
+   "pais": "es",
+   "alias": [
+    "EUROSPORT 1",
+    "EUROSPORT1"
+   ],
+   "estilos": [
+    "color",
+    "negativo",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "eurosport-2",
+   "tipo": "canal",
+   "nombre": "Eurosport 2",
+   "pais": "es",
+   "alias": [
+    "EUROSPORT 2"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "extreme-sports-channel",
+   "tipo": "canal",
+   "nombre": "Extreme Sports Channel",
+   "pais": "es",
+   "alias": [
+    "EXTREME SPORTS CHANNEL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "fashion-tv",
+   "tipo": "canal",
+   "nombre": "Fashion TV",
+   "pais": "es",
+   "alias": [
+    "FASHION TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "fast-and-fun-box",
+   "tipo": "canal",
+   "nombre": "Fast&FunBox",
+   "pais": "es",
+   "alias": [
+    "FAST&FUNBOX"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "fdf",
+   "tipo": "canal",
+   "nombre": "FDF",
+   "pais": "es",
+   "alias": [
+    "FDF"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "fibracat-tv",
+   "tipo": "canal",
+   "nombre": "Fibracat TV",
+   "pais": "es",
+   "alias": [
+    "FIBRACAT TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "fibwi4",
+   "tipo": "canal",
+   "nombre": "Fibwi4",
+   "pais": "es",
+   "alias": [
+    "FIBWI4"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "fight-box",
+   "tipo": "canal",
+   "nombre": "FightBox",
+   "pais": "es",
+   "alias": [
+    "FIGHTBOX"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "fight-sports",
+   "tipo": "canal",
+   "nombre": "Fight Sports",
+   "pais": "es",
+   "alias": [
+    "FIGHT SPORTS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "fox",
+   "tipo": "canal",
+   "nombre": "Fox",
+   "pais": "es",
+   "alias": [
+    "FOX"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "fox-life",
+   "tipo": "canal",
+   "nombre": "Fox Life",
+   "pais": "es",
+   "alias": [
+    "FOX LIFE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "galicia-2",
+   "tipo": "canal",
+   "nombre": "TVG 2",
+   "pais": "es",
+   "alias": [
+    "TVG 2"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "galicia",
+   "tipo": "canal",
+   "nombre": "TVG",
+   "pais": "es",
+   "alias": [
+    "TVG"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "game-toon",
+   "tipo": "canal",
+   "nombre": "Gametoon",
+   "pais": "es",
+   "alias": [
+    "GAMETOON"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "garage-tv",
+   "tipo": "canal",
+   "nombre": "Garage TV",
+   "pais": "es",
+   "alias": [
+    "GARAGE TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "gol",
+   "tipo": "canal",
+   "nombre": "GOL",
+   "pais": "es",
+   "alias": [
+    "GOL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "gol-play",
+   "tipo": "canal",
+   "nombre": "GOL PLAY",
+   "pais": "es",
+   "alias": [
+    "GOL PLAY"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "golf-2-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Golf 2 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "GOLF 2 POR MOVISTAR PLUS+",
+    "GOLF 2 POR M+",
+    "M+ GOLF 2",
+    "MOVISTAR GOLF 2",
+    "MOVISTAR+ GOLF 2"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "golf-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Golf por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "GOLF POR MOVISTAR PLUS+",
+    "GOLF POR M+",
+    "M+ GOLF",
+    "MOVISTAR GOLF",
+    "MOVISTAR+ GOLF"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "horse-tv",
+   "tipo": "canal",
+   "nombre": "Horse TV",
+   "pais": "es",
+   "alias": [
+    "HORSE TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "ib3",
+   "tipo": "canal",
+   "nombre": "IB3",
+   "pais": "es",
+   "alias": [
+    "IB3"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "iberalia-tv",
+   "tipo": "canal",
+   "nombre": "Iberalia TV",
+   "pais": "es",
+   "alias": [
+    "IBERALIA TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "indie-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Indie por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "INDIE POR MOVISTAR PLUS+",
+    "INDIE POR M+",
+    "M+ INDIE",
+    "MOVISTAR INDIE",
+    "MOVISTAR+ INDIE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "inti",
+   "tipo": "canal",
+   "nombre": "Inti TV",
+   "pais": "es",
+   "alias": [
+    "INTI TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "la-ocho",
+   "tipo": "canal",
+   "nombre": "La Ocho",
+   "pais": "es",
+   "alias": [
+    "LA OCHO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "la7",
+   "tipo": "canal",
+   "nombre": "La 7",
+   "pais": "es",
+   "alias": [
+    "LA 7"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "la8",
+   "tipo": "canal",
+   "nombre": "La 8",
+   "pais": "es",
+   "alias": [
+    "LA 8"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "laliga-tv-2-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "LaLiga TV 2 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "LALIGA TV 2 POR MOVISTAR PLUS+",
+    "LALIGA TV 2 POR M+",
+    "M+ LALIGA TV 2",
+    "MOVISTAR LALIGA TV 2",
+    "MOVISTAR+ LALIGA TV 2"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "laliga-tv-3-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "LaLiga TV 3 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "LALIGA TV 3 POR MOVISTAR PLUS+",
+    "LALIGA TV 3 POR M+",
+    "M+ LALIGA TV 3",
+    "MOVISTAR LALIGA TV 3",
+    "MOVISTAR+ LALIGA TV 3"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "laliga-tv-4-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "LaLiga TV 4 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "LALIGA TV 4 POR MOVISTAR PLUS+",
+    "LALIGA TV 4 POR M+",
+    "M+ LALIGA TV 4",
+    "MOVISTAR LALIGA TV 4",
+    "MOVISTAR+ LALIGA TV 4"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "laliga-tv-5-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "LaLiga TV 5 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "LALIGA TV 5 POR MOVISTAR PLUS+",
+    "LALIGA TV 5 POR M+",
+    "M+ LALIGA TV 5",
+    "MOVISTAR LALIGA TV 5",
+    "MOVISTAR+ LALIGA TV 5"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "laliga-tv-6-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "LaLiga TV 6 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "LALIGA TV 6 POR MOVISTAR PLUS+",
+    "LALIGA TV 6 POR M+",
+    "M+ LALIGA TV 6",
+    "MOVISTAR LALIGA TV 6",
+    "MOVISTAR+ LALIGA TV 6"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "laliga-tv-7-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "LaLiga TV 7 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "LALIGA TV 7 POR MOVISTAR PLUS+",
+    "LALIGA TV 7 POR M+",
+    "M+ LALIGA TV 7",
+    "MOVISTAR LALIGA TV 7",
+    "MOVISTAR+ LALIGA TV 7"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "laliga-tv-hypermotion-2",
+   "tipo": "canal",
+   "nombre": "LaLiga TV Hypermotion 2",
+   "pais": "es",
+   "alias": [
+    "LALIGA TV HYPERMOTION 2"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "laliga-tv-hypermotion-3",
+   "tipo": "canal",
+   "nombre": "LaLiga TV Hypermotion 3",
+   "pais": "es",
+   "alias": [
+    "LALIGA TV HYPERMOTION 3"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "laliga-tv-hypermotion-4",
+   "tipo": "canal",
+   "nombre": "LaLiga TV Hypermotion 4",
+   "pais": "es",
+   "alias": [
+    "LALIGA TV HYPERMOTION 4"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "laliga-tv-hypermotion-5",
+   "tipo": "canal",
+   "nombre": "LaLiga TV Hypermotion 5",
+   "pais": "es",
+   "alias": [
+    "LALIGA TV HYPERMOTION 5"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "laliga-tv-hypermotion",
+   "tipo": "canal",
+   "nombre": "LaLiga TV Hypermotion",
+   "pais": "es",
+   "alias": [
+    "LALIGA TV HYPERMOTION"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "laliga-tv-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "LaLiga TV por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "LALIGA TV POR M+",
+    "M+ LALIGA TV",
+    "MOVISTAR LALIGA",
+    "LALIGA POR M+",
+    "LALIGA TV POR MOVISTAR PLUS+",
+    "MOVISTAR LALIGA TV",
+    "MOVISTAR+ LALIGA TV"
+   ],
+   "estilos": [
+    "color",
+    "negativo",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "laotra",
+   "tipo": "canal",
+   "nombre": "LaOtra",
+   "pais": "es",
+   "alias": [
+    "LAOTRA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "lasexta",
    "tipo": "canal",
    "nombre": "laSexta",
    "pais": "es",
@@ -116,6 +2543,520 @@
    "estilos": [
     "color",
     "negativo",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "liga-de-campeones-10-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Liga de Campeones 10 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "LIGA DE CAMPEONES 10 POR MOVISTAR PLUS+",
+    "LIGA DE CAMPEONES 10 POR M+",
+    "M+ LIGA DE CAMPEONES 10",
+    "MOVISTAR LIGA DE CAMPEONES 10",
+    "MOVISTAR+ LIGA DE CAMPEONES 10"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "liga-de-campeones-11-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Liga de Campeones 11 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "LIGA DE CAMPEONES 11 POR MOVISTAR PLUS+",
+    "LIGA DE CAMPEONES 11 POR M+",
+    "M+ LIGA DE CAMPEONES 11",
+    "MOVISTAR LIGA DE CAMPEONES 11",
+    "MOVISTAR+ LIGA DE CAMPEONES 11"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "liga-de-campeones-12-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Liga de Campeones 12 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "LIGA DE CAMPEONES 12 POR MOVISTAR PLUS+",
+    "LIGA DE CAMPEONES 12 POR M+",
+    "M+ LIGA DE CAMPEONES 12",
+    "MOVISTAR LIGA DE CAMPEONES 12",
+    "MOVISTAR+ LIGA DE CAMPEONES 12"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "liga-de-campeones-13-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Liga de Campeones 13 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "LIGA DE CAMPEONES 13 POR MOVISTAR PLUS+",
+    "LIGA DE CAMPEONES 13 POR M+",
+    "M+ LIGA DE CAMPEONES 13",
+    "MOVISTAR LIGA DE CAMPEONES 13",
+    "MOVISTAR+ LIGA DE CAMPEONES 13"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "liga-de-campeones-14-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Liga de Campeones 14 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "LIGA DE CAMPEONES 14 POR MOVISTAR PLUS+",
+    "LIGA DE CAMPEONES 14 POR M+",
+    "M+ LIGA DE CAMPEONES 14",
+    "MOVISTAR LIGA DE CAMPEONES 14",
+    "MOVISTAR+ LIGA DE CAMPEONES 14"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "liga-de-campeones-15-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Liga de Campeones 15 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "LIGA DE CAMPEONES 15 POR MOVISTAR PLUS+",
+    "LIGA DE CAMPEONES 15 POR M+",
+    "M+ LIGA DE CAMPEONES 15",
+    "MOVISTAR LIGA DE CAMPEONES 15",
+    "MOVISTAR+ LIGA DE CAMPEONES 15"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "liga-de-campeones-16-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Liga de Campeones 16 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "LIGA DE CAMPEONES 16 POR MOVISTAR PLUS+",
+    "LIGA DE CAMPEONES 16 POR M+",
+    "M+ LIGA DE CAMPEONES 16",
+    "MOVISTAR LIGA DE CAMPEONES 16",
+    "MOVISTAR+ LIGA DE CAMPEONES 16"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "liga-de-campeones-17-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Liga de Campeones 17 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "LIGA DE CAMPEONES 17 POR MOVISTAR PLUS+",
+    "LIGA DE CAMPEONES 17 POR M+",
+    "M+ LIGA DE CAMPEONES 17",
+    "MOVISTAR LIGA DE CAMPEONES 17",
+    "MOVISTAR+ LIGA DE CAMPEONES 17"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "liga-de-campeones-3-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Liga de Campeones 3 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "LIGA DE CAMPEONES 3 POR MOVISTAR PLUS+",
+    "LIGA DE CAMPEONES 3 POR M+",
+    "M+ LIGA DE CAMPEONES 3",
+    "MOVISTAR LIGA DE CAMPEONES 3",
+    "MOVISTAR+ LIGA DE CAMPEONES 3"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "liga-de-campeones-4-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Liga de Campeones 4 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "LIGA DE CAMPEONES 4 POR MOVISTAR PLUS+",
+    "LIGA DE CAMPEONES 4 POR M+",
+    "M+ LIGA DE CAMPEONES 4",
+    "MOVISTAR LIGA DE CAMPEONES 4",
+    "MOVISTAR+ LIGA DE CAMPEONES 4"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "liga-de-campeones-5-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Liga de Campeones 5 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "LIGA DE CAMPEONES 5 POR MOVISTAR PLUS+",
+    "LIGA DE CAMPEONES 5 POR M+",
+    "M+ LIGA DE CAMPEONES 5",
+    "MOVISTAR LIGA DE CAMPEONES 5",
+    "MOVISTAR+ LIGA DE CAMPEONES 5"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "liga-de-campeones-6-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Liga de Campeones 6 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "LIGA DE CAMPEONES 6 POR MOVISTAR PLUS+",
+    "LIGA DE CAMPEONES 6 POR M+",
+    "M+ LIGA DE CAMPEONES 6",
+    "MOVISTAR LIGA DE CAMPEONES 6",
+    "MOVISTAR+ LIGA DE CAMPEONES 6"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "liga-de-campeones-7-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Liga de Campeones 7 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "LIGA DE CAMPEONES 7 POR MOVISTAR PLUS+",
+    "LIGA DE CAMPEONES 7 POR M+",
+    "M+ LIGA DE CAMPEONES 7",
+    "MOVISTAR LIGA DE CAMPEONES 7",
+    "MOVISTAR+ LIGA DE CAMPEONES 7"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "liga-de-campeones-8-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Liga de Campeones 8 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "LIGA DE CAMPEONES 8 POR MOVISTAR PLUS+",
+    "LIGA DE CAMPEONES 8 POR M+",
+    "M+ LIGA DE CAMPEONES 8",
+    "MOVISTAR LIGA DE CAMPEONES 8",
+    "MOVISTAR+ LIGA DE CAMPEONES 8"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "liga-de-campeones-9-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Liga de Campeones 9 por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "LIGA DE CAMPEONES 9 POR MOVISTAR PLUS+",
+    "LIGA DE CAMPEONES 9 POR M+",
+    "M+ LIGA DE CAMPEONES 9",
+    "MOVISTAR LIGA DE CAMPEONES 9",
+    "MOVISTAR+ LIGA DE CAMPEONES 9"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "liga-de-campeones-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Liga de Campeones por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "LIGA DE CAMPEONES POR MOVISTAR PLUS+",
+    "LIGA DE CAMPEONES POR M+",
+    "M+ LIGA DE CAMPEONES",
+    "MOVISTAR LIGA DE CAMPEONES",
+    "MOVISTAR+ LIGA DE CAMPEONES"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "localia",
+   "tipo": "canal",
+   "nombre": "Localia",
+   "pais": "es",
+   "alias": [
+    "LOCALIA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "lolly-kids",
+   "tipo": "canal",
+   "nombre": "Lolly Kids",
+   "pais": "es",
+   "alias": [
+    "LOLLY KIDS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "love-nature",
+   "tipo": "canal",
+   "nombre": "Love Nature",
+   "pais": "es",
+   "alias": [
+    "LOVE NATURE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "lux-mallorca-tv",
+   "tipo": "canal",
+   "nombre": "Lux Mallorca",
+   "pais": "es",
+   "alias": [
+    "LUX MALLORCA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "mega",
+   "tipo": "canal",
+   "nombre": "Mega",
+   "pais": "es",
+   "alias": [
+    "MEGA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "mezzo",
+   "tipo": "canal",
+   "nombre": "Mezzo",
+   "pais": "es",
+   "alias": [
+    "MEZZO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "mezzo-live",
+   "tipo": "canal",
+   "nombre": "Mezzo Live",
+   "pais": "es",
+   "alias": [
+    "MEZZO LIVE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "mirame-tv",
+   "tipo": "canal",
+   "nombre": "Mírame TV",
+   "pais": "es",
+   "alias": [
+    "MÍRAME TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "moto-adv",
+   "tipo": "canal",
+   "nombre": "Moto Adv",
+   "pais": "es",
+   "alias": [
+    "MOTO ADV"
+   ],
+   "estilos": [
+    "color",
     "blanco",
     "negro"
    ],
@@ -146,19 +3087,15 @@
    ]
   },
   {
-   "id": "laliga-tv-m",
+   "id": "mtv-00s",
    "tipo": "canal",
-   "nombre": "LaLiga TV por M+",
+   "nombre": "MTV 00s",
    "pais": "es",
    "alias": [
-    "LALIGA TV POR M+",
-    "M+ LALIGA TV",
-    "MOVISTAR LALIGA",
-    "LALIGA POR M+"
+    "MTV 00S"
    ],
    "estilos": [
     "color",
-    "negativo",
     "blanco",
     "negro"
    ],
@@ -168,17 +3105,787 @@
    ]
   },
   {
-   "id": "eurosport-1",
+   "id": "mtv",
    "tipo": "canal",
-   "nombre": "Eurosport 1",
+   "nombre": "MTV",
    "pais": "es",
    "alias": [
-    "EUROSPORT 1",
-    "EUROSPORT1"
+    "MTV"
    ],
    "estilos": [
     "color",
-    "negativo",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "mtv-live",
+   "tipo": "canal",
+   "nombre": "MTV Live",
+   "pais": "es",
+   "alias": [
+    "MTV LIVE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "musica-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Música por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "MÚSICA POR MOVISTAR PLUS+",
+    "MÚSICA POR M+",
+    "M+ MÚSICA",
+    "MOVISTAR MÚSICA",
+    "MOVISTAR+ MÚSICA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "my-zen-tv",
+   "tipo": "canal",
+   "nombre": "MyZen TV",
+   "pais": "es",
+   "alias": [
+    "MYZEN TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "national-geographic",
+   "tipo": "canal",
+   "nombre": "National Geographic",
+   "pais": "es",
+   "alias": [
+    "NATIONAL GEOGRAPHIC"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "national-geographic-wild",
+   "tipo": "canal",
+   "nombre": "Nat Geo Wild",
+   "pais": "es",
+   "alias": [
+    "NAT GEO WILD"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "nautical-channel",
+   "tipo": "canal",
+   "nombre": "Nautical Channel",
+   "pais": "es",
+   "alias": [
+    "NAUTICAL CHANNEL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "navarra-television-2",
+   "tipo": "canal",
+   "nombre": "Navarra TV 2",
+   "pais": "es",
+   "alias": [
+    "NAVARRA TV 2"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "navarra-television",
+   "tipo": "canal",
+   "nombre": "Navarra TV",
+   "pais": "es",
+   "alias": [
+    "NAVARRA TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "negocios",
+   "tipo": "canal",
+   "nombre": "Negocios TV",
+   "pais": "es",
+   "alias": [
+    "NEGOCIOS TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "neox",
+   "tipo": "canal",
+   "nombre": "Neox",
+   "pais": "es",
+   "alias": [
+    "NEOX"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "nick-jr",
+   "tipo": "canal",
+   "nombre": "Nick Jr.",
+   "pais": "es",
+   "alias": [
+    "NICK JR."
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "nickelodeon",
+   "tipo": "canal",
+   "nombre": "Nickelodeon",
+   "pais": "es",
+   "alias": [
+    "NICKELODEON"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "nova",
+   "tipo": "canal",
+   "nombre": "Nova",
+   "pais": "es",
+   "alias": [
+    "NOVA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "odisea",
+   "tipo": "canal",
+   "nombre": "Odisea",
+   "pais": "es",
+   "alias": [
+    "ODISEA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "originales-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Originales por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "ORIGINALES POR MOVISTAR PLUS+",
+    "ORIGINALES POR M+",
+    "M+ ORIGINALES",
+    "MOVISTAR ORIGINALES",
+    "MOVISTAR+ ORIGINALES"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "out-tv",
+   "tipo": "canal",
+   "nombre": "OUTtv",
+   "pais": "es",
+   "alias": [
+    "OUTTV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "paramount-network",
+   "tipo": "canal",
+   "nombre": "Paramount Network",
+   "pais": "es",
+   "alias": [
+    "PARAMOUNT NETWORK"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "playboy-tv",
+   "tipo": "canal",
+   "nombre": "Playboy TV",
+   "pais": "es",
+   "alias": [
+    "PLAYBOY TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "popular-tv-cantabria",
+   "tipo": "canal",
+   "nombre": "Popular TV Cantabria",
+   "pais": "es",
+   "alias": [
+    "POPULAR TV CANTABRIA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "popular-tv-la-rioja",
+   "tipo": "canal",
+   "nombre": "Popular TV La Rioja",
+   "pais": "es",
+   "alias": [
+    "POPULAR TV LA RIOJA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "popular-tv-melilla",
+   "tipo": "canal",
+   "nombre": "Popular TV Melilla",
+   "pais": "es",
+   "alias": [
+    "POPULAR TV MELILLA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "qwest-tv-mix",
+   "tipo": "canal",
+   "nombre": "Qwest TV Mix",
+   "pais": "es",
+   "alias": [
+    "QWEST TV MIX"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "real-madrid-tv",
+   "tipo": "canal",
+   "nombre": "Real Madrid TV",
+   "pais": "es",
+   "alias": [
+    "REAL MADRID TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "rtvce",
+   "tipo": "canal",
+   "nombre": "RTVCE",
+   "pais": "es",
+   "alias": [
+    "RTVCE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "run-time",
+   "tipo": "canal",
+   "nombre": "Runtime",
+   "pais": "es",
+   "alias": [
+    "RUNTIME"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "selekt",
+   "tipo": "canal",
+   "nombre": "Selekt",
+   "pais": "es",
+   "alias": [
+    "SELEKT"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "series-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Series por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "SERIES POR MOVISTAR PLUS+",
+    "SERIES POR M+",
+    "M+ SERIES",
+    "MOVISTAR SERIES",
+    "MOVISTAR+ SERIES"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "sol-musica",
+   "tipo": "canal",
+   "nombre": "Sol Música",
+   "pais": "es",
+   "alias": [
+    "SOL MÚSICA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "somos",
+   "tipo": "canal",
+   "nombre": "Somos",
+   "pais": "es",
+   "alias": [
+    "SOMOS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "speed-factor",
+   "tipo": "canal",
+   "nombre": "Speed Factor",
+   "pais": "es",
+   "alias": [
+    "SPEED FACTOR"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "squirrel-dos",
+   "tipo": "canal",
+   "nombre": "Squirrel Dos",
+   "pais": "es",
+   "alias": [
+    "SQUIRREL DOS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "star",
+   "tipo": "canal",
+   "nombre": "Star Channel",
+   "pais": "es",
+   "alias": [
+    "STAR CHANNEL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "stingray-classica",
+   "tipo": "canal",
+   "nombre": "Stingray Classica",
+   "pais": "es",
+   "alias": [
+    "STINGRAY CLASSICA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "stingray-djazz",
+   "tipo": "canal",
+   "nombre": "Stingray Djazz",
+   "pais": "es",
+   "alias": [
+    "STINGRAY DJAZZ"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "stingray-festival-4k",
+   "tipo": "canal",
+   "nombre": "Stingray Festival 4K",
+   "pais": "es",
+   "alias": [
+    "STINGRAY FESTIVAL 4K"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "stingray-iconcerts",
+   "tipo": "canal",
+   "nombre": "Stingray iConcerts",
+   "pais": "es",
+   "alias": [
+    "STINGRAY ICONCERTS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "sundance-tv",
+   "tipo": "canal",
+   "nombre": "SundanceTV",
+   "pais": "es",
+   "alias": [
+    "SUNDANCETV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "super3-el-33",
+   "tipo": "canal",
+   "nombre": "Super3 / El 33",
+   "pais": "es",
+   "alias": [
+    "SUPER3 / EL 33"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "super3",
+   "tipo": "canal",
+   "nombre": "Super3",
+   "pais": "es",
+   "alias": [
+    "SUPER3"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "suspense-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Suspense por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "SUSPENSE POR MOVISTAR PLUS+",
+    "SUSPENSE POR M+",
+    "M+ SUSPENSE",
+    "MOVISTAR SUSPENSE",
+    "MOVISTAR+ SUSPENSE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "syfy",
+   "tipo": "canal",
+   "nombre": "SYFY",
+   "pais": "es",
+   "alias": [
+    "SYFY"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "tcm",
+   "tipo": "canal",
+   "nombre": "TCM",
+   "pais": "es",
+   "alias": [
+    "TCM"
+   ],
+   "estilos": [
+    "color",
     "blanco",
     "negro"
    ],
@@ -195,6 +3902,482 @@
    "alias": [
     "TELEDEPORTE",
     "TDP"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "tef-televisio-deivissa-i-formentera",
+   "tipo": "canal",
+   "nombre": "TEF Televisió d'Eivissa i Formentera",
+   "pais": "es",
+   "alias": [
+    "TEF TELEVISIÓ D'EIVISSA I FORMENTERA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "tele-madrid",
+   "tipo": "canal",
+   "nombre": "Telemadrid",
+   "pais": "es",
+   "alias": [
+    "TELEMADRID"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "telecinco",
+   "tipo": "canal",
+   "nombre": "Telecinco",
+   "pais": "es",
+   "alias": [
+    "TELECINCO",
+    "T5"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "television-canaria",
+   "tipo": "canal",
+   "nombre": "Televisión Canaria",
+   "pais": "es",
+   "alias": [
+    "TELEVISIÓN CANARIA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "television-melilla",
+   "tipo": "canal",
+   "nombre": "Televisión Melilla",
+   "pais": "es",
+   "alias": [
+    "TELEVISIÓN MELILLA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "television-murciana",
+   "tipo": "canal",
+   "nombre": "Televisión Murciana",
+   "pais": "es",
+   "alias": [
+    "TELEVISIÓN MURCIANA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "ten",
+   "tipo": "canal",
+   "nombre": "TEN",
+   "pais": "es",
+   "alias": [
+    "TEN"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "tnt",
+   "tipo": "canal",
+   "nombre": "TNT",
+   "pais": "es",
+   "alias": [
+    "TNT"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "toros",
+   "tipo": "canal",
+   "nombre": "Toros",
+   "pais": "es",
+   "alias": [
+    "TOROS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "tpa",
+   "tipo": "canal",
+   "nombre": "TPA",
+   "pais": "es",
+   "alias": [
+    "TPA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "tpa7",
+   "tipo": "canal",
+   "nombre": "TPA7",
+   "pais": "es",
+   "alias": [
+    "TPA7"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "tpa8",
+   "tipo": "canal",
+   "nombre": "TPA8",
+   "pais": "es",
+   "alias": [
+    "TPA8"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "tpa9",
+   "tipo": "canal",
+   "nombre": "TPA9",
+   "pais": "es",
+   "alias": [
+    "TPA9"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "trace-sport-stars",
+   "tipo": "canal",
+   "nombre": "Trace Sport Stars",
+   "pais": "es",
+   "alias": [
+    "TRACE SPORT STARS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "trece",
+   "tipo": "canal",
+   "nombre": "TRECE",
+   "pais": "es",
+   "alias": [
+    "TRECE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "tv3-cat",
+   "tipo": "canal",
+   "nombre": "TV3",
+   "pais": "es",
+   "alias": [
+    "TV3"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "tve-1",
+   "tipo": "canal",
+   "nombre": "La 1",
+   "pais": "es",
+   "alias": [
+    "LA 1",
+    "LA1",
+    "TVE 1",
+    "TVE1"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "tve-2-cat",
+   "tipo": "canal",
+   "nombre": "La 2 Cat",
+   "pais": "es",
+   "alias": [
+    "LA 2 CAT"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "tve-2",
+   "tipo": "canal",
+   "nombre": "La 2",
+   "pais": "es",
+   "alias": [
+    "LA 2"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "tvr",
+   "tipo": "canal",
+   "nombre": "TVR",
+   "pais": "es",
+   "alias": [
+    "TVR"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "u-beat",
+   "tipo": "canal",
+   "nombre": "U-Beat",
+   "pais": "es",
+   "alias": [
+    "U-BEAT"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "vamos-por-movistar-plus",
+   "tipo": "canal",
+   "nombre": "Vamos por Movistar Plus+",
+   "pais": "es",
+   "alias": [
+    "VAMOS POR MOVISTAR PLUS+",
+    "VAMOS POR M+",
+    "M+ VAMOS",
+    "MOVISTAR VAMOS",
+    "MOVISTAR+ VAMOS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "veo7",
+   "tipo": "canal",
+   "nombre": "Veo7",
+   "pais": "es",
+   "alias": [
+    "VEO7"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "viajar",
+   "tipo": "canal",
+   "nombre": "Viajar",
+   "pais": "es",
+   "alias": [
+    "VIAJAR"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "warner-tv",
+   "tipo": "canal",
+   "nombre": "Warner TV",
+   "pais": "es",
+   "alias": [
+    "WARNER TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "xtrm",
+   "tipo": "canal",
+   "nombre": "XTRM",
+   "pais": "es",
+   "alias": [
+    "XTRM"
    ],
    "estilos": [
     "color",
@@ -346,5 +4529,6 @@
     384
    ]
   }
- ]
+ ],
+ "version": 1
 }
