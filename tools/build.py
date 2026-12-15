@@ -43,10 +43,15 @@ TYPES = {
     "canal": {"dir": "canales", "canvas": (512, 256), "pad": 0.07, "k": 200, "a": 0.35},
     "escudo": {"dir": "escudos", "canvas": (384, 384), "pad": 0.06, "k": 300, "a": 0.5},
     "competicion": {"dir": "competiciones", "canvas": (384, 384), "pad": 0.06, "k": 290, "a": 0.5},
+    # Banderas redondas: todas el lienzo entero, y sólo en color (en blanco serían un disco).
+    "bandera": {"dir": "banderas", "canvas": (384, 384), "pad": 0.0, "k": 10000, "a": 0.5, "mono": False},
 }
 SMALL = 0.5           # la versión pequeña, a la mitad
 WORK = 2400           # lado largo del logo recortado al trabajar la máscara
 INK = {"blanco": (255, 255, 255), "negro": (0, 0, 0)}
+# Lo que pasa de cada entrada al catálogo. `espn_mas`: otros ids de ESPN con el mismo escudo
+# (el equipo femenino); `espn_codigo`: el de una selección en las banderas de ESPN («esp»).
+KEEP = ("id", "tipo", "nombre", "alias", "pais", "colores", "espn", "espn_mas", "espn_codigo")
 
 
 def render(path: Path, long_side: int) -> np.ndarray:
@@ -336,6 +341,13 @@ def build(entry: dict) -> dict:
         save(placed, folder, "negativo")
         styles.append("negativo")
 
+    if not t.get("mono", True):
+        out = {k: v for k, v in entry.items() if k in KEEP}
+        out["estilos"] = styles
+        out["lienzo"] = list(t["canvas"])
+        out["_mono"] = None
+        return out
+
     mono_src = color
     if entry.get("mono_desde"):
         mono_src = render(SRC / entry["mono_desde"], WORK)
@@ -345,7 +357,7 @@ def build(entry: dict) -> dict:
         save(placed, folder, style)
         styles.append(style)
 
-    out = {k: v for k, v in entry.items() if k in ("id", "tipo", "nombre", "alias", "pais", "colores", "espn")}
+    out = {k: v for k, v in entry.items() if k in KEEP}
     out["estilos"] = styles
     out["lienzo"] = list(t["canvas"])
     out["_mono"] = info

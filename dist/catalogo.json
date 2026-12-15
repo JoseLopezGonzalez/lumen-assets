@@ -1,6 +1,7 @@
 {
  "formato": 1,
- "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v5/dist/",
+ "version": 6,
+ "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v6/dist/",
  "tipos": {
   "canal": {
    "carpeta": "canales",
@@ -18,6 +19,13 @@
   },
   "competicion": {
    "carpeta": "competiciones",
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  "bandera": {
+   "carpeta": "banderas",
    "lienzo": [
     384,
     384
@@ -4539,6 +4547,9 @@
     "MAD"
    ],
    "espn": "86",
+   "espn_mas": [
+    "21128"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -4562,6 +4573,9 @@
     "BAR"
    ],
    "espn": "83",
+   "espn_mas": [
+    "20091"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -4586,6 +4600,9 @@
     "ATL"
    ],
    "espn": "1068",
+   "espn_mas": [
+    "20093"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -4647,6 +4664,9 @@
     "ALAVÉS"
    ],
    "espn": "96",
+   "espn_mas": [
+    "21378"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -4668,6 +4688,9 @@
     "ATH"
    ],
    "espn": "93",
+   "espn_mas": [
+    "21372"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -4710,6 +4733,9 @@
     "DEP"
    ],
    "espn": "90",
+   "espn_mas": [
+    "21145"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -4750,6 +4776,9 @@
     "ESP"
    ],
    "espn": "88",
+   "espn_mas": [
+    "21154"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -4895,6 +4924,9 @@
     "SOC"
    ],
    "espn": "89",
+   "espn_mas": [
+    "21428"
+   ],
    "estilos": [
     "color",
     "negativo",
@@ -4917,6 +4949,9 @@
     "SEV"
    ],
    "espn": "243",
+   "espn_mas": [
+    "21424"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -4937,6 +4972,9 @@
     "VAL"
    ],
    "espn": "94",
+   "espn_mas": [
+    "21374"
+   ],
    "estilos": [
     "color",
     "negativo",
@@ -5136,6 +5174,9 @@
     "EIB"
    ],
    "espn": "3752",
+   "espn_mas": [
+    "21376"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -5216,6 +5257,9 @@
     "GRN"
    ],
    "espn": "3747",
+   "espn_mas": [
+    "21140"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -5381,6 +5425,9 @@
     "TEN"
    ],
    "espn": "245",
+   "espn_mas": [
+    "131393"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -5422,6 +5469,9 @@
     "ROM"
    ],
    "espn": "104",
+   "espn_mas": [
+    "21685"
+   ],
    "estilos": [
     "color",
     "negativo",
@@ -5443,6 +5493,9 @@
     "ARS"
    ],
    "espn": "359",
+   "espn_mas": [
+    "19973"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -5485,6 +5538,9 @@
     "BMU"
    ],
    "espn": "132",
+   "espn_mas": [
+    "20103"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -5669,6 +5725,9 @@
     "INT"
    ],
    "espn": "110",
+   "espn_mas": [
+    "131635"
+   ],
    "estilos": [
     "color",
     "negativo",
@@ -5772,6 +5831,9 @@
     "MCI"
    ],
    "espn": "382",
+   "espn_mas": [
+    "19257"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -5853,6 +5915,9 @@
     "PSG"
    ],
    "espn": "160",
+   "espn_mas": [
+    "19258"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -7908,7 +7973,7004 @@
     512,
     256
    ]
+  },
+  {
+   "id": "afc-bournemouth",
+   "tipo": "escudo",
+   "nombre": "AFC Bournemouth",
+   "alias": [
+    "AFC BOURNEMOUTH",
+    "BOURNEMOUTH"
+   ],
+   "espn": "349",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "brentford",
+   "tipo": "escudo",
+   "nombre": "Brentford",
+   "alias": [
+    "BRENTFORD"
+   ],
+   "espn": "337",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "brighton-hove-albion",
+   "tipo": "escudo",
+   "nombre": "Brighton & Hove Albion",
+   "alias": [
+    "BRIGHTON & HOVE ALBION",
+    "BRIGHTON"
+   ],
+   "espn": "331",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "chelsea",
+   "tipo": "escudo",
+   "nombre": "Chelsea",
+   "alias": [
+    "CHELSEA"
+   ],
+   "espn": "363",
+   "espn_mas": [
+    "19970"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "coventry-city",
+   "tipo": "escudo",
+   "nombre": "Coventry City",
+   "alias": [
+    "COVENTRY CITY",
+    "COVENTRY"
+   ],
+   "espn": "388",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "crystal-palace",
+   "tipo": "escudo",
+   "nombre": "Crystal Palace",
+   "alias": [
+    "CRYSTAL PALACE",
+    "C PALACE"
+   ],
+   "espn": "384",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "everton",
+   "tipo": "escudo",
+   "nombre": "Everton",
+   "alias": [
+    "EVERTON"
+   ],
+   "espn": "368",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "fulham",
+   "tipo": "escudo",
+   "nombre": "Fulham",
+   "alias": [
+    "FULHAM"
+   ],
+   "espn": "370",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "hull-city",
+   "tipo": "escudo",
+   "nombre": "Hull City",
+   "alias": [
+    "HULL CITY",
+    "HULL"
+   ],
+   "espn": "306",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ipswich-town",
+   "tipo": "escudo",
+   "nombre": "Ipswich Town",
+   "alias": [
+    "IPSWICH TOWN",
+    "IPSWICH"
+   ],
+   "espn": "373",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "leeds-united",
+   "tipo": "escudo",
+   "nombre": "Leeds United",
+   "alias": [
+    "LEEDS UNITED",
+    "LEEDS"
+   ],
+   "espn": "357",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "newcastle-united",
+   "tipo": "escudo",
+   "nombre": "Newcastle United",
+   "alias": [
+    "NEWCASTLE UNITED",
+    "NEWCASTLE"
+   ],
+   "espn": "361",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "nottingham-forest",
+   "tipo": "escudo",
+   "nombre": "Nottingham Forest",
+   "alias": [
+    "NOTTINGHAM FOREST",
+    "NOTTM FOREST",
+    "NOTTINGHAM"
+   ],
+   "espn": "393",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sunderland",
+   "tipo": "escudo",
+   "nombre": "Sunderland",
+   "alias": [
+    "SUNDERLAND"
+   ],
+   "espn": "366",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tottenham-hotspur",
+   "tipo": "escudo",
+   "nombre": "Tottenham Hotspur",
+   "alias": [
+    "TOTTENHAM HOTSPUR",
+    "TOTTENHAM",
+    "SPURS"
+   ],
+   "espn": "367",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ac-milan",
+   "tipo": "escudo",
+   "nombre": "AC Milan",
+   "alias": [
+    "AC MILAN",
+    "MILAN"
+   ],
+   "espn": "103",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "atalanta",
+   "tipo": "escudo",
+   "nombre": "Atalanta",
+   "alias": [
+    "ATALANTA"
+   ],
+   "espn": "105",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bologna",
+   "tipo": "escudo",
+   "nombre": "Bolonia",
+   "alias": [
+    "BOLONIA",
+    "BOLOGNA"
+   ],
+   "espn": "107",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cagliari",
+   "tipo": "escudo",
+   "nombre": "Cagliari",
+   "alias": [
+    "CAGLIARI"
+   ],
+   "espn": "2925",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "fiorentina",
+   "tipo": "escudo",
+   "nombre": "Fiorentina",
+   "alias": [
+    "FIORENTINA"
+   ],
+   "espn": "109",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "frosinone",
+   "tipo": "escudo",
+   "nombre": "Frosinone",
+   "alias": [
+    "FROSINONE"
+   ],
+   "espn": "4057",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "genoa",
+   "tipo": "escudo",
+   "nombre": "Génova",
+   "alias": [
+    "GÉNOVA",
+    "GENOA",
+    "GENOVA"
+   ],
+   "espn": "3263",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "juventus",
+   "tipo": "escudo",
+   "nombre": "Juventus",
+   "alias": [
+    "JUVENTUS",
+    "JUVE"
+   ],
+   "espn": "111",
+   "espn_mas": [
+    "20092"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "lazio",
+   "tipo": "escudo",
+   "nombre": "Lazio",
+   "alias": [
+    "LAZIO"
+   ],
+   "espn": "112",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "lecce",
+   "tipo": "escudo",
+   "nombre": "Lecce",
+   "alias": [
+    "LECCE"
+   ],
+   "espn": "113",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "monza",
+   "tipo": "escudo",
+   "nombre": "Monza",
+   "alias": [
+    "MONZA"
+   ],
+   "espn": "4007",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "parma",
+   "tipo": "escudo",
+   "nombre": "Parma",
+   "alias": [
+    "PARMA"
+   ],
+   "espn": "115",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sassuolo",
+   "tipo": "escudo",
+   "nombre": "Sassuolo",
+   "alias": [
+    "SASSUOLO"
+   ],
+   "espn": "3997",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "torino",
+   "tipo": "escudo",
+   "nombre": "Torino",
+   "alias": [
+    "TORINO",
+    "TURIN"
+   ],
+   "espn": "239",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "udinese",
+   "tipo": "escudo",
+   "nombre": "Udinese",
+   "alias": [
+    "UDINESE"
+   ],
+   "espn": "118",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "venezia",
+   "tipo": "escudo",
+   "nombre": "Venezia",
+   "alias": [
+    "VENEZIA"
+   ],
+   "espn": "17530",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "union-berlin",
+   "tipo": "escudo",
+   "nombre": "1. FC Union Berlin",
+   "alias": [
+    "1. FC UNION BERLIN",
+    "UNION BERLIN"
+   ],
+   "espn": "598",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bayer-leverkusen",
+   "tipo": "escudo",
+   "nombre": "Bayer Leverkusen",
+   "alias": [
+    "BAYER LEVERKUSEN",
+    "LEVERKUSEN"
+   ],
+   "espn": "131",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "borussia-monchengladbach",
+   "tipo": "escudo",
+   "nombre": "Borussia Monchengladbach",
+   "alias": [
+    "BORUSSIA MONCHENGLADBACH",
+    "BORUSSIA MÖNCHENGLADBACH",
+    "GLADBACH"
+   ],
+   "espn": "268",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "eintracht-frankfurt",
+   "tipo": "escudo",
+   "nombre": "Eintracht Frankfurt",
+   "alias": [
+    "EINTRACHT FRANKFURT",
+    "FRANKFURT",
+    "EINTRACHT FRANCFORT",
+    "EINTRACHT"
+   ],
+   "espn": "125",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "fc-augsburg",
+   "tipo": "escudo",
+   "nombre": "F. C. Augsburgo",
+   "alias": [
+    "F. C. AUGSBURGO",
+    "FC AUGSBURG",
+    "AUGSBURGO",
+    "AUGSBURG"
+   ],
+   "espn": "3841",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "fc-cologne",
+   "tipo": "escudo",
+   "nombre": "FC Cologne",
+   "alias": [
+    "FC COLOGNE",
+    "COLOGNE",
+    "COLONIA",
+    "FC COLONIA",
+    "1 FC KOLN",
+    "FC KOLN"
+   ],
+   "espn": "122",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "hamburg-sv",
+   "tipo": "escudo",
+   "nombre": "Hamburg SV",
+   "alias": [
+    "HAMBURG SV",
+    "HAMBURG",
+    "HAMBURGO",
+    "HAMBURGER SV",
+    "HSV"
+   ],
+   "espn": "127",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mainz",
+   "tipo": "escudo",
+   "nombre": "Mainz",
+   "alias": [
+    "MAINZ",
+    "MAINZ 05",
+    "MAGUNCIA"
+   ],
+   "espn": "2950",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sc-freiburg",
+   "tipo": "escudo",
+   "nombre": "SC Freiburg",
+   "alias": [
+    "SC FREIBURG",
+    "FREIBURG",
+    "FRIBURGO"
+   ],
+   "espn": "126",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sc-paderborn-07",
+   "tipo": "escudo",
+   "nombre": "SC Paderborn 07",
+   "alias": [
+    "SC PADERBORN 07",
+    "PADERBORN"
+   ],
+   "espn": "3307",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sv-elversberg",
+   "tipo": "escudo",
+   "nombre": "SV Elversberg",
+   "alias": [
+    "SV ELVERSBERG",
+    "ELVERSBERG"
+   ],
+   "espn": "10388",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "schalke-04",
+   "tipo": "escudo",
+   "nombre": "Schalke 04",
+   "alias": [
+    "SCHALKE 04",
+    "SCHALKE"
+   ],
+   "espn": "133",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tsg-hoffenheim",
+   "tipo": "escudo",
+   "nombre": "TSG Hoffenheim",
+   "alias": [
+    "TSG HOFFENHEIM",
+    "HOFFENHEIM"
+   ],
+   "espn": "7911",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "werder-bremen",
+   "tipo": "escudo",
+   "nombre": "Werder Bremen",
+   "alias": [
+    "WERDER BREMEN",
+    "BREMEN"
+   ],
+   "espn": "137",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "aj-auxerre",
+   "tipo": "escudo",
+   "nombre": "AJ Auxerre",
+   "alias": [
+    "AJ AUXERRE",
+    "AUXERRE"
+   ],
+   "espn": "172",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "as-monaco",
+   "tipo": "escudo",
+   "nombre": "AS Mónaco",
+   "alias": [
+    "AS MÓNACO",
+    "AS MONACO",
+    "MÓNACO",
+    "MONACO"
+   ],
+   "espn": "174",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "angers",
+   "tipo": "escudo",
+   "nombre": "Angers",
+   "alias": [
+    "ANGERS"
+   ],
+   "espn": "7868",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "brest",
+   "tipo": "escudo",
+   "nombre": "Brest",
+   "alias": [
+    "BREST",
+    "STADE BRESTOIS"
+   ],
+   "espn": "6997",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "le-havre-ac",
+   "tipo": "escudo",
+   "nombre": "Le Havre AC",
+   "alias": [
+    "LE HAVRE AC"
+   ],
+   "espn": "3236",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "le-mans",
+   "tipo": "escudo",
+   "nombre": "Le Mans",
+   "alias": [
+    "LE MANS"
+   ],
+   "espn": "2697",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "lorient",
+   "tipo": "escudo",
+   "nombre": "Lorient",
+   "alias": [
+    "LORIENT"
+   ],
+   "espn": "273",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "lyon",
+   "tipo": "escudo",
+   "nombre": "Lyon",
+   "alias": [
+    "LYON",
+    "OLYMPIQUE DE LYON",
+    "OLYMPIQUE LYONNAIS"
+   ],
+   "espn": "167",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "marseille",
+   "tipo": "escudo",
+   "nombre": "Marseille",
+   "alias": [
+    "MARSEILLE",
+    "MARSELLA",
+    "OLYMPIQUE DE MARSELLA",
+    "OLYMPIQUE MARSEILLE"
+   ],
+   "espn": "176",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "nice",
+   "tipo": "escudo",
+   "nombre": "Nice",
+   "alias": [
+    "NICE",
+    "NIZA",
+    "OGC NICE"
+   ],
+   "espn": "2502",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "paris-fc",
+   "tipo": "escudo",
+   "nombre": "Paris FC",
+   "alias": [
+    "PARIS FC"
+   ],
+   "espn": "6851",
+   "espn_mas": [
+    "21640"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "stade-rennais",
+   "tipo": "escudo",
+   "nombre": "Stade Rennais",
+   "alias": [
+    "STADE RENNAIS",
+    "RENNES"
+   ],
+   "espn": "169",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "strasbourg",
+   "tipo": "escudo",
+   "nombre": "Strasbourg",
+   "alias": [
+    "STRASBOURG",
+    "ESTRASBURGO"
+   ],
+   "espn": "180",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "toulouse",
+   "tipo": "escudo",
+   "nombre": "Toulouse",
+   "alias": [
+    "TOULOUSE",
+    "TOLOUSE"
+   ],
+   "espn": "179",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "troyes",
+   "tipo": "escudo",
+   "nombre": "Troyes",
+   "alias": [
+    "TROYES"
+   ],
+   "espn": "170",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "az-alkmaar",
+   "tipo": "escudo",
+   "nombre": "AZ Alkmaar",
+   "alias": [
+    "AZ ALKMAAR"
+   ],
+   "espn": "140",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "anderlecht",
+   "tipo": "escudo",
+   "nombre": "Anderlecht",
+   "alias": [
+    "ANDERLECHT"
+   ],
+   "espn": "441",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ararat-armenia",
+   "tipo": "escudo",
+   "nombre": "Ararat-Armenia",
+   "alias": [
+    "ARARAT-ARMENIA"
+   ],
+   "espn": "20024",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "benfica",
+   "tipo": "escudo",
+   "nombre": "Benfica",
+   "alias": [
+    "BENFICA",
+    "SL BENFICA"
+   ],
+   "espn": "1929",
+   "espn_mas": [
+    "20830"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "besiktas",
+   "tipo": "escudo",
+   "nombre": "Besiktas",
+   "alias": [
+    "BESIKTAS"
+   ],
+   "espn": "1895",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "celtic",
+   "tipo": "escudo",
+   "nombre": "Celtic",
+   "alias": [
+    "CELTIC",
+    "CELTIC DE GLASGOW"
+   ],
+   "espn": "256",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "dinamo-zagreb",
+   "tipo": "escudo",
+   "nombre": "Dinamo Zagreb",
+   "alias": [
+    "DINAMO ZAGREB",
+    "DINAMO DE ZAGREB"
+   ],
+   "espn": "597",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ferencvaros",
+   "tipo": "escudo",
+   "nombre": "Ferencvaros",
+   "alias": [
+    "FERENCVAROS"
+   ],
+   "espn": "622",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "hapoel-be-er",
+   "tipo": "escudo",
+   "nombre": "Hapoel Be'er",
+   "alias": [
+    "HAPOEL BE'ER"
+   ],
+   "espn": "13083",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "jagiellonia-bialystok",
+   "tipo": "escudo",
+   "nombre": "Jagiellonia Bialystok",
+   "alias": [
+    "JAGIELLONIA BIALYSTOK",
+    "JAGIELLONIA "
+   ],
+   "espn": "11505",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "lech-poznan",
+   "tipo": "escudo",
+   "nombre": "Lech Poznan",
+   "alias": [
+    "LECH POZNAN"
+   ],
+   "espn": "2990",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "levski-sofia",
+   "tipo": "escudo",
+   "nombre": "Levski Sofia",
+   "alias": [
+    "LEVSKI SOFIA"
+   ],
+   "espn": "490",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "lillestrom",
+   "tipo": "escudo",
+   "nombre": "Lillestrom",
+   "alias": [
+    "LILLESTROM"
+   ],
+   "espn": "987",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "nec-nijmegen",
+   "tipo": "escudo",
+   "nombre": "NEC Nijmegen",
+   "alias": [
+    "NEC NIJMEGEN",
+    "NEC"
+   ],
+   "espn": "147",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "nk-celje",
+   "tipo": "escudo",
+   "nombre": "NK Celje",
+   "alias": [
+    "NK CELJE"
+   ],
+   "espn": "3362",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ofi-crete",
+   "tipo": "escudo",
+   "nombre": "OFI Crete",
+   "alias": [
+    "OFI CRETE"
+   ],
+   "espn": "1010",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "olympiacos",
+   "tipo": "escudo",
+   "nombre": "Olympiacos",
+   "alias": [
+    "OLYMPIACOS",
+    "OLYMPIAKOS"
+   ],
+   "espn": "435",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "omonia-nicosia",
+   "tipo": "escudo",
+   "nombre": "Omonia Nicosia",
+   "alias": [
+    "OMONIA NICOSIA",
+    "OMONIA"
+   ],
+   "espn": "617",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "rb-salzburg",
+   "tipo": "escudo",
+   "nombre": "RB Salzburg",
+   "alias": [
+    "RB SALZBURG",
+    "SALZBURGO",
+    "RED BULL SALZBURGO",
+    "SALZBURG"
+   ],
+   "espn": "2790",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sk-sturm-graz",
+   "tipo": "escudo",
+   "nombre": "SK Sturm Graz",
+   "alias": [
+    "SK STURM GRAZ",
+    "STURM GRAZ"
+   ],
+   "espn": "3746",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sparta-prague",
+   "tipo": "escudo",
+   "nombre": "Sparta Prague",
+   "alias": [
+    "SPARTA PRAGUE",
+    "SPARTA",
+    "SPARTA PRAGA"
+   ],
+   "espn": "433",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "torreense",
+   "tipo": "escudo",
+   "nombre": "Torreense",
+   "alias": [
+    "TORREENSE"
+   ],
+   "espn": "21615",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "union-st-gilloise",
+   "tipo": "escudo",
+   "nombre": "Union St.-Gilloise",
+   "alias": [
+    "UNION ST.-GILLOISE",
+    "UNION SG",
+    "UNION SAINT GILLOISE"
+   ],
+   "espn": "5807",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "viktoria-plzen",
+   "tipo": "escudo",
+   "nombre": "Viktoria Plzen",
+   "alias": [
+    "VIKTORIA PLZEN",
+    "PLZEN"
+   ],
+   "espn": "11706",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "agf",
+   "tipo": "escudo",
+   "nombre": "Aarhus GF",
+   "alias": [
+    "AARHUS GF",
+    "AGF"
+   ],
+   "espn": "7853",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ajax-amsterdam",
+   "tipo": "escudo",
+   "nombre": "Ajax Amsterdam",
+   "alias": [
+    "AJAX AMSTERDAM",
+    "AJAX"
+   ],
+   "espn": "139",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "borac-banja-luka",
+   "tipo": "escudo",
+   "nombre": "Borac Banja Luka",
+   "alias": [
+    "BORAC BANJA LUKA",
+    "BORAC"
+   ],
+   "espn": "20710",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "braga",
+   "tipo": "escudo",
+   "nombre": "Braga",
+   "alias": [
+    "BRAGA",
+    "SPORTING DE BRAGA",
+    "SC BRAGA"
+   ],
+   "espn": "2994",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cska-sofia",
+   "tipo": "escudo",
+   "nombre": "CSKA Sofia",
+   "alias": [
+    "CSKA SOFIA"
+   ],
+   "espn": "10834",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "egnatia",
+   "tipo": "escudo",
+   "nombre": "Egnatia",
+   "alias": [
+    "EGNATIA"
+   ],
+   "espn": "21943",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "kbenhavn",
+   "tipo": "escudo",
+   "nombre": "F.C. København",
+   "alias": [
+    "F.C. KØBENHAVN",
+    "KØBENHAVN",
+    "COPENHAGUE",
+    "FC COPENHAGUE"
+   ],
+   "espn": "909",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "fc-lugano",
+   "tipo": "escudo",
+   "nombre": "FC Lugano",
+   "alias": [
+    "FC LUGANO"
+   ],
+   "espn": "7672",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "fc-midtjylland",
+   "tipo": "escudo",
+   "nombre": "FC Midtjylland",
+   "alias": [
+    "FC MIDTJYLLAND",
+    "MIDTJYLLAND"
+   ],
+   "espn": "572",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "fc-nordsjlland",
+   "tipo": "escudo",
+   "nombre": "FC Nordsjælland",
+   "alias": [
+    "FC NORDSJÆLLAND",
+    "NORDSJÆLLAND"
+   ],
+   "espn": "3101",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "fc-thun",
+   "tipo": "escudo",
+   "nombre": "FC Thun",
+   "alias": [
+    "FC THUN"
+   ],
+   "espn": "3024",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "fc-twente",
+   "tipo": "escudo",
+   "nombre": "FC Twente",
+   "alias": [
+    "FC TWENTE"
+   ],
+   "espn": "152",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "hajduk-split",
+   "tipo": "escudo",
+   "nombre": "Hajduk Split",
+   "alias": [
+    "HAJDUK SPLIT"
+   ],
+   "espn": "489",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "heart-of-midlothian",
+   "tipo": "escudo",
+   "nombre": "Heart of Midlothian",
+   "alias": [
+    "HEART OF MIDLOTHIAN",
+    "HEARTS"
+   ],
+   "espn": "262",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "iberia-1999",
+   "tipo": "escudo",
+   "nombre": "Iberia 1999",
+   "alias": [
+    "IBERIA 1999"
+   ],
+   "espn": "20025",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "inter-d-escaldes",
+   "tipo": "escudo",
+   "nombre": "Inter D'Escaldes",
+   "alias": [
+    "INTER D'ESCALDES"
+   ],
+   "espn": "20703",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "jablonec",
+   "tipo": "escudo",
+   "nombre": "Jablonec",
+   "alias": [
+    "JABLONEC"
+   ],
+   "espn": "7922",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "kaa-gent",
+   "tipo": "escudo",
+   "nombre": "KAA Gent",
+   "alias": [
+    "KAA GENT",
+    "GANTE"
+   ],
+   "espn": "3611",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "kairat-almaty",
+   "tipo": "escudo",
+   "nombre": "Kairat Almaty",
+   "alias": [
+    "KAIRAT ALMATY"
+   ],
+   "espn": "2528",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "kauno-zalgiris",
+   "tipo": "escudo",
+   "nombre": "Kauno Zalgiris",
+   "alias": [
+    "KAUNO ZALGIRIS"
+   ],
+   "espn": "20028",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "kups-kuopio",
+   "tipo": "escudo",
+   "nombre": "KuPS Kuopio",
+   "alias": [
+    "KUPS KUOPIO"
+   ],
+   "espn": "8169",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "lincoln-red-imps",
+   "tipo": "escudo",
+   "nombre": "Lincoln Red Imps",
+   "alias": [
+    "LINCOLN RED IMPS",
+    "RED IMPS"
+   ],
+   "espn": "17856",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mjallby-aif",
+   "tipo": "escudo",
+   "nombre": "Mjällby AIF",
+   "alias": [
+    "MJÄLLBY AIF",
+    "MJÄLLBY"
+   ],
+   "espn": "20301",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "pafos",
+   "tipo": "escudo",
+   "nombre": "Pafos",
+   "alias": [
+    "PAFOS"
+   ],
+   "espn": "22281",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "panathinaikos",
+   "tipo": "escudo",
+   "nombre": "Panathinaikos",
+   "alias": [
+    "PANATHINAIKOS"
+   ],
+   "espn": "443",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "red-star-belgrade",
+   "tipo": "escudo",
+   "nombre": "Red Star Belgrade",
+   "alias": [
+    "RED STAR BELGRADE",
+    "RED STAR",
+    "ESTRELLA ROJA",
+    "ESTRELLA ROJA DE BELGRADO"
+   ],
+   "espn": "2290",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "riga-fc",
+   "tipo": "escudo",
+   "nombre": "Riga FC",
+   "alias": [
+    "RIGA FC"
+   ],
+   "espn": "19246",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sk-brann",
+   "tipo": "escudo",
+   "nombre": "SK Brann",
+   "alias": [
+    "SK BRANN"
+   ],
+   "espn": "620",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sint-truidense",
+   "tipo": "escudo",
+   "nombre": "Sint-Truidense",
+   "alias": [
+    "SINT-TRUIDENSE"
+   ],
+   "espn": "936",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "trabzonspor",
+   "tipo": "escudo",
+   "nombre": "Trabzonspor",
+   "alias": [
+    "TRABZONSPOR"
+   ],
+   "espn": "997",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "universitatea-craiova",
+   "tipo": "escudo",
+   "nombre": "Universitatea Craiova",
+   "alias": [
+    "UNIVERSITATEA CRAIOVA",
+    "CRAIOVA"
+   ],
+   "espn": "8089",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "dux-logrono",
+   "tipo": "escudo",
+   "nombre": "DUX Logroño",
+   "alias": [
+    "DUX LOGRONO",
+    "EDF LOGRONO"
+   ],
+   "espn": "21175",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "badalona-women",
+   "tipo": "escudo",
+   "nombre": "FC Badalona Women",
+   "alias": [
+    "BADALONA WOMEN",
+    "FC BADALONA"
+   ],
+   "espn": "21149",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "madrid-cff",
+   "tipo": "escudo",
+   "nombre": "Madrid CFF",
+   "alias": [
+    "MADRID CFF",
+    "MADRID CF FEMENINO"
+   ],
+   "espn": "21425",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "austria-viena",
+   "tipo": "escudo",
+   "nombre": "Austria Viena",
+   "alias": [
+    "AUSTRIA VIENNA",
+    "AUSTRIA WIEN",
+    "AUSTRIA DE VIENA"
+   ],
+   "espn": "131643",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bk-hacken",
+   "tipo": "escudo",
+   "nombre": "BK Häcken",
+   "alias": [
+    "BK HACKEN",
+    "HACKEN"
+   ],
+   "espn": "21124",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "hb-koge",
+   "tipo": "escudo",
+   "nombre": "HB Køge",
+   "alias": [
+    "HB KOGE",
+    "KOGE"
+   ],
+   "espn": "21127",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "oh-leuven",
+   "tipo": "escudo",
+   "nombre": "OH Leuven",
+   "alias": [
+    "OH LEUVEN",
+    "LOVAINA"
+   ],
+   "espn": "131423",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ol-lyonnes",
+   "tipo": "escudo",
+   "nombre": "OL Lyonnes",
+   "alias": [
+    "OL LYONNES",
+    "OLYMPIQUE LYONNAIS FEMENINO",
+    "LYON FEMENINO"
+   ],
+   "espn": "19256",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "servette-chenois",
+   "tipo": "escudo",
+   "nombre": "Servette Chênois",
+   "alias": [
+    "SERVETTE",
+    "SERVETTE CHENOIS"
+   ],
+   "espn": "20835",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ac",
+   "tipo": "bandera",
+   "nombre": "Isla de la Ascensión",
+   "alias": [
+    "ASCENSION ISLAND"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ad",
+   "tipo": "bandera",
+   "nombre": "Andorra",
+   "alias": [
+    "AND"
+   ],
+   "espn": "587",
+   "espn_codigo": "and",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ae",
+   "tipo": "bandera",
+   "nombre": "Emiratos Árabes Unidos",
+   "alias": [
+    "UNITED ARAB EMIRATES",
+    "UAE",
+    "EAU",
+    "EMIRATOS"
+   ],
+   "espn": "4397",
+   "espn_codigo": "uae",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "af",
+   "tipo": "bandera",
+   "nombre": "Afganistán",
+   "alias": [
+    "AFGHANISTAN",
+    "AFG"
+   ],
+   "espn": "5780",
+   "espn_codigo": "afg",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ag",
+   "tipo": "bandera",
+   "nombre": "Antigua y Barbuda",
+   "alias": [
+    "ANTIGUA & BARBUDA",
+    "ANTIGUA AND BARBUDA",
+    "ATG"
+   ],
+   "espn": "2638",
+   "espn_codigo": "atg",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ai",
+   "tipo": "bandera",
+   "nombre": "Anguila",
+   "alias": [
+    "ANGUILLA",
+    "AIA"
+   ],
+   "espn": "8942",
+   "espn_codigo": "aia",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "al",
+   "tipo": "bandera",
+   "nombre": "Albania",
+   "alias": [
+    "ALB"
+   ],
+   "espn": "585",
+   "espn_codigo": "alb",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "am",
+   "tipo": "bandera",
+   "nombre": "Armenia",
+   "alias": [
+    "ARM"
+   ],
+   "espn": "579",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ao",
+   "tipo": "bandera",
+   "nombre": "Angola",
+   "alias": [
+    "ANG"
+   ],
+   "espn": "653",
+   "espn_codigo": "ang",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "aq",
+   "tipo": "bandera",
+   "nombre": "Antártida",
+   "alias": [
+    "ANTARCTICA"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ar",
+   "tipo": "bandera",
+   "nombre": "Argentina",
+   "alias": [
+    "ARG"
+   ],
+   "espn": "202",
+   "espn_codigo": "arg",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "as",
+   "tipo": "bandera",
+   "nombre": "Samoa Americana",
+   "alias": [
+    "AMERICAN SAMOA",
+    "ASA"
+   ],
+   "espn": "4886",
+   "espn_codigo": "asa",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "at",
+   "tipo": "bandera",
+   "nombre": "Austria",
+   "alias": [
+    "AUT"
+   ],
+   "espn": "474",
+   "espn_codigo": "aut",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "au",
+   "tipo": "bandera",
+   "nombre": "Australia",
+   "alias": [
+    "AUS"
+   ],
+   "espn": "628",
+   "espn_codigo": "aus",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "aw",
+   "tipo": "bandera",
+   "nombre": "Aruba",
+   "alias": [
+    "ARU"
+   ],
+   "espn": "2642",
+   "espn_codigo": "aru",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ax",
+   "tipo": "bandera",
+   "nombre": "Islas Aland",
+   "alias": [
+    "ÅLAND ISLANDS"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "az",
+   "tipo": "bandera",
+   "nombre": "Azerbaiyán",
+   "alias": [
+    "AZERBAIJAN",
+    "AZE"
+   ],
+   "espn": "581",
+   "espn_codigo": "aze",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ba",
+   "tipo": "bandera",
+   "nombre": "Bosnia y Herzegovina",
+   "alias": [
+    "BOSNIA & HERZEGOVINA",
+    "BOSNIA-HERZEGOVINA",
+    "BIH",
+    "BOSNIA",
+    "BOSNIA HERZEGOVINA"
+   ],
+   "espn": "452",
+   "espn_codigo": "bih",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bb",
+   "tipo": "bandera",
+   "nombre": "Barbados",
+   "alias": [
+    "BRB"
+   ],
+   "espn": "2637",
+   "espn_codigo": "brb",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bd",
+   "tipo": "bandera",
+   "nombre": "Bangladés",
+   "alias": [
+    "BANGLADESH",
+    "BAN"
+   ],
+   "espn": "5783",
+   "espn_codigo": "ban",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "be",
+   "tipo": "bandera",
+   "nombre": "Bélgica",
+   "alias": [
+    "BELGIUM",
+    "BEL"
+   ],
+   "espn": "459",
+   "espn_codigo": "bel",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bf",
+   "tipo": "bandera",
+   "nombre": "Burkina Faso",
+   "alias": [
+    "BKA"
+   ],
+   "espn": "2845",
+   "espn_codigo": "bka",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bg",
+   "tipo": "bandera",
+   "nombre": "Bulgaria",
+   "alias": [
+    "BUL"
+   ],
+   "espn": "462",
+   "espn_codigo": "bul",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bh",
+   "tipo": "bandera",
+   "nombre": "Baréin",
+   "alias": [
+    "BAHRAIN",
+    "BHR"
+   ],
+   "espn": "4381",
+   "espn_codigo": "bhr",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bi",
+   "tipo": "bandera",
+   "nombre": "Burundi",
+   "alias": [
+    "BDI"
+   ],
+   "espn": "5779",
+   "espn_codigo": "bdi",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bj",
+   "tipo": "bandera",
+   "nombre": "Benín",
+   "alias": [
+    "BENIN",
+    "BEN"
+   ],
+   "espn": "2844",
+   "espn_codigo": "ben",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bl",
+   "tipo": "bandera",
+   "nombre": "San Bartolomé",
+   "alias": [
+    "ST. BARTHÉLEMY"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bm",
+   "tipo": "bandera",
+   "nombre": "Bermudas",
+   "alias": [
+    "BERMUDA",
+    "BER"
+   ],
+   "espn": "2643",
+   "espn_codigo": "ber",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bn",
+   "tipo": "bandera",
+   "nombre": "Brunéi",
+   "alias": [
+    "BRUNEI",
+    "BRUNEI DARUSSALAM",
+    "BRU"
+   ],
+   "espn": "10525",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bo",
+   "tipo": "bandera",
+   "nombre": "Bolivia",
+   "alias": [
+    "BOLÍVIA",
+    "BOL"
+   ],
+   "espn": "204",
+   "espn_codigo": "bol",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bq",
+   "tipo": "bandera",
+   "nombre": "Caribe neerlandés",
+   "alias": [
+    "CARIBBEAN NETHERLANDS",
+    "BONAIRE",
+    "BOE"
+   ],
+   "espn": "19314",
+   "espn_codigo": "boe",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "br",
+   "tipo": "bandera",
+   "nombre": "Brasil",
+   "alias": [
+    "BRAZIL",
+    "BRA"
+   ],
+   "espn": "205",
+   "espn_codigo": "bra",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bs",
+   "tipo": "bandera",
+   "nombre": "Bahamas",
+   "alias": [
+    "BAH"
+   ],
+   "espn": "2640",
+   "espn_codigo": "bah",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bt",
+   "tipo": "bandera",
+   "nombre": "Bután",
+   "alias": [
+    "BHUTAN",
+    "BHU"
+   ],
+   "espn": "5784",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bv",
+   "tipo": "bandera",
+   "nombre": "Isla Bouvet",
+   "alias": [
+    "BOUVET ISLAND"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bw",
+   "tipo": "bandera",
+   "nombre": "Botsuana",
+   "alias": [
+    "BOTSWANA",
+    "BOT"
+   ],
+   "espn": "4245",
+   "espn_codigo": "bot",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "by",
+   "tipo": "bandera",
+   "nombre": "Bielorrusia",
+   "alias": [
+    "BELARUS",
+    "BLR"
+   ],
+   "espn": "583",
+   "espn_codigo": "blr",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bz",
+   "tipo": "bandera",
+   "nombre": "Belice",
+   "alias": [
+    "BELIZE",
+    "BLZ"
+   ],
+   "espn": "2641",
+   "espn_codigo": "blz",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ca",
+   "tipo": "bandera",
+   "nombre": "Canadá",
+   "alias": [
+    "CANADA",
+    "CAN"
+   ],
+   "espn": "206",
+   "espn_codigo": "can",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cc",
+   "tipo": "bandera",
+   "nombre": "Islas Cocos",
+   "alias": [
+    "COCOS (KEELING) ISLANDS"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cd",
+   "tipo": "bandera",
+   "nombre": "República Democrática del Congo",
+   "alias": [
+    "CONGO - KINSHASA",
+    "CONGO DR",
+    "COD",
+    "RD CONGO",
+    "REPUBLICA DEMOCRATICA DEL CONGO"
+   ],
+   "espn": "2850",
+   "espn_codigo": "rdc",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cf",
+   "tipo": "bandera",
+   "nombre": "República Centroafricana",
+   "alias": [
+    "CENTRAL AFRICAN REPUBLIC",
+    "CTA"
+   ],
+   "espn": "10528",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cg",
+   "tipo": "bandera",
+   "nombre": "Congo",
+   "alias": [
+    "CONGO - BRAZZAVILLE",
+    "CGO"
+   ],
+   "espn": "4276",
+   "espn_codigo": "cgo",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ch",
+   "tipo": "bandera",
+   "nombre": "Suiza",
+   "alias": [
+    "SWITZERLAND",
+    "SUI"
+   ],
+   "espn": "475",
+   "espn_codigo": "sui",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ci",
+   "tipo": "bandera",
+   "nombre": "Côte d’Ivoire",
+   "alias": [
+    "COSTA DE MARFIL",
+    "IVORY COAST",
+    "CIV"
+   ],
+   "espn": "4789",
+   "espn_codigo": "civ",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ck",
+   "tipo": "bandera",
+   "nombre": "Islas Cook",
+   "alias": [
+    "COOK ISLANDS",
+    "COK"
+   ],
+   "espn": "4884",
+   "espn_codigo": "cok",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cl",
+   "tipo": "bandera",
+   "nombre": "Chile",
+   "alias": [
+    "CHI"
+   ],
+   "espn": "207",
+   "espn_codigo": "chi",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cm",
+   "tipo": "bandera",
+   "nombre": "Camerún",
+   "alias": [
+    "CAMEROON",
+    "CMR"
+   ],
+   "espn": "656",
+   "espn_codigo": "crm",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cn",
+   "tipo": "bandera",
+   "nombre": "China",
+   "alias": [
+    "CHN"
+   ],
+   "espn": "658",
+   "espn_codigo": "chn",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "co",
+   "tipo": "bandera",
+   "nombre": "Colombia",
+   "alias": [
+    "COL"
+   ],
+   "espn": "208",
+   "espn_codigo": "col",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cp",
+   "tipo": "bandera",
+   "nombre": "Isla Clipperton",
+   "alias": [
+    "CLIPPERTON ISLAND"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cq",
+   "tipo": "bandera",
+   "nombre": "Sark",
+   "alias": [],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cr",
+   "tipo": "bandera",
+   "nombre": "Costa Rica",
+   "alias": [
+    "CRC"
+   ],
+   "espn": "214",
+   "espn_codigo": "crc",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cu",
+   "tipo": "bandera",
+   "nombre": "Cuba",
+   "alias": [
+    "CUB"
+   ],
+   "espn": "2647",
+   "espn_codigo": "cub",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cv",
+   "tipo": "bandera",
+   "nombre": "Cabo Verde",
+   "alias": [
+    "CAPE VERDE",
+    "CPV"
+   ],
+   "espn": "2597",
+   "espn_codigo": "cpv",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cw",
+   "tipo": "bandera",
+   "nombre": "Curazao",
+   "alias": [
+    "CURAÇAO",
+    "CUW"
+   ],
+   "espn": "11678",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cx",
+   "tipo": "bandera",
+   "nombre": "Isla de Navidad",
+   "alias": [
+    "CHRISTMAS ISLAND"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cy",
+   "tipo": "bandera",
+   "nombre": "Chipre",
+   "alias": [
+    "CYPRUS",
+    "CYP"
+   ],
+   "espn": "445",
+   "espn_codigo": "cyp",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cz",
+   "tipo": "bandera",
+   "nombre": "Chequia",
+   "alias": [
+    "CZECHIA",
+    "CZE",
+    "REPUBLICA CHECA"
+   ],
+   "espn": "450",
+   "espn_codigo": "cze",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "de",
+   "tipo": "bandera",
+   "nombre": "Alemania",
+   "alias": [
+    "GERMANY",
+    "GER"
+   ],
+   "espn": "481",
+   "espn_codigo": "ger",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "dg",
+   "tipo": "bandera",
+   "nombre": "Diego García",
+   "alias": [
+    "DIEGO GARCIA"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "dj",
+   "tipo": "bandera",
+   "nombre": "Yibuti",
+   "alias": [
+    "DJIBOUTI",
+    "DJI"
+   ],
+   "espn": "5775",
+   "espn_codigo": "dji",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "dk",
+   "tipo": "bandera",
+   "nombre": "Dinamarca",
+   "alias": [
+    "DENMARK",
+    "DEN"
+   ],
+   "espn": "479",
+   "espn_codigo": "den",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "dm",
+   "tipo": "bandera",
+   "nombre": "Dominica",
+   "alias": [
+    "DMA"
+   ],
+   "espn": "13582",
+   "espn_codigo": "dma",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "do",
+   "tipo": "bandera",
+   "nombre": "República Dominicana",
+   "alias": [
+    "DOMINICAN REPUBLIC",
+    "DOM"
+   ],
+   "espn": "2649",
+   "espn_codigo": "dom",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "dz",
+   "tipo": "bandera",
+   "nombre": "Argelia",
+   "alias": [
+    "ALGERIA",
+    "ALG"
+   ],
+   "espn": "624",
+   "espn_codigo": "alg",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ea",
+   "tipo": "bandera",
+   "nombre": "Ceuta y Melilla",
+   "alias": [
+    "CEUTA & MELILLA"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ec",
+   "tipo": "bandera",
+   "nombre": "Ecuador",
+   "alias": [
+    "ECU"
+   ],
+   "espn": "209",
+   "espn_codigo": "ecu",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ee",
+   "tipo": "bandera",
+   "nombre": "Estonia",
+   "alias": [
+    "EST"
+   ],
+   "espn": "444",
+   "espn_codigo": "est",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "eg",
+   "tipo": "bandera",
+   "nombre": "Egipto",
+   "alias": [
+    "EGYPT",
+    "EGY"
+   ],
+   "espn": "2620",
+   "espn_codigo": "egy",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "eh",
+   "tipo": "bandera",
+   "nombre": "Sáhara Occidental",
+   "alias": [
+    "WESTERN SAHARA"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "er",
+   "tipo": "bandera",
+   "nombre": "Eritrea",
+   "alias": [
+    "ERI"
+   ],
+   "espn": "5774",
+   "espn_codigo": "eri",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "es",
+   "tipo": "bandera",
+   "nombre": "España",
+   "alias": [
+    "SPAIN",
+    "ESP"
+   ],
+   "espn": "164",
+   "espn_codigo": "esp",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "et",
+   "tipo": "bandera",
+   "nombre": "Etiopía",
+   "alias": [
+    "ETHIOPIA",
+    "ETH"
+   ],
+   "espn": "5777",
+   "espn_codigo": "eth",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "eu",
+   "tipo": "bandera",
+   "nombre": "Unión Europea",
+   "alias": [
+    "EUROPEAN UNION"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "fi",
+   "tipo": "bandera",
+   "nombre": "Finlandia",
+   "alias": [
+    "FINLAND",
+    "FIN"
+   ],
+   "espn": "458",
+   "espn_codigo": "fin",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "fj",
+   "tipo": "bandera",
+   "nombre": "Fiyi",
+   "alias": [
+    "FIJI",
+    "FIJ"
+   ],
+   "espn": "4862",
+   "espn_codigo": "fij",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "fk",
+   "tipo": "bandera",
+   "nombre": "Islas Malvinas",
+   "alias": [
+    "FALKLAND ISLANDS"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "fm",
+   "tipo": "bandera",
+   "nombre": "Micronesia",
+   "alias": [],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "fo",
+   "tipo": "bandera",
+   "nombre": "Islas Feroe",
+   "alias": [
+    "FAROE ISLANDS",
+    "FRO"
+   ],
+   "espn": "447",
+   "espn_codigo": "fro",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "fr",
+   "tipo": "bandera",
+   "nombre": "Francia",
+   "alias": [
+    "FRANCE",
+    "FRA"
+   ],
+   "espn": "478",
+   "espn_codigo": "fra",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ga",
+   "tipo": "bandera",
+   "nombre": "Gabón",
+   "alias": [
+    "GABON",
+    "GAB"
+   ],
+   "espn": "4231",
+   "espn_codigo": "gab",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gb",
+   "tipo": "bandera",
+   "nombre": "Reino Unido",
+   "alias": [
+    "UNITED KINGDOM",
+    "GRAN BRETANA"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gd",
+   "tipo": "bandera",
+   "nombre": "Granada",
+   "alias": [
+    "GRENADA",
+    "GRN"
+   ],
+   "espn": "2651",
+   "espn_codigo": "grn",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ge",
+   "tipo": "bandera",
+   "nombre": "Georgia",
+   "alias": [
+    "GEO"
+   ],
+   "espn": "584",
+   "espn_codigo": "geo",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gf",
+   "tipo": "bandera",
+   "nombre": "Guayana Francesa",
+   "alias": [
+    "FRENCH GUIANA"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gg",
+   "tipo": "bandera",
+   "nombre": "Guernesey",
+   "alias": [
+    "GUERNSEY"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gh",
+   "tipo": "bandera",
+   "nombre": "Ghana",
+   "alias": [
+    "GHA"
+   ],
+   "espn": "4469",
+   "espn_codigo": "gha",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gi",
+   "tipo": "bandera",
+   "nombre": "Gibraltar",
+   "alias": [
+    "GIB"
+   ],
+   "espn": "16721",
+   "espn_codigo": "gib",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gl",
+   "tipo": "bandera",
+   "nombre": "Groenlandia",
+   "alias": [
+    "GREENLAND"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gm",
+   "tipo": "bandera",
+   "nombre": "Gambia",
+   "alias": [
+    "GAM"
+   ],
+   "espn": "7368",
+   "espn_codigo": "gam",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gn",
+   "tipo": "bandera",
+   "nombre": "Guinea",
+   "alias": [
+    "GUI"
+   ],
+   "espn": "2847",
+   "espn_codigo": "gui",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gp",
+   "tipo": "bandera",
+   "nombre": "Guadalupe",
+   "alias": [
+    "GUADELOUPE"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gq",
+   "tipo": "bandera",
+   "nombre": "Guinea Ecuatorial",
+   "alias": [
+    "EQUATORIAL GUINEA",
+    "EQG"
+   ],
+   "espn": "8938",
+   "espn_codigo": "eqg",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gr",
+   "tipo": "bandera",
+   "nombre": "Grecia",
+   "alias": [
+    "GREECE",
+    "GRE"
+   ],
+   "espn": "455",
+   "espn_codigo": "gre",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gs",
+   "tipo": "bandera",
+   "nombre": "Islas Georgia del Sur y Sandwich del Sur",
+   "alias": [
+    "SOUTH GEORGIA & SOUTH SANDWICH ISLANDS"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gt",
+   "tipo": "bandera",
+   "nombre": "Guatemala",
+   "alias": [
+    "GUA"
+   ],
+   "espn": "2652",
+   "espn_mas": [
+    "10529"
+   ],
+   "espn_codigo": "gua",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gu",
+   "tipo": "bandera",
+   "nombre": "Guam",
+   "alias": [
+    "GUA"
+   ],
+   "espn": "2652",
+   "espn_mas": [
+    "10529"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gw",
+   "tipo": "bandera",
+   "nombre": "Guinea-Bisáu",
+   "alias": [
+    "GUINEA-BISSAU",
+    "GNB"
+   ],
+   "espn": "8602",
+   "espn_codigo": "gnb",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gy",
+   "tipo": "bandera",
+   "nombre": "Guyana",
+   "alias": [
+    "GUY"
+   ],
+   "espn": "2653",
+   "espn_codigo": "guy",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "hk",
+   "tipo": "bandera",
+   "nombre": "RAE de Hong Kong (China)",
+   "alias": [
+    "HONG KONG SAR CHINA",
+    "HONG KONG",
+    "HKG"
+   ],
+   "espn": "1928",
+   "espn_codigo": "hkg",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "hm",
+   "tipo": "bandera",
+   "nombre": "Islas Heard y McDonald",
+   "alias": [
+    "HEARD ISLAND & MCDONALD ISLANDS"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "hn",
+   "tipo": "bandera",
+   "nombre": "Honduras",
+   "alias": [
+    "HON"
+   ],
+   "espn": "215",
+   "espn_codigo": "hon",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "hr",
+   "tipo": "bandera",
+   "nombre": "Croacia",
+   "alias": [
+    "CROATIA",
+    "CRO"
+   ],
+   "espn": "477",
+   "espn_codigo": "cro",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ht",
+   "tipo": "bandera",
+   "nombre": "Haití",
+   "alias": [
+    "HAITI",
+    "HAI"
+   ],
+   "espn": "2654",
+   "espn_codigo": "hai",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "hu",
+   "tipo": "bandera",
+   "nombre": "Hungría",
+   "alias": [
+    "HUNGARY",
+    "HUN"
+   ],
+   "espn": "480",
+   "espn_codigo": "hun",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ic",
+   "tipo": "bandera",
+   "nombre": "Canarias",
+   "alias": [
+    "CANARY ISLANDS"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "id",
+   "tipo": "bandera",
+   "nombre": "Indonesia",
+   "alias": [
+    "IDN"
+   ],
+   "espn": "4895",
+   "espn_codigo": "idn",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ie",
+   "tipo": "bandera",
+   "nombre": "Irlanda",
+   "alias": [
+    "IRELAND",
+    "REPUBLIC OF IRELAND",
+    "IRL",
+    "REPUBLICA DE IRLANDA",
+    "EIRE"
+   ],
+   "espn": "476",
+   "espn_codigo": "irl",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "il",
+   "tipo": "bandera",
+   "nombre": "Israel",
+   "alias": [
+    "ISR"
+   ],
+   "espn": "461",
+   "espn_codigo": "isr",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "im",
+   "tipo": "bandera",
+   "nombre": "Isla de Man",
+   "alias": [
+    "ISLE OF MAN"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "in",
+   "tipo": "bandera",
+   "nombre": "India",
+   "alias": [
+    "IND"
+   ],
+   "espn": "4385",
+   "espn_codigo": "ind",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "io",
+   "tipo": "bandera",
+   "nombre": "Territorio Británico del Océano Índico",
+   "alias": [
+    "BRITISH INDIAN OCEAN TERRITORY"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "iq",
+   "tipo": "bandera",
+   "nombre": "Irak",
+   "alias": [
+    "IRAQ",
+    "IRQ"
+   ],
+   "espn": "4375",
+   "espn_codigo": "irq",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ir",
+   "tipo": "bandera",
+   "nombre": "Irán",
+   "alias": [
+    "IRAN",
+    "IRN"
+   ],
+   "espn": "469",
+   "espn_codigo": "irn",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "is",
+   "tipo": "bandera",
+   "nombre": "Islandia",
+   "alias": [
+    "ICELAND",
+    "ISL"
+   ],
+   "espn": "470",
+   "espn_codigo": "isl",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "it",
+   "tipo": "bandera",
+   "nombre": "Italia",
+   "alias": [
+    "ITALY",
+    "ITA"
+   ],
+   "espn": "162",
+   "espn_codigo": "ita",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "je",
+   "tipo": "bandera",
+   "nombre": "Jersey",
+   "alias": [],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "jm",
+   "tipo": "bandera",
+   "nombre": "Jamaica",
+   "alias": [
+    "JAM"
+   ],
+   "espn": "1038",
+   "espn_codigo": "jam",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "jo",
+   "tipo": "bandera",
+   "nombre": "Jordania",
+   "alias": [
+    "JORDAN",
+    "JOR"
+   ],
+   "espn": "2917",
+   "espn_codigo": "jor",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "jp",
+   "tipo": "bandera",
+   "nombre": "Japón",
+   "alias": [
+    "JAPAN",
+    "JPN"
+   ],
+   "espn": "627",
+   "espn_codigo": "jpn",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ke",
+   "tipo": "bandera",
+   "nombre": "Kenia",
+   "alias": [
+    "KENYA",
+    "KEN"
+   ],
+   "espn": "2848",
+   "espn_codigo": "ken",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "kg",
+   "tipo": "bandera",
+   "nombre": "Kirguistán",
+   "alias": [
+    "KYRGYZSTAN",
+    "KYRGYZ REPUBLIC",
+    "KGZ"
+   ],
+   "espn": "6724",
+   "espn_codigo": "kgz",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "kh",
+   "tipo": "bandera",
+   "nombre": "Camboya",
+   "alias": [
+    "CAMBODIA",
+    "CAM"
+   ],
+   "espn": "5518",
+   "espn_codigo": "cam",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ki",
+   "tipo": "bandera",
+   "nombre": "Kiribati",
+   "alias": [],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "km",
+   "tipo": "bandera",
+   "nombre": "Comoras",
+   "alias": [
+    "COMOROS",
+    "COM"
+   ],
+   "espn": "8601",
+   "espn_codigo": "com",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "kn",
+   "tipo": "bandera",
+   "nombre": "San Cristóbal y Nieves",
+   "alias": [
+    "ST. KITTS & NEVIS",
+    "ST. KITTS AND NEVIS",
+    "SKN"
+   ],
+   "espn": "2662",
+   "espn_codigo": "skn",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "kp",
+   "tipo": "bandera",
+   "nombre": "Corea del Norte",
+   "alias": [
+    "NORTH KOREA",
+    "PRK"
+   ],
+   "espn": "4860",
+   "espn_codigo": "korn",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "kr",
+   "tipo": "bandera",
+   "nombre": "Corea del Sur",
+   "alias": [
+    "SOUTH KOREA",
+    "KOR",
+    "COREA"
+   ],
+   "espn": "451",
+   "espn_codigo": "kors",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "kw",
+   "tipo": "bandera",
+   "nombre": "Kuwait",
+   "alias": [
+    "KUW"
+   ],
+   "espn": "841",
+   "espn_codigo": "kuw",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ky",
+   "tipo": "bandera",
+   "nombre": "Islas Caimán",
+   "alias": [
+    "CAYMAN ISLANDS",
+    "CAY"
+   ],
+   "espn": "2646",
+   "espn_codigo": "cay",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "kz",
+   "tipo": "bandera",
+   "nombre": "Kazajistán",
+   "alias": [
+    "KAZAKHSTAN",
+    "KAZ"
+   ],
+   "espn": "2619",
+   "espn_codigo": "kaz",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "la",
+   "tipo": "bandera",
+   "nombre": "Laos",
+   "alias": [
+    "LAO"
+   ],
+   "espn": "7348",
+   "espn_codigo": "lao",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "lb",
+   "tipo": "bandera",
+   "nombre": "Líbano",
+   "alias": [
+    "LEBANON",
+    "LIB"
+   ],
+   "espn": "4388",
+   "espn_codigo": "lib",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "lc",
+   "tipo": "bandera",
+   "nombre": "Santa Lucía",
+   "alias": [
+    "ST. LUCIA",
+    "LCA"
+   ],
+   "espn": "2661",
+   "espn_codigo": "lca",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "li",
+   "tipo": "bandera",
+   "nombre": "Liechtenstein",
+   "alias": [
+    "LIE"
+   ],
+   "espn": "589",
+   "espn_codigo": "lie",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "lk",
+   "tipo": "bandera",
+   "nombre": "Sri Lanka",
+   "alias": [
+    "SRI"
+   ],
+   "espn": "5782",
+   "espn_codigo": "sri",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "lr",
+   "tipo": "bandera",
+   "nombre": "Liberia",
+   "alias": [
+    "LBR"
+   ],
+   "espn": "4205",
+   "espn_codigo": "lbr",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ls",
+   "tipo": "bandera",
+   "nombre": "Lesoto",
+   "alias": [
+    "LESOTHO",
+    "LES"
+   ],
+   "espn": "6640",
+   "espn_codigo": "les",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "lt",
+   "tipo": "bandera",
+   "nombre": "Lituania",
+   "alias": [
+    "LITHUANIA",
+    "LTU"
+   ],
+   "espn": "460",
+   "espn_codigo": "ltu",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "lu",
+   "tipo": "bandera",
+   "nombre": "Luxemburgo",
+   "alias": [
+    "LUXEMBOURG",
+    "LUX"
+   ],
+   "espn": "582",
+   "espn_codigo": "lux",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "lv",
+   "tipo": "bandera",
+   "nombre": "Letonia",
+   "alias": [
+    "LATVIA",
+    "LVA"
+   ],
+   "espn": "456",
+   "espn_codigo": "lva",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ly",
+   "tipo": "bandera",
+   "nombre": "Libia",
+   "alias": [
+    "LIBYA",
+    "LBY"
+   ],
+   "espn": "2621",
+   "espn_codigo": "lby",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ma",
+   "tipo": "bandera",
+   "nombre": "Marruecos",
+   "alias": [
+    "MOROCCO",
+    "MAR"
+   ],
+   "espn": "2869",
+   "espn_codigo": "mar",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mc",
+   "tipo": "bandera",
+   "nombre": "Mónaco",
+   "alias": [
+    "MONACO"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "md",
+   "tipo": "bandera",
+   "nombre": "Moldavia",
+   "alias": [
+    "MOLDOVA",
+    "MDA"
+   ],
+   "espn": "483",
+   "espn_codigo": "mda",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "me",
+   "tipo": "bandera",
+   "nombre": "Montenegro",
+   "alias": [
+    "MNE"
+   ],
+   "espn": "6775",
+   "espn_codigo": "mtg",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mf",
+   "tipo": "bandera",
+   "nombre": "San Martín",
+   "alias": [
+    "ST. MARTIN",
+    "SMN"
+   ],
+   "espn": "10596",
+   "espn_codigo": "stm",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mg",
+   "tipo": "bandera",
+   "nombre": "Madagascar",
+   "alias": [
+    "MAD"
+   ],
+   "espn": "5533",
+   "espn_codigo": "mad",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mh",
+   "tipo": "bandera",
+   "nombre": "Islas Marshall",
+   "alias": [
+    "MARSHALL ISLANDS"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mk",
+   "tipo": "bandera",
+   "nombre": "Macedonia del Norte",
+   "alias": [
+    "NORTH MACEDONIA",
+    "MKD",
+    "MACEDONIA"
+   ],
+   "espn": "463",
+   "espn_codigo": "mkd",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ml",
+   "tipo": "bandera",
+   "nombre": "Mali",
+   "alias": [
+    "MLI"
+   ],
+   "espn": "2849",
+   "espn_codigo": "mli",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mm",
+   "tipo": "bandera",
+   "nombre": "Myanmar (Birmania)",
+   "alias": [
+    "MYANMAR (BURMA)",
+    "BIRMANIA",
+    "MYANMAR",
+    "MYA"
+   ],
+   "espn": "6770",
+   "espn_codigo": "mya",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mn",
+   "tipo": "bandera",
+   "nombre": "Mongolia",
+   "alias": [
+    "MGL"
+   ],
+   "espn": "8663",
+   "espn_codigo": "mgl",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mo",
+   "tipo": "bandera",
+   "nombre": "RAE de Macao (China)",
+   "alias": [
+    "MACAO SAR CHINA",
+    "MACAU",
+    "MAC"
+   ],
+   "espn": "6722",
+   "espn_codigo": "mac",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mp",
+   "tipo": "bandera",
+   "nombre": "Islas Marianas del Norte",
+   "alias": [
+    "NORTHERN MARIANA ISLANDS"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mq",
+   "tipo": "bandera",
+   "nombre": "Martinica",
+   "alias": [
+    "MARTINIQUE",
+    "MTQ"
+   ],
+   "espn": "2728",
+   "espn_codigo": "marq",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mr",
+   "tipo": "bandera",
+   "nombre": "Mauritania",
+   "alias": [
+    "MTN"
+   ],
+   "espn": "8940",
+   "espn_codigo": "mtn",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ms",
+   "tipo": "bandera",
+   "nombre": "Montserrat",
+   "alias": [
+    "MSR"
+   ],
+   "espn": "2655",
+   "espn_codigo": "msr",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mt",
+   "tipo": "bandera",
+   "nombre": "Malta",
+   "alias": [
+    "MLT"
+   ],
+   "espn": "453",
+   "espn_codigo": "mlt",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mu",
+   "tipo": "bandera",
+   "nombre": "Mauricio",
+   "alias": [
+    "MAURITIUS",
+    "MRI"
+   ],
+   "espn": "5534",
+   "espn_codigo": "mri",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mv",
+   "tipo": "bandera",
+   "nombre": "Maldivas",
+   "alias": [
+    "MALDIVES",
+    "MDV"
+   ],
+   "espn": "4390",
+   "espn_codigo": "mdv",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mw",
+   "tipo": "bandera",
+   "nombre": "Malaui",
+   "alias": [
+    "MALAWI",
+    "MWI"
+   ],
+   "espn": "4325",
+   "espn_codigo": "mwi",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mx",
+   "tipo": "bandera",
+   "nombre": "México",
+   "alias": [
+    "MEXICO",
+    "MEX"
+   ],
+   "espn": "203",
+   "espn_codigo": "mex",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "my",
+   "tipo": "bandera",
+   "nombre": "Malasia",
+   "alias": [
+    "MALAYSIA",
+    "MAS"
+   ],
+   "espn": "2405",
+   "espn_codigo": "mas",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mz",
+   "tipo": "bandera",
+   "nombre": "Mozambique",
+   "alias": [
+    "MOZ"
+   ],
+   "espn": "8939",
+   "espn_codigo": "moz",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "na",
+   "tipo": "bandera",
+   "nombre": "Namibia",
+   "alias": [
+    "NAM"
+   ],
+   "espn": "6725",
+   "espn_codigo": "nam",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "nc",
+   "tipo": "bandera",
+   "nombre": "Nueva Caledonia",
+   "alias": [
+    "NEW CALEDONIA",
+    "NCD"
+   ],
+   "espn": "4888",
+   "espn_codigo": "ncd",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ne",
+   "tipo": "bandera",
+   "nombre": "Níger",
+   "alias": [
+    "NIGER",
+    "NIG"
+   ],
+   "espn": "8937",
+   "espn_codigo": "nig",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "nf",
+   "tipo": "bandera",
+   "nombre": "Isla Norfolk",
+   "alias": [
+    "NORFOLK ISLAND"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ng",
+   "tipo": "bandera",
+   "nombre": "Nigeria",
+   "alias": [
+    "NGA"
+   ],
+   "espn": "657",
+   "espn_codigo": "nga",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ni",
+   "tipo": "bandera",
+   "nombre": "Nicaragua",
+   "alias": [
+    "NCA"
+   ],
+   "espn": "2658",
+   "espn_codigo": "nca",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "nl",
+   "tipo": "bandera",
+   "nombre": "Países Bajos",
+   "alias": [
+    "NETHERLANDS",
+    "NED",
+    "HOLANDA"
+   ],
+   "espn": "449",
+   "espn_codigo": "ned",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "no",
+   "tipo": "bandera",
+   "nombre": "Noruega",
+   "alias": [
+    "NORWAY",
+    "NOR"
+   ],
+   "espn": "464",
+   "espn_codigo": "nor",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "np",
+   "tipo": "bandera",
+   "nombre": "Nepal",
+   "alias": [
+    "NEP"
+   ],
+   "espn": "5785",
+   "espn_codigo": "nep",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "nr",
+   "tipo": "bandera",
+   "nombre": "Nauru",
+   "alias": [],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "nu",
+   "tipo": "bandera",
+   "nombre": "Niue",
+   "alias": [],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "nz",
+   "tipo": "bandera",
+   "nombre": "Nueva Zelanda",
+   "alias": [
+    "NEW ZEALAND",
+    "NZL"
+   ],
+   "espn": "2666",
+   "espn_codigo": "nzl",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "om",
+   "tipo": "bandera",
+   "nombre": "Omán",
+   "alias": [
+    "OMAN",
+    "OMA"
+   ],
+   "espn": "2841",
+   "espn_codigo": "oma",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "pa",
+   "tipo": "bandera",
+   "nombre": "Panamá",
+   "alias": [
+    "PANAMA",
+    "PAN"
+   ],
+   "espn": "2659",
+   "espn_codigo": "pan",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "pe",
+   "tipo": "bandera",
+   "nombre": "Perú",
+   "alias": [
+    "PERU",
+    "PER"
+   ],
+   "espn": "211",
+   "espn_codigo": "per",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "pf",
+   "tipo": "bandera",
+   "nombre": "Polinesia Francesa",
+   "alias": [
+    "FRENCH POLYNESIA",
+    "TAHITI",
+    "TAH"
+   ],
+   "espn": "4863",
+   "espn_codigo": "tah",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "pg",
+   "tipo": "bandera",
+   "nombre": "Papúa Nueva Guinea",
+   "alias": [
+    "PAPUA NEW GUINEA",
+    "PNG"
+   ],
+   "espn": "4885",
+   "espn_codigo": "png",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ph",
+   "tipo": "bandera",
+   "nombre": "Filipinas",
+   "alias": [
+    "PHILIPPINES",
+    "PHI"
+   ],
+   "espn": "7347",
+   "espn_codigo": "phi",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "pk",
+   "tipo": "bandera",
+   "nombre": "Pakistán",
+   "alias": [
+    "PAKISTAN",
+    "PAK"
+   ],
+   "espn": "5781",
+   "espn_codigo": "pak",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "pl",
+   "tipo": "bandera",
+   "nombre": "Polonia",
+   "alias": [
+    "POLAND",
+    "POL"
+   ],
+   "espn": "471",
+   "espn_codigo": "pol",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "pm",
+   "tipo": "bandera",
+   "nombre": "San Pedro y Miquelón",
+   "alias": [
+    "ST. PIERRE & MIQUELON"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "pn",
+   "tipo": "bandera",
+   "nombre": "Islas Pitcairn",
+   "alias": [
+    "PITCAIRN ISLANDS"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "pr",
+   "tipo": "bandera",
+   "nombre": "Puerto Rico",
+   "alias": [
+    "PUR"
+   ],
+   "espn": "11766",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ps",
+   "tipo": "bandera",
+   "nombre": "Territorios Palestinos",
+   "alias": [
+    "PALESTINIAN TERRITORIES",
+    "PALESTINA",
+    "PALESTINE",
+    "PLE"
+   ],
+   "espn": "6167",
+   "espn_codigo": "pal",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "pt",
+   "tipo": "bandera",
+   "nombre": "Portugal",
+   "alias": [
+    "POR"
+   ],
+   "espn": "482",
+   "espn_codigo": "por",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "pw",
+   "tipo": "bandera",
+   "nombre": "Palaos",
+   "alias": [
+    "PALAU"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "py",
+   "tipo": "bandera",
+   "nombre": "Paraguay",
+   "alias": [
+    "PAR"
+   ],
+   "espn": "210",
+   "espn_codigo": "par",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "qa",
+   "tipo": "bandera",
+   "nombre": "Catar",
+   "alias": [
+    "QATAR",
+    "QAT"
+   ],
+   "espn": "4398",
+   "espn_codigo": "qat",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "re",
+   "tipo": "bandera",
+   "nombre": "Reunión",
+   "alias": [
+    "RÉUNION"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ro",
+   "tipo": "bandera",
+   "nombre": "Rumanía",
+   "alias": [
+    "ROMANIA",
+    "RUMANIA",
+    "ROU"
+   ],
+   "espn": "473",
+   "espn_codigo": "rom",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "rs",
+   "tipo": "bandera",
+   "nombre": "Serbia",
+   "alias": [
+    "SRB"
+   ],
+   "espn": "6757",
+   "espn_codigo": "sba",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ru",
+   "tipo": "bandera",
+   "nombre": "Rusia",
+   "alias": [
+    "RUSSIA",
+    "RUS"
+   ],
+   "espn": "454",
+   "espn_codigo": "rus",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "rw",
+   "tipo": "bandera",
+   "nombre": "Ruanda",
+   "alias": [
+    "RWANDA",
+    "RWA"
+   ],
+   "espn": "2851",
+   "espn_codigo": "rwa",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sa",
+   "tipo": "bandera",
+   "nombre": "Arabia Saudí",
+   "alias": [
+    "SAUDI ARABIA",
+    "ARABIA SAUDITA",
+    "KSA",
+    "ARABIA SAUDI"
+   ],
+   "espn": "655",
+   "espn_codigo": "ksa",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sb",
+   "tipo": "bandera",
+   "nombre": "Islas Salomón",
+   "alias": [
+    "SOLOMON ISLANDS",
+    "SOL"
+   ],
+   "espn": "4861",
+   "espn_codigo": "sol",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sc",
+   "tipo": "bandera",
+   "nombre": "Seychelles",
+   "alias": [
+    "SEY"
+   ],
+   "espn": "6726",
+   "espn_codigo": "sey",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sd",
+   "tipo": "bandera",
+   "nombre": "Sudán",
+   "alias": [
+    "SUDAN",
+    "SUD"
+   ],
+   "espn": "4319",
+   "espn_codigo": "sud",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "se",
+   "tipo": "bandera",
+   "nombre": "Suecia",
+   "alias": [
+    "SWEDEN",
+    "SWE"
+   ],
+   "espn": "466",
+   "espn_codigo": "swe",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sg",
+   "tipo": "bandera",
+   "nombre": "Singapur",
+   "alias": [
+    "SINGAPORE",
+    "SIN"
+   ],
+   "espn": "4384",
+   "espn_codigo": "sin",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sh",
+   "tipo": "bandera",
+   "nombre": "Santa Elena",
+   "alias": [
+    "ST. HELENA, ASCENSION & TRISTAN DA CUNHA"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "si",
+   "tipo": "bandera",
+   "nombre": "Eslovenia",
+   "alias": [
+    "SLOVENIA",
+    "SVN"
+   ],
+   "espn": "472",
+   "espn_codigo": "svn",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sj",
+   "tipo": "bandera",
+   "nombre": "Svalbard y Jan Mayen",
+   "alias": [
+    "SVALBARD & JAN MAYEN"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sk",
+   "tipo": "bandera",
+   "nombre": "Eslovaquia",
+   "alias": [
+    "SLOVAKIA",
+    "SVK"
+   ],
+   "espn": "468",
+   "espn_codigo": "svk",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sl",
+   "tipo": "bandera",
+   "nombre": "Sierra Leona",
+   "alias": [
+    "SIERRA LEONE",
+    "SLE"
+   ],
+   "espn": "8600",
+   "espn_codigo": "sle",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sm",
+   "tipo": "bandera",
+   "nombre": "San Marino",
+   "alias": [
+    "SMR"
+   ],
+   "espn": "588",
+   "espn_codigo": "smr",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sn",
+   "tipo": "bandera",
+   "nombre": "Senegal",
+   "alias": [
+    "SEN"
+   ],
+   "espn": "654",
+   "espn_codigo": "sen",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "so",
+   "tipo": "bandera",
+   "nombre": "Somalia",
+   "alias": [
+    "SOM"
+   ],
+   "espn": "5776",
+   "espn_codigo": "som",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sr",
+   "tipo": "bandera",
+   "nombre": "Surinam",
+   "alias": [
+    "SURINAME",
+    "SUR"
+   ],
+   "espn": "2664",
+   "espn_codigo": "sur",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ss",
+   "tipo": "bandera",
+   "nombre": "Sudán del Sur",
+   "alias": [
+    "SOUTH SUDAN"
+   ],
+   "espn": "14075",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "st",
+   "tipo": "bandera",
+   "nombre": "Santo Tomé y Príncipe",
+   "alias": [
+    "SÃO TOMÉ & PRÍNCIPE",
+    "SAO TOME AND PRINCIPE",
+    "STP"
+   ],
+   "espn": "11808",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sv",
+   "tipo": "bandera",
+   "nombre": "El Salvador",
+   "alias": [
+    "SLV"
+   ],
+   "espn": "2650",
+   "espn_codigo": "slv",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sx",
+   "tipo": "bandera",
+   "nombre": "Sint Maarten",
+   "alias": [
+    "SMA"
+   ],
+   "espn": "18243",
+   "espn_codigo": "sma",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sy",
+   "tipo": "bandera",
+   "nombre": "Siria",
+   "alias": [
+    "SYRIA",
+    "SYR"
+   ],
+   "espn": "4380",
+   "espn_codigo": "syr",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sz",
+   "tipo": "bandera",
+   "nombre": "Esuatini",
+   "alias": [
+    "ESWATINI",
+    "SWZ",
+    "SUAZILANDIA"
+   ],
+   "espn": "6686",
+   "espn_codigo": "swz",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ta",
+   "tipo": "bandera",
+   "nombre": "Tristán de Acuña",
+   "alias": [
+    "TRISTAN DA CUNHA"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tc",
+   "tipo": "bandera",
+   "nombre": "Islas Turcas y Caicos",
+   "alias": [
+    "TURKS & CAICOS ISLANDS",
+    "TURKS AND CAICOS ISLANDS",
+    "TCA"
+   ],
+   "espn": "2665",
+   "espn_codigo": "tca",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "td",
+   "tipo": "bandera",
+   "nombre": "Chad",
+   "alias": [
+    "CHA"
+   ],
+   "espn": "8941",
+   "espn_codigo": "cha",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tf",
+   "tipo": "bandera",
+   "nombre": "Territorios Australes Franceses",
+   "alias": [
+    "FRENCH SOUTHERN AND ANTARCTIC LANDS"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tg",
+   "tipo": "bandera",
+   "nombre": "Togo",
+   "alias": [
+    "TOG"
+   ],
+   "espn": "4356",
+   "espn_codigo": "tog",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "th",
+   "tipo": "bandera",
+   "nombre": "Tailandia",
+   "alias": [
+    "THAILAND",
+    "THA"
+   ],
+   "espn": "4396",
+   "espn_codigo": "tha",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tj",
+   "tipo": "bandera",
+   "nombre": "Tayikistán",
+   "alias": [
+    "TAJIKISTAN",
+    "TJK"
+   ],
+   "espn": "6723",
+   "espn_codigo": "tjk",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tk",
+   "tipo": "bandera",
+   "nombre": "Tokelau",
+   "alias": [],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tl",
+   "tipo": "bandera",
+   "nombre": "Timor-Leste",
+   "alias": [
+    "TIMOR ORIENTAL",
+    "TLS"
+   ],
+   "espn": "8664",
+   "espn_codigo": "tmp",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tm",
+   "tipo": "bandera",
+   "nombre": "Turkmenistán",
+   "alias": [
+    "TURKMENISTAN",
+    "TKM"
+   ],
+   "espn": "7507",
+   "espn_codigo": "tkm",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tn",
+   "tipo": "bandera",
+   "nombre": "Túnez",
+   "alias": [
+    "TUNISIA",
+    "TUN"
+   ],
+   "espn": "659",
+   "espn_codigo": "tun",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "to",
+   "tipo": "bandera",
+   "nombre": "Tonga",
+   "alias": [],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tr",
+   "tipo": "bandera",
+   "nombre": "Turquía",
+   "alias": [
+    "TÜRKIYE",
+    "TUR",
+    "TURQUIA",
+    "TURKEY",
+    "TURKIYE"
+   ],
+   "espn": "465",
+   "espn_codigo": "tur",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tt",
+   "tipo": "bandera",
+   "nombre": "Trinidad y Tobago",
+   "alias": [
+    "TRINIDAD & TOBAGO",
+    "TRINIDAD AND TOBAGO",
+    "TRI"
+   ],
+   "espn": "2627",
+   "espn_codigo": "tri",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tv",
+   "tipo": "bandera",
+   "nombre": "Tuvalu",
+   "alias": [],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tw",
+   "tipo": "bandera",
+   "nombre": "Taiwán",
+   "alias": [
+    "TAIWAN",
+    "CHINA TAIPÉI",
+    "CHINESE TAIPEI",
+    "TPE",
+    "CHINA TAIPEI"
+   ],
+   "espn": "14561",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tz",
+   "tipo": "bandera",
+   "nombre": "Tanzania",
+   "alias": [
+    "TAN"
+   ],
+   "espn": "5778",
+   "espn_codigo": "tan",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ua",
+   "tipo": "bandera",
+   "nombre": "Ucrania",
+   "alias": [
+    "UKRAINE",
+    "UKR"
+   ],
+   "espn": "457",
+   "espn_codigo": "ukr",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ug",
+   "tipo": "bandera",
+   "nombre": "Uganda",
+   "alias": [
+    "UGA"
+   ],
+   "espn": "4211",
+   "espn_codigo": "uga",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "um",
+   "tipo": "bandera",
+   "nombre": "Islas menores alejadas de EE. UU.",
+   "alias": [
+    "U.S. OUTLYING ISLANDS"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "un",
+   "tipo": "bandera",
+   "nombre": "Naciones Unidas",
+   "alias": [
+    "UNITED NATIONS"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "us",
+   "tipo": "bandera",
+   "nombre": "Estados Unidos",
+   "alias": [
+    "UNITED STATES",
+    "USA",
+    "EE UU",
+    "EEUU",
+    "ESTADOS UNIDOS DE AMERICA"
+   ],
+   "espn": "660",
+   "espn_codigo": "usa",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "uy",
+   "tipo": "bandera",
+   "nombre": "Uruguay",
+   "alias": [
+    "URU"
+   ],
+   "espn": "212",
+   "espn_codigo": "uru",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "uz",
+   "tipo": "bandera",
+   "nombre": "Uzbekistán",
+   "alias": [
+    "UZBEKISTAN",
+    "UZB"
+   ],
+   "espn": "2570",
+   "espn_codigo": "uzb",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "va",
+   "tipo": "bandera",
+   "nombre": "Ciudad del Vaticano",
+   "alias": [
+    "VATICAN CITY",
+    "VATICANO"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "vc",
+   "tipo": "bandera",
+   "nombre": "San Vicente y las Granadinas",
+   "alias": [
+    "ST. VINCENT & GRENADINES",
+    "ST. VINCENT AND THE GRENADINES",
+    "VIN"
+   ],
+   "espn": "13584",
+   "espn_codigo": "vin",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ve",
+   "tipo": "bandera",
+   "nombre": "Venezuela",
+   "alias": [
+    "VEN"
+   ],
+   "espn": "213",
+   "espn_codigo": "ven",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "vg",
+   "tipo": "bandera",
+   "nombre": "Islas Vírgenes Británicas",
+   "alias": [
+    "BRITISH VIRGIN ISLANDS",
+    "BVI"
+   ],
+   "espn": "2644",
+   "espn_codigo": "bvr",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "vi",
+   "tipo": "bandera",
+   "nombre": "Islas Vírgenes de EE. UU.",
+   "alias": [
+    "U.S. VIRGIN ISLANDS",
+    "US VIRGIN ISLANDS",
+    "USVI"
+   ],
+   "espn": "2645",
+   "espn_codigo": "vir",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "vn",
+   "tipo": "bandera",
+   "nombre": "Vietnam",
+   "alias": [
+    "VIE"
+   ],
+   "espn": "7349",
+   "espn_codigo": "vie",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "vu",
+   "tipo": "bandera",
+   "nombre": "Vanuatu",
+   "alias": [
+    "VAN"
+   ],
+   "espn": "4864",
+   "espn_codigo": "van",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "wf",
+   "tipo": "bandera",
+   "nombre": "Wallis y Futuna",
+   "alias": [
+    "WALLIS & FUTUNA"
+   ],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ws",
+   "tipo": "bandera",
+   "nombre": "Samoa",
+   "alias": [],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "xk",
+   "tipo": "bandera",
+   "nombre": "Kosovo",
+   "alias": [
+    "KOS"
+   ],
+   "espn": "18272",
+   "espn_codigo": "kosovo",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ye",
+   "tipo": "bandera",
+   "nombre": "Yemen",
+   "alias": [
+    "YEM"
+   ],
+   "espn": "6014",
+   "espn_codigo": "yem",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "yt",
+   "tipo": "bandera",
+   "nombre": "Mayotte",
+   "alias": [],
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "za",
+   "tipo": "bandera",
+   "nombre": "Sudáfrica",
+   "alias": [
+    "SOUTH AFRICA",
+    "RSA"
+   ],
+   "espn": "467",
+   "espn_codigo": "rsa",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "zm",
+   "tipo": "bandera",
+   "nombre": "Zambia",
+   "alias": [
+    "ZAM"
+   ],
+   "espn": "4277",
+   "espn_codigo": "zam",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "zw",
+   "tipo": "bandera",
+   "nombre": "Zimbabue",
+   "alias": [
+    "ZIMBABWE",
+    "ZIM"
+   ],
+   "espn": "4214",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gb-eng",
+   "tipo": "bandera",
+   "nombre": "Inglaterra",
+   "alias": [
+    "ENGLAND",
+    "ENG"
+   ],
+   "espn": "448",
+   "espn_codigo": "eng",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gb-sct",
+   "tipo": "bandera",
+   "nombre": "Escocia",
+   "alias": [
+    "SCOTLAND",
+    "SCO"
+   ],
+   "espn": "580",
+   "espn_codigo": "sco",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gb-wls",
+   "tipo": "bandera",
+   "nombre": "Gales",
+   "alias": [
+    "WALES",
+    "PAIS DE GALES",
+    "WAL"
+   ],
+   "espn": "578",
+   "espn_codigo": "wal",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gb-nir",
+   "tipo": "bandera",
+   "nombre": "Irlanda del Norte",
+   "alias": [
+    "NORTHERN IRELAND",
+    "NIR"
+   ],
+   "espn": "586",
+   "espn_codigo": "nir",
+   "estilos": [
+    "color"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "supercopa",
+   "tipo": "competicion",
+   "nombre": "Supercopa de España",
+   "alias": [
+    "SUPERCOPA",
+    "SUPERCOPA DE ESPANA",
+    "SPANISH SUPER CUP"
+   ],
+   "pais": "es",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "fifa",
+   "tipo": "competicion",
+   "nombre": "FIFA",
+   "alias": [
+    "FIFA",
+    "AMISTOSO",
+    "AMISTOSO INTERNACIONAL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "liga-f",
+   "tipo": "competicion",
+   "nombre": "Liga F",
+   "alias": [
+    "LIGA F",
+    "LIGA F MOEVE",
+    "PRIMERA DIVISION FEMENINA"
+   ],
+   "pais": "es",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "primera-federacion",
+   "tipo": "competicion",
+   "nombre": "Primera Federación",
+   "alias": [
+    "PRIMERA FEDERACION",
+    "PRIMERA RFEF",
+    "1 RFEF"
+   ],
+   "pais": "es",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "champions-femenina",
+   "tipo": "competicion",
+   "nombre": "UEFA Women's Champions League",
+   "alias": [
+    "CHAMPIONS FEMENINA",
+    "UEFA WOMENS CHAMPIONS LEAGUE",
+    "LIGA DE CAMPEONES FEMENINA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "copa-de-la-reina",
+   "tipo": "competicion",
+   "nombre": "Copa de la Reina",
+   "alias": [
+    "COPA DE LA REINA"
+   ],
+   "pais": "es",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
   }
- ],
- "version": 5
+ ]
 }

@@ -9,10 +9,16 @@ por jsDelivr:
 ## Qué hay en `dist/`
 
 - 298 canales (`canales/`): 252 de España y 46 internacionales (`pais: int`: CNN, Euronews, BBC, Fox Sports…).
-- 73 escudos (`escudos/`): LaLiga, Segunda y los equipos de la Champions. Con el id de su
-  escudo en ESPN (`espn`), para casarlos con el calendario.
-- 35 competiciones (`competiciones/`): fútbol, F1, MotoGP, baloncesto, tenis, golf, ciclismo,
-  UFC y las ligas de EE. UU.
+- 197 escudos (`escudos/`): LaLiga, Segunda, Premier, Serie A, Bundesliga, Ligue 1, las tres
+  competiciones europeas, Liga F y la Champions femenina. Con el id de su escudo en ESPN
+  (`espn`), para casarlos con el calendario, y en `espn_mas` los equipos femeninos que llevan
+  el mismo escudo (los que tienen uno propio son entradas aparte).
+- 41 competiciones (`competiciones/`): fútbol (también Supercopa, Primera Federación, Liga F,
+  Copa de la Reina y la FIFA para los amistosos), F1, MotoGP, baloncesto, tenis, golf,
+  ciclismo, UFC y las ligas de EE. UU.
+- 263 banderas (`banderas/`): redondas, de [circle-flags](https://github.com/HatScripts/circle-flags)
+  (MIT). Id = código ISO (`gb-eng` para Inglaterra), con `espn` (id de la selección) y
+  `espn_codigo` (el nombre de su bandera en ESPN). Sólo estilo `color`, lienzo 384×384.
 
 `catalogo.json` lista cada entrada (id, tipo, nombre oficial, alias con los que sale en las
 listas, país y estilos que tiene). Cada imagen está en `dist/<carpeta del tipo>/<id>/`:
@@ -21,11 +27,11 @@ listas, país y estilos que tiene). Cada imagen está en `dist/<carpeta del tipo
 |---|---|---|
 | `color` | el original | siempre |
 | `negativo` | la versión de la marca para fondo oscuro | si la hay |
-| `blanco` | un solo color, con huecos (cada zona es tinta o hueco, nunca media opacidad) | siempre |
-| `negro` | lo mismo en negro, de la misma máscara | siempre |
+| `blanco` | un solo color, con huecos (cada zona es tinta o hueco, nunca media opacidad) | siempre (salvo banderas) |
+| `negro` | lo mismo en negro, de la misma máscara | siempre (salvo banderas) |
 
 `<estilo>.png` es el grande y `<estilo>-p.png` el pequeño (la mitad). Todos los de un tipo
-tienen el mismo lienzo (canales 512×256, escudos y competiciones 384×384) y los cuatro
+tienen el mismo lienzo (canales 512×256, escudos, competiciones y banderas 384×384) y los cuatro
 estilos de una entrada, la misma posición y el mismo tamaño.
 
 ## Cómo se hace
@@ -38,6 +44,7 @@ Los originales están en `fuentes/svg/` (de Wikimedia) y `fuentes/png/` (canales
     .venv/bin/python tools/build.py          # todo
     .venv/bin/python tools/build.py dazn-1   # una entrada
     .venv/bin/python tools/revision.py       # página de revisión (revision/index.html)
+    (cd tools && ../.venv/bin/python catalog.py)  # sólo rehace dist/catalogo.json
 
 **Tamaño aparente.** Cada logo se recorta y se escala para que todos pesen parecido en una
 fila (`k` y `a` de cada tipo en `build.py`; `escala` en una entrada para retocar una).

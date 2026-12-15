@@ -3580,7 +3580,7 @@
   ],
   "color": "svg/champions.svg",
   "origen": {
-   "url": "https://commons.wikimedia.org/wiki/File:UEFA_Champions_League_logo_no_text.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:UEFA_Champions_League_logo_no_text.svg + https://commons.wikimedia.org/wiki/File:UEFA_Champions_League_logo.svg",
    "licencia": "Public domain"
   }
  },
@@ -3600,7 +3600,10 @@
    "url": "https://en.wikipedia.org/wiki/File:Real_Madrid_CF.svg",
    "licencia": "Fair use"
   },
-  "espn": "86"
+  "espn": "86",
+  "espn_mas": [
+   "21128"
+  ]
  },
  {
   "id": "barcelona",
@@ -3619,7 +3622,10 @@
    "url": "https://en.wikipedia.org/wiki/File:FC_Barcelona_(crest).svg",
    "licencia": "PD"
   },
-  "espn": "83"
+  "espn": "83",
+  "espn_mas": [
+   "20091"
+  ]
  },
  {
   "id": "atletico-madrid",
@@ -3639,7 +3645,10 @@
    "url": "https://en.wikipedia.org/wiki/File:Atletico_Madrid_Logo_2024.svg",
    "licencia": "Fair use"
   },
-  "espn": "1068"
+  "espn": "1068",
+  "espn_mas": [
+   "20093"
+  ]
  },
  {
   "id": "getafe",
@@ -3688,7 +3697,10 @@
   "origen": {
    "url": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
    "licencia": "ESPN"
-  }
+  },
+  "espn_mas": [
+   "21378"
+  ]
  },
  {
   "id": "athletic-club",
@@ -3705,7 +3717,10 @@
   "origen": {
    "url": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
    "licencia": "ESPN"
-  }
+  },
+  "espn_mas": [
+   "21372"
+  ]
  },
  {
   "id": "celta-vigo",
@@ -3739,7 +3754,10 @@
   "origen": {
    "url": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
    "licencia": "ESPN"
-  }
+  },
+  "espn_mas": [
+   "21145"
+  ]
  },
  {
   "id": "elche",
@@ -3771,7 +3789,10 @@
   "origen": {
    "url": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
    "licencia": "ESPN"
-  }
+  },
+  "espn_mas": [
+   "21154"
+  ]
  },
  {
   "id": "levante",
@@ -3889,7 +3910,10 @@
    "url": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
    "licencia": "ESPN"
   },
-  "negativo": "png/escudos/real-sociedad-oscuro.png"
+  "negativo": "png/escudos/real-sociedad-oscuro.png",
+  "espn_mas": [
+   "21428"
+  ]
  },
  {
   "id": "sevilla",
@@ -3906,7 +3930,10 @@
   "origen": {
    "url": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
    "licencia": "ESPN"
-  }
+  },
+  "espn_mas": [
+   "21424"
+  ]
  },
  {
   "id": "valencia",
@@ -3923,7 +3950,10 @@
    "url": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
    "licencia": "ESPN"
   },
-  "negativo": "png/escudos/valencia-oscuro.png"
+  "negativo": "png/escudos/valencia-oscuro.png",
+  "espn_mas": [
+   "21374"
+  ]
  },
  {
   "id": "villarreal",
@@ -4081,7 +4111,10 @@
   "origen": {
    "url": "https://a.espncdn.com/i/teamlogos/soccer/500/3752.png",
    "licencia": "ESPN"
-  }
+  },
+  "espn_mas": [
+   "21376"
+  ]
  },
  {
   "id": "eldense",
@@ -4145,7 +4178,10 @@
   "origen": {
    "url": "https://a.espncdn.com/i/teamlogos/soccer/500/3747.png",
    "licencia": "ESPN"
-  }
+  },
+  "espn_mas": [
+   "21140"
+  ]
  },
  {
   "id": "las-palmas",
@@ -4278,7 +4314,10 @@
   "origen": {
    "url": "https://a.espncdn.com/i/teamlogos/soccer/500/245.png",
    "licencia": "ESPN"
-  }
+  },
+  "espn_mas": [
+   "131393"
+  ]
  },
  {
   "id": "aek-athens",
@@ -4312,7 +4351,10 @@
    "url": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
    "licencia": "ESPN"
   },
-  "negativo": "png/escudos/roma-oscuro.png"
+  "negativo": "png/escudos/roma-oscuro.png",
+  "espn_mas": [
+   "21685"
+  ]
  },
  {
   "id": "arsenal",
@@ -4328,7 +4370,10 @@
   "origen": {
    "url": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
    "licencia": "ESPN"
-  }
+  },
+  "espn_mas": [
+   "19973"
+  ]
  },
  {
   "id": "aston-villa",
@@ -4362,7 +4407,10 @@
   "origen": {
    "url": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
    "licencia": "ESPN"
-  }
+  },
+  "espn_mas": [
+   "20103"
+  ]
  },
  {
   "id": "bodo-glimt",
@@ -4511,7 +4559,10 @@
    "url": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
    "licencia": "ESPN"
   },
-  "negativo": "png/escudos/inter-oscuro.png"
+  "negativo": "png/escudos/inter-oscuro.png",
+  "espn_mas": [
+   "131635"
+  ]
  },
  {
   "id": "lask-linz",
@@ -4593,7 +4644,10 @@
   "origen": {
    "url": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
    "licencia": "ESPN"
-  }
+  },
+  "espn_mas": [
+   "19257"
+  ]
  },
  {
   "id": "manchester-united",
@@ -4658,7 +4712,10 @@
   "origen": {
    "url": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
    "licencia": "ESPN"
-  }
+  },
+  "espn_mas": [
+   "19258"
+  ]
  },
  {
   "id": "rb-leipzig",
@@ -4884,7 +4941,8 @@
     "#ffffff"
    ],
    "tolerancia": 90
-  }
+  },
+  "mono_desde": "svg/serie-a-mono.svg"
  },
  {
   "id": "bundesliga",
@@ -4960,8 +5018,11 @@
   ],
   "color": "svg/mundial-clubes.svg",
   "origen": {
-   "url": "https://commons.wikimedia.org/wiki/File:FIFA_Club_World_Cup_logo.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:2025_FIFA_Club_World_Cup.svg",
    "licencia": "Public domain"
+  },
+  "mono": {
+   "modo": "silueta"
   }
  },
  {
@@ -5201,6 +5262,14 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:Major_League_Baseball_logo.svg",
    "licencia": "Public domain"
+  },
+  "mono": {
+   "modo": "solo",
+   "tinta": [
+    "#041E42",
+    "#BF0D3E"
+   ],
+   "tolerancia": 60
   }
  },
  {
@@ -5214,6 +5283,9 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:EHF_Champions_League_Logo_2020.svg",
    "licencia": "CC BY-SA 4.0"
+  },
+  "mono": {
+   "modo": "silueta"
   }
  },
  {
@@ -6322,5 +6394,5960 @@
    "url": "https://commons.wikimedia.org/wiki/File:El_Club_de_la_Comedia.svg",
    "licencia": "Public domain"
   }
+ },
+ {
+  "id": "afc-bournemouth",
+  "tipo": "escudo",
+  "nombre": "AFC Bournemouth",
+  "alias": [
+   "AFC BOURNEMOUTH",
+   "BOURNEMOUTH"
+  ],
+  "espn": "349",
+  "color": "png/escudos/afc-bournemouth.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "brentford",
+  "tipo": "escudo",
+  "nombre": "Brentford",
+  "alias": [
+   "BRENTFORD"
+  ],
+  "espn": "337",
+  "color": "png/escudos/brentford.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "brighton-hove-albion",
+  "tipo": "escudo",
+  "nombre": "Brighton & Hove Albion",
+  "alias": [
+   "BRIGHTON & HOVE ALBION",
+   "BRIGHTON"
+  ],
+  "espn": "331",
+  "color": "png/escudos/brighton-hove-albion.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "chelsea",
+  "tipo": "escudo",
+  "nombre": "Chelsea",
+  "alias": [
+   "CHELSEA"
+  ],
+  "espn": "363",
+  "color": "png/escudos/chelsea.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+   "licencia": "ESPN"
+  },
+  "espn_mas": [
+   "19970"
+  ]
+ },
+ {
+  "id": "coventry-city",
+  "tipo": "escudo",
+  "nombre": "Coventry City",
+  "alias": [
+   "COVENTRY CITY",
+   "COVENTRY"
+  ],
+  "espn": "388",
+  "color": "png/escudos/coventry-city.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "crystal-palace",
+  "tipo": "escudo",
+  "nombre": "Crystal Palace",
+  "alias": [
+   "CRYSTAL PALACE",
+   "C PALACE"
+  ],
+  "espn": "384",
+  "color": "png/escudos/crystal-palace.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "everton",
+  "tipo": "escudo",
+  "nombre": "Everton",
+  "alias": [
+   "EVERTON"
+  ],
+  "espn": "368",
+  "color": "png/escudos/everton.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "fulham",
+  "tipo": "escudo",
+  "nombre": "Fulham",
+  "alias": [
+   "FULHAM"
+  ],
+  "espn": "370",
+  "color": "png/escudos/fulham.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "hull-city",
+  "tipo": "escudo",
+  "nombre": "Hull City",
+  "alias": [
+   "HULL CITY",
+   "HULL"
+  ],
+  "espn": "306",
+  "color": "png/escudos/hull-city.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "ipswich-town",
+  "tipo": "escudo",
+  "nombre": "Ipswich Town",
+  "alias": [
+   "IPSWICH TOWN",
+   "IPSWICH"
+  ],
+  "espn": "373",
+  "color": "png/escudos/ipswich-town.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "leeds-united",
+  "tipo": "escudo",
+  "nombre": "Leeds United",
+  "alias": [
+   "LEEDS UNITED",
+   "LEEDS"
+  ],
+  "espn": "357",
+  "color": "png/escudos/leeds-united.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "newcastle-united",
+  "tipo": "escudo",
+  "nombre": "Newcastle United",
+  "alias": [
+   "NEWCASTLE UNITED",
+   "NEWCASTLE"
+  ],
+  "espn": "361",
+  "color": "png/escudos/newcastle-united.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "nottingham-forest",
+  "tipo": "escudo",
+  "nombre": "Nottingham Forest",
+  "alias": [
+   "NOTTINGHAM FOREST",
+   "NOTTM FOREST",
+   "NOTTINGHAM"
+  ],
+  "espn": "393",
+  "color": "png/escudos/nottingham-forest.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "sunderland",
+  "tipo": "escudo",
+  "nombre": "Sunderland",
+  "alias": [
+   "SUNDERLAND"
+  ],
+  "espn": "366",
+  "color": "png/escudos/sunderland.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "tottenham-hotspur",
+  "tipo": "escudo",
+  "nombre": "Tottenham Hotspur",
+  "alias": [
+   "TOTTENHAM HOTSPUR",
+   "TOTTENHAM",
+   "SPURS"
+  ],
+  "espn": "367",
+  "color": "png/escudos/tottenham-hotspur.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "ac-milan",
+  "tipo": "escudo",
+  "nombre": "AC Milan",
+  "alias": [
+   "AC MILAN",
+   "MILAN"
+  ],
+  "espn": "103",
+  "color": "png/escudos/ac-milan.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "atalanta",
+  "tipo": "escudo",
+  "nombre": "Atalanta",
+  "alias": [
+   "ATALANTA"
+  ],
+  "espn": "105",
+  "color": "png/escudos/atalanta.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "bologna",
+  "tipo": "escudo",
+  "nombre": "Bolonia",
+  "alias": [
+   "BOLONIA",
+   "BOLOGNA"
+  ],
+  "espn": "107",
+  "color": "png/escudos/bologna.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "cagliari",
+  "tipo": "escudo",
+  "nombre": "Cagliari",
+  "alias": [
+   "CAGLIARI"
+  ],
+  "espn": "2925",
+  "color": "png/escudos/cagliari.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "fiorentina",
+  "tipo": "escudo",
+  "nombre": "Fiorentina",
+  "alias": [
+   "FIORENTINA"
+  ],
+  "espn": "109",
+  "color": "png/escudos/fiorentina.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "frosinone",
+  "tipo": "escudo",
+  "nombre": "Frosinone",
+  "alias": [
+   "FROSINONE"
+  ],
+  "espn": "4057",
+  "color": "png/escudos/frosinone.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "genoa",
+  "tipo": "escudo",
+  "nombre": "Génova",
+  "alias": [
+   "GÉNOVA",
+   "GENOA",
+   "GENOVA"
+  ],
+  "espn": "3263",
+  "color": "png/escudos/genoa.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "juventus",
+  "tipo": "escudo",
+  "nombre": "Juventus",
+  "alias": [
+   "JUVENTUS",
+   "JUVE"
+  ],
+  "espn": "111",
+  "color": "png/escudos/juventus.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+   "licencia": "ESPN"
+  },
+  "espn_mas": [
+   "20092"
+  ]
+ },
+ {
+  "id": "lazio",
+  "tipo": "escudo",
+  "nombre": "Lazio",
+  "alias": [
+   "LAZIO"
+  ],
+  "espn": "112",
+  "color": "png/escudos/lazio.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "lecce",
+  "tipo": "escudo",
+  "nombre": "Lecce",
+  "alias": [
+   "LECCE"
+  ],
+  "espn": "113",
+  "color": "png/escudos/lecce.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "monza",
+  "tipo": "escudo",
+  "nombre": "Monza",
+  "alias": [
+   "MONZA"
+  ],
+  "espn": "4007",
+  "color": "png/escudos/monza.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "parma",
+  "tipo": "escudo",
+  "nombre": "Parma",
+  "alias": [
+   "PARMA"
+  ],
+  "espn": "115",
+  "color": "png/escudos/parma.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "sassuolo",
+  "tipo": "escudo",
+  "nombre": "Sassuolo",
+  "alias": [
+   "SASSUOLO"
+  ],
+  "espn": "3997",
+  "color": "png/escudos/sassuolo.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "torino",
+  "tipo": "escudo",
+  "nombre": "Torino",
+  "alias": [
+   "TORINO",
+   "TURIN"
+  ],
+  "espn": "239",
+  "color": "png/escudos/torino.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "udinese",
+  "tipo": "escudo",
+  "nombre": "Udinese",
+  "alias": [
+   "UDINESE"
+  ],
+  "espn": "118",
+  "color": "png/escudos/udinese.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "venezia",
+  "tipo": "escudo",
+  "nombre": "Venezia",
+  "alias": [
+   "VENEZIA"
+  ],
+  "espn": "17530",
+  "color": "png/escudos/venezia.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "union-berlin",
+  "tipo": "escudo",
+  "nombre": "1. FC Union Berlin",
+  "alias": [
+   "1. FC UNION BERLIN",
+   "UNION BERLIN"
+  ],
+  "espn": "598",
+  "color": "png/escudos/union-berlin.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "bayer-leverkusen",
+  "tipo": "escudo",
+  "nombre": "Bayer Leverkusen",
+  "alias": [
+   "BAYER LEVERKUSEN",
+   "LEVERKUSEN"
+  ],
+  "espn": "131",
+  "color": "png/escudos/bayer-leverkusen.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "borussia-monchengladbach",
+  "tipo": "escudo",
+  "nombre": "Borussia Monchengladbach",
+  "alias": [
+   "BORUSSIA MONCHENGLADBACH",
+   "BORUSSIA MÖNCHENGLADBACH",
+   "GLADBACH"
+  ],
+  "espn": "268",
+  "color": "png/escudos/borussia-monchengladbach.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "eintracht-frankfurt",
+  "tipo": "escudo",
+  "nombre": "Eintracht Frankfurt",
+  "alias": [
+   "EINTRACHT FRANKFURT",
+   "FRANKFURT",
+   "EINTRACHT FRANCFORT",
+   "EINTRACHT"
+  ],
+  "espn": "125",
+  "color": "png/escudos/eintracht-frankfurt.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "fc-augsburg",
+  "tipo": "escudo",
+  "nombre": "F. C. Augsburgo",
+  "alias": [
+   "F. C. AUGSBURGO",
+   "FC AUGSBURG",
+   "AUGSBURGO",
+   "AUGSBURG"
+  ],
+  "espn": "3841",
+  "color": "png/escudos/fc-augsburg.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "fc-cologne",
+  "tipo": "escudo",
+  "nombre": "FC Cologne",
+  "alias": [
+   "FC COLOGNE",
+   "COLOGNE",
+   "COLONIA",
+   "FC COLONIA",
+   "1 FC KOLN",
+   "FC KOLN"
+  ],
+  "espn": "122",
+  "color": "png/escudos/fc-cologne.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "hamburg-sv",
+  "tipo": "escudo",
+  "nombre": "Hamburg SV",
+  "alias": [
+   "HAMBURG SV",
+   "HAMBURG",
+   "HAMBURGO",
+   "HAMBURGER SV",
+   "HSV"
+  ],
+  "espn": "127",
+  "color": "png/escudos/hamburg-sv.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "mainz",
+  "tipo": "escudo",
+  "nombre": "Mainz",
+  "alias": [
+   "MAINZ",
+   "MAINZ 05",
+   "MAGUNCIA"
+  ],
+  "espn": "2950",
+  "color": "png/escudos/mainz.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "sc-freiburg",
+  "tipo": "escudo",
+  "nombre": "SC Freiburg",
+  "alias": [
+   "SC FREIBURG",
+   "FREIBURG",
+   "FRIBURGO"
+  ],
+  "espn": "126",
+  "color": "png/escudos/sc-freiburg.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "sc-paderborn-07",
+  "tipo": "escudo",
+  "nombre": "SC Paderborn 07",
+  "alias": [
+   "SC PADERBORN 07",
+   "PADERBORN"
+  ],
+  "espn": "3307",
+  "color": "png/escudos/sc-paderborn-07.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "sv-elversberg",
+  "tipo": "escudo",
+  "nombre": "SV Elversberg",
+  "alias": [
+   "SV ELVERSBERG",
+   "ELVERSBERG"
+  ],
+  "espn": "10388",
+  "color": "png/escudos/sv-elversberg.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "schalke-04",
+  "tipo": "escudo",
+  "nombre": "Schalke 04",
+  "alias": [
+   "SCHALKE 04",
+   "SCHALKE"
+  ],
+  "espn": "133",
+  "color": "png/escudos/schalke-04.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "tsg-hoffenheim",
+  "tipo": "escudo",
+  "nombre": "TSG Hoffenheim",
+  "alias": [
+   "TSG HOFFENHEIM",
+   "HOFFENHEIM"
+  ],
+  "espn": "7911",
+  "color": "png/escudos/tsg-hoffenheim.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "werder-bremen",
+  "tipo": "escudo",
+  "nombre": "Werder Bremen",
+  "alias": [
+   "WERDER BREMEN",
+   "BREMEN"
+  ],
+  "espn": "137",
+  "color": "png/escudos/werder-bremen.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "aj-auxerre",
+  "tipo": "escudo",
+  "nombre": "AJ Auxerre",
+  "alias": [
+   "AJ AUXERRE",
+   "AUXERRE"
+  ],
+  "espn": "172",
+  "color": "png/escudos/aj-auxerre.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "as-monaco",
+  "tipo": "escudo",
+  "nombre": "AS Mónaco",
+  "alias": [
+   "AS MÓNACO",
+   "AS MONACO",
+   "MÓNACO",
+   "MONACO"
+  ],
+  "espn": "174",
+  "color": "png/escudos/as-monaco.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "angers",
+  "tipo": "escudo",
+  "nombre": "Angers",
+  "alias": [
+   "ANGERS"
+  ],
+  "espn": "7868",
+  "color": "png/escudos/angers.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "brest",
+  "tipo": "escudo",
+  "nombre": "Brest",
+  "alias": [
+   "BREST",
+   "STADE BRESTOIS"
+  ],
+  "espn": "6997",
+  "color": "png/escudos/brest.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "le-havre-ac",
+  "tipo": "escudo",
+  "nombre": "Le Havre AC",
+  "alias": [
+   "LE HAVRE AC"
+  ],
+  "espn": "3236",
+  "color": "png/escudos/le-havre-ac.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "le-mans",
+  "tipo": "escudo",
+  "nombre": "Le Mans",
+  "alias": [
+   "LE MANS"
+  ],
+  "espn": "2697",
+  "color": "png/escudos/le-mans.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "lorient",
+  "tipo": "escudo",
+  "nombre": "Lorient",
+  "alias": [
+   "LORIENT"
+  ],
+  "espn": "273",
+  "color": "png/escudos/lorient.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "lyon",
+  "tipo": "escudo",
+  "nombre": "Lyon",
+  "alias": [
+   "LYON",
+   "OLYMPIQUE DE LYON",
+   "OLYMPIQUE LYONNAIS"
+  ],
+  "espn": "167",
+  "color": "png/escudos/lyon.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "marseille",
+  "tipo": "escudo",
+  "nombre": "Marseille",
+  "alias": [
+   "MARSEILLE",
+   "MARSELLA",
+   "OLYMPIQUE DE MARSELLA",
+   "OLYMPIQUE MARSEILLE"
+  ],
+  "espn": "176",
+  "color": "png/escudos/marseille.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "nice",
+  "tipo": "escudo",
+  "nombre": "Nice",
+  "alias": [
+   "NICE",
+   "NIZA",
+   "OGC NICE"
+  ],
+  "espn": "2502",
+  "color": "png/escudos/nice.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "paris-fc",
+  "tipo": "escudo",
+  "nombre": "Paris FC",
+  "alias": [
+   "PARIS FC"
+  ],
+  "espn": "6851",
+  "color": "png/escudos/paris-fc.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
+   "licencia": "ESPN"
+  },
+  "espn_mas": [
+   "21640"
+  ]
+ },
+ {
+  "id": "stade-rennais",
+  "tipo": "escudo",
+  "nombre": "Stade Rennais",
+  "alias": [
+   "STADE RENNAIS",
+   "RENNES"
+  ],
+  "espn": "169",
+  "color": "png/escudos/stade-rennais.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "strasbourg",
+  "tipo": "escudo",
+  "nombre": "Strasbourg",
+  "alias": [
+   "STRASBOURG",
+   "ESTRASBURGO"
+  ],
+  "espn": "180",
+  "color": "png/escudos/strasbourg.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "toulouse",
+  "tipo": "escudo",
+  "nombre": "Toulouse",
+  "alias": [
+   "TOULOUSE",
+   "TOLOUSE"
+  ],
+  "espn": "179",
+  "color": "png/escudos/toulouse.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "troyes",
+  "tipo": "escudo",
+  "nombre": "Troyes",
+  "alias": [
+   "TROYES"
+  ],
+  "espn": "170",
+  "color": "png/escudos/troyes.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "az-alkmaar",
+  "tipo": "escudo",
+  "nombre": "AZ Alkmaar",
+  "alias": [
+   "AZ ALKMAAR"
+  ],
+  "espn": "140",
+  "color": "png/escudos/az-alkmaar.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "anderlecht",
+  "tipo": "escudo",
+  "nombre": "Anderlecht",
+  "alias": [
+   "ANDERLECHT"
+  ],
+  "espn": "441",
+  "color": "png/escudos/anderlecht.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/441.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "ararat-armenia",
+  "tipo": "escudo",
+  "nombre": "Ararat-Armenia",
+  "alias": [
+   "ARARAT-ARMENIA"
+  ],
+  "espn": "20024",
+  "color": "png/escudos/ararat-armenia.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "benfica",
+  "tipo": "escudo",
+  "nombre": "Benfica",
+  "alias": [
+   "BENFICA",
+   "SL BENFICA"
+  ],
+  "espn": "1929",
+  "color": "png/escudos/benfica.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+   "licencia": "ESPN"
+  },
+  "espn_mas": [
+   "20830"
+  ]
+ },
+ {
+  "id": "besiktas",
+  "tipo": "escudo",
+  "nombre": "Besiktas",
+  "alias": [
+   "BESIKTAS"
+  ],
+  "espn": "1895",
+  "color": "png/escudos/besiktas.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "celtic",
+  "tipo": "escudo",
+  "nombre": "Celtic",
+  "alias": [
+   "CELTIC",
+   "CELTIC DE GLASGOW"
+  ],
+  "espn": "256",
+  "color": "png/escudos/celtic.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "dinamo-zagreb",
+  "tipo": "escudo",
+  "nombre": "Dinamo Zagreb",
+  "alias": [
+   "DINAMO ZAGREB",
+   "DINAMO DE ZAGREB"
+  ],
+  "espn": "597",
+  "color": "png/escudos/dinamo-zagreb.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/597.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "ferencvaros",
+  "tipo": "escudo",
+  "nombre": "Ferencvaros",
+  "alias": [
+   "FERENCVAROS"
+  ],
+  "espn": "622",
+  "color": "png/escudos/ferencvaros.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/622.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "hapoel-be-er",
+  "tipo": "escudo",
+  "nombre": "Hapoel Be'er",
+  "alias": [
+   "HAPOEL BE'ER"
+  ],
+  "espn": "13083",
+  "color": "png/escudos/hapoel-be-er.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "jagiellonia-bialystok",
+  "tipo": "escudo",
+  "nombre": "Jagiellonia Bialystok",
+  "alias": [
+   "JAGIELLONIA BIALYSTOK",
+   "JAGIELLONIA "
+  ],
+  "espn": "11505",
+  "color": "png/escudos/jagiellonia-bialystok.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/11505.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "lech-poznan",
+  "tipo": "escudo",
+  "nombre": "Lech Poznan",
+  "alias": [
+   "LECH POZNAN"
+  ],
+  "espn": "2990",
+  "color": "png/escudos/lech-poznan.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/2990.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "levski-sofia",
+  "tipo": "escudo",
+  "nombre": "Levski Sofia",
+  "alias": [
+   "LEVSKI SOFIA"
+  ],
+  "espn": "490",
+  "color": "png/escudos/levski-sofia.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/490.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "lillestrom",
+  "tipo": "escudo",
+  "nombre": "Lillestrom",
+  "alias": [
+   "LILLESTROM"
+  ],
+  "espn": "987",
+  "color": "png/escudos/lillestrom.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/987.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "nec-nijmegen",
+  "tipo": "escudo",
+  "nombre": "NEC Nijmegen",
+  "alias": [
+   "NEC NIJMEGEN",
+   "NEC"
+  ],
+  "espn": "147",
+  "color": "png/escudos/nec-nijmegen.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "nk-celje",
+  "tipo": "escudo",
+  "nombre": "NK Celje",
+  "alias": [
+   "NK CELJE"
+  ],
+  "espn": "3362",
+  "color": "png/escudos/nk-celje.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/3362.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "ofi-crete",
+  "tipo": "escudo",
+  "nombre": "OFI Crete",
+  "alias": [
+   "OFI CRETE"
+  ],
+  "espn": "1010",
+  "color": "png/escudos/ofi-crete.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "olympiacos",
+  "tipo": "escudo",
+  "nombre": "Olympiacos",
+  "alias": [
+   "OLYMPIACOS",
+   "OLYMPIAKOS"
+  ],
+  "espn": "435",
+  "color": "png/escudos/olympiacos.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "omonia-nicosia",
+  "tipo": "escudo",
+  "nombre": "Omonia Nicosia",
+  "alias": [
+   "OMONIA NICOSIA",
+   "OMONIA"
+  ],
+  "espn": "617",
+  "color": "png/escudos/omonia-nicosia.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/617.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "rb-salzburg",
+  "tipo": "escudo",
+  "nombre": "RB Salzburg",
+  "alias": [
+   "RB SALZBURG",
+   "SALZBURGO",
+   "RED BULL SALZBURGO",
+   "SALZBURG"
+  ],
+  "espn": "2790",
+  "color": "png/escudos/rb-salzburg.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/2790.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "sk-sturm-graz",
+  "tipo": "escudo",
+  "nombre": "SK Sturm Graz",
+  "alias": [
+   "SK STURM GRAZ",
+   "STURM GRAZ"
+  ],
+  "espn": "3746",
+  "color": "png/escudos/sk-sturm-graz.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "sparta-prague",
+  "tipo": "escudo",
+  "nombre": "Sparta Prague",
+  "alias": [
+   "SPARTA PRAGUE",
+   "SPARTA",
+   "SPARTA PRAGA"
+  ],
+  "espn": "433",
+  "color": "png/escudos/sparta-prague.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/433.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "torreense",
+  "tipo": "escudo",
+  "nombre": "Torreense",
+  "alias": [
+   "TORREENSE"
+  ],
+  "espn": "21615",
+  "color": "png/escudos/torreense.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/21615.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "union-st-gilloise",
+  "tipo": "escudo",
+  "nombre": "Union St.-Gilloise",
+  "alias": [
+   "UNION ST.-GILLOISE",
+   "UNION SG",
+   "UNION SAINT GILLOISE"
+  ],
+  "espn": "5807",
+  "color": "png/escudos/union-st-gilloise.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "viktoria-plzen",
+  "tipo": "escudo",
+  "nombre": "Viktoria Plzen",
+  "alias": [
+   "VIKTORIA PLZEN",
+   "PLZEN"
+  ],
+  "espn": "11706",
+  "color": "png/escudos/viktoria-plzen.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/11706.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "agf",
+  "tipo": "escudo",
+  "nombre": "Aarhus GF",
+  "alias": [
+   "AARHUS GF",
+   "AGF"
+  ],
+  "espn": "7853",
+  "color": "png/escudos/agf.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/7853.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "ajax-amsterdam",
+  "tipo": "escudo",
+  "nombre": "Ajax Amsterdam",
+  "alias": [
+   "AJAX AMSTERDAM",
+   "AJAX"
+  ],
+  "espn": "139",
+  "color": "png/escudos/ajax-amsterdam.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "borac-banja-luka",
+  "tipo": "escudo",
+  "nombre": "Borac Banja Luka",
+  "alias": [
+   "BORAC BANJA LUKA",
+   "BORAC"
+  ],
+  "espn": "20710",
+  "color": "png/escudos/borac-banja-luka.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/20710.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "braga",
+  "tipo": "escudo",
+  "nombre": "Braga",
+  "alias": [
+   "BRAGA",
+   "SPORTING DE BRAGA",
+   "SC BRAGA"
+  ],
+  "espn": "2994",
+  "color": "png/escudos/braga.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "cska-sofia",
+  "tipo": "escudo",
+  "nombre": "CSKA Sofia",
+  "alias": [
+   "CSKA SOFIA"
+  ],
+  "espn": "10834",
+  "color": "png/escudos/cska-sofia.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/10834.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "egnatia",
+  "tipo": "escudo",
+  "nombre": "Egnatia",
+  "alias": [
+   "EGNATIA"
+  ],
+  "espn": "21943",
+  "color": "png/escudos/egnatia.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/21943.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "kbenhavn",
+  "tipo": "escudo",
+  "nombre": "F.C. København",
+  "alias": [
+   "F.C. KØBENHAVN",
+   "KØBENHAVN",
+   "COPENHAGUE",
+   "FC COPENHAGUE"
+  ],
+  "espn": "909",
+  "color": "png/escudos/kbenhavn.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/909.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "fc-lugano",
+  "tipo": "escudo",
+  "nombre": "FC Lugano",
+  "alias": [
+   "FC LUGANO"
+  ],
+  "espn": "7672",
+  "color": "png/escudos/fc-lugano.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/7672.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "fc-midtjylland",
+  "tipo": "escudo",
+  "nombre": "FC Midtjylland",
+  "alias": [
+   "FC MIDTJYLLAND",
+   "MIDTJYLLAND"
+  ],
+  "espn": "572",
+  "color": "png/escudos/fc-midtjylland.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/572.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "fc-nordsjlland",
+  "tipo": "escudo",
+  "nombre": "FC Nordsjælland",
+  "alias": [
+   "FC NORDSJÆLLAND",
+   "NORDSJÆLLAND"
+  ],
+  "espn": "3101",
+  "color": "png/escudos/fc-nordsjlland.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/3101.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "fc-thun",
+  "tipo": "escudo",
+  "nombre": "FC Thun",
+  "alias": [
+   "FC THUN"
+  ],
+  "espn": "3024",
+  "color": "png/escudos/fc-thun.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/3024.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "fc-twente",
+  "tipo": "escudo",
+  "nombre": "FC Twente",
+  "alias": [
+   "FC TWENTE"
+  ],
+  "espn": "152",
+  "color": "png/escudos/fc-twente.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "hajduk-split",
+  "tipo": "escudo",
+  "nombre": "Hajduk Split",
+  "alias": [
+   "HAJDUK SPLIT"
+  ],
+  "espn": "489",
+  "color": "png/escudos/hajduk-split.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/489.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "heart-of-midlothian",
+  "tipo": "escudo",
+  "nombre": "Heart of Midlothian",
+  "alias": [
+   "HEART OF MIDLOTHIAN",
+   "HEARTS"
+  ],
+  "espn": "262",
+  "color": "png/escudos/heart-of-midlothian.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "iberia-1999",
+  "tipo": "escudo",
+  "nombre": "Iberia 1999",
+  "alias": [
+   "IBERIA 1999"
+  ],
+  "espn": "20025",
+  "color": "png/escudos/iberia-1999.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/20025.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "inter-d-escaldes",
+  "tipo": "escudo",
+  "nombre": "Inter D'Escaldes",
+  "alias": [
+   "INTER D'ESCALDES"
+  ],
+  "espn": "20703",
+  "color": "png/escudos/inter-d-escaldes.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/20703.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "jablonec",
+  "tipo": "escudo",
+  "nombre": "Jablonec",
+  "alias": [
+   "JABLONEC"
+  ],
+  "espn": "7922",
+  "color": "png/escudos/jablonec.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/7922.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "kaa-gent",
+  "tipo": "escudo",
+  "nombre": "KAA Gent",
+  "alias": [
+   "KAA GENT",
+   "GANTE"
+  ],
+  "espn": "3611",
+  "color": "png/escudos/kaa-gent.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "kairat-almaty",
+  "tipo": "escudo",
+  "nombre": "Kairat Almaty",
+  "alias": [
+   "KAIRAT ALMATY"
+  ],
+  "espn": "2528",
+  "color": "png/escudos/kairat-almaty.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "kauno-zalgiris",
+  "tipo": "escudo",
+  "nombre": "Kauno Zalgiris",
+  "alias": [
+   "KAUNO ZALGIRIS"
+  ],
+  "espn": "20028",
+  "color": "png/escudos/kauno-zalgiris.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "kups-kuopio",
+  "tipo": "escudo",
+  "nombre": "KuPS Kuopio",
+  "alias": [
+   "KUPS KUOPIO"
+  ],
+  "espn": "8169",
+  "color": "png/escudos/kups-kuopio.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "lincoln-red-imps",
+  "tipo": "escudo",
+  "nombre": "Lincoln Red Imps",
+  "alias": [
+   "LINCOLN RED IMPS",
+   "RED IMPS"
+  ],
+  "espn": "17856",
+  "color": "png/escudos/lincoln-red-imps.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/17856.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "mjallby-aif",
+  "tipo": "escudo",
+  "nombre": "Mjällby AIF",
+  "alias": [
+   "MJÄLLBY AIF",
+   "MJÄLLBY"
+  ],
+  "espn": "20301",
+  "color": "png/escudos/mjallby-aif.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "pafos",
+  "tipo": "escudo",
+  "nombre": "Pafos",
+  "alias": [
+   "PAFOS"
+  ],
+  "espn": "22281",
+  "color": "png/escudos/pafos.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/22281.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "panathinaikos",
+  "tipo": "escudo",
+  "nombre": "Panathinaikos",
+  "alias": [
+   "PANATHINAIKOS"
+  ],
+  "espn": "443",
+  "color": "png/escudos/panathinaikos.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "red-star-belgrade",
+  "tipo": "escudo",
+  "nombre": "Red Star Belgrade",
+  "alias": [
+   "RED STAR BELGRADE",
+   "RED STAR",
+   "ESTRELLA ROJA",
+   "ESTRELLA ROJA DE BELGRADO"
+  ],
+  "espn": "2290",
+  "color": "png/escudos/red-star-belgrade.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "riga-fc",
+  "tipo": "escudo",
+  "nombre": "Riga FC",
+  "alias": [
+   "RIGA FC"
+  ],
+  "espn": "19246",
+  "color": "png/escudos/riga-fc.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "sk-brann",
+  "tipo": "escudo",
+  "nombre": "SK Brann",
+  "alias": [
+   "SK BRANN"
+  ],
+  "espn": "620",
+  "color": "png/escudos/sk-brann.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/620.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "sint-truidense",
+  "tipo": "escudo",
+  "nombre": "Sint-Truidense",
+  "alias": [
+   "SINT-TRUIDENSE"
+  ],
+  "espn": "936",
+  "color": "png/escudos/sint-truidense.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/936.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "trabzonspor",
+  "tipo": "escudo",
+  "nombre": "Trabzonspor",
+  "alias": [
+   "TRABZONSPOR"
+  ],
+  "espn": "997",
+  "color": "png/escudos/trabzonspor.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "universitatea-craiova",
+  "tipo": "escudo",
+  "nombre": "Universitatea Craiova",
+  "alias": [
+   "UNIVERSITATEA CRAIOVA",
+   "CRAIOVA"
+  ],
+  "espn": "8089",
+  "color": "png/escudos/universitatea-craiova.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/8089.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "dux-logrono",
+  "tipo": "escudo",
+  "nombre": "DUX Logroño",
+  "alias": [
+   "DUX LOGRONO",
+   "EDF LOGRONO"
+  ],
+  "espn": "21175",
+  "color": "png/escudos/dux-logrono.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/21175.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "badalona-women",
+  "tipo": "escudo",
+  "nombre": "FC Badalona Women",
+  "alias": [
+   "BADALONA WOMEN",
+   "FC BADALONA"
+  ],
+  "espn": "21149",
+  "color": "png/escudos/badalona-women.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/21149.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "madrid-cff",
+  "tipo": "escudo",
+  "nombre": "Madrid CFF",
+  "alias": [
+   "MADRID CFF",
+   "MADRID CF FEMENINO"
+  ],
+  "espn": "21425",
+  "color": "png/escudos/madrid-cff.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/21425.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "austria-viena",
+  "tipo": "escudo",
+  "nombre": "Austria Viena",
+  "alias": [
+   "AUSTRIA VIENNA",
+   "AUSTRIA WIEN",
+   "AUSTRIA DE VIENA"
+  ],
+  "espn": "131643",
+  "color": "png/escudos/austria-viena.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/131643.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "bk-hacken",
+  "tipo": "escudo",
+  "nombre": "BK Häcken",
+  "alias": [
+   "BK HACKEN",
+   "HACKEN"
+  ],
+  "espn": "21124",
+  "color": "png/escudos/bk-hacken.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/21124.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "hb-koge",
+  "tipo": "escudo",
+  "nombre": "HB Køge",
+  "alias": [
+   "HB KOGE",
+   "KOGE"
+  ],
+  "espn": "21127",
+  "color": "png/escudos/hb-koge.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/21127.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "oh-leuven",
+  "tipo": "escudo",
+  "nombre": "OH Leuven",
+  "alias": [
+   "OH LEUVEN",
+   "LOVAINA"
+  ],
+  "espn": "131423",
+  "color": "png/escudos/oh-leuven.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/131423.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "ol-lyonnes",
+  "tipo": "escudo",
+  "nombre": "OL Lyonnes",
+  "alias": [
+   "OL LYONNES",
+   "OLYMPIQUE LYONNAIS FEMENINO",
+   "LYON FEMENINO"
+  ],
+  "espn": "19256",
+  "color": "png/escudos/ol-lyonnes.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/19256.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "servette-chenois",
+  "tipo": "escudo",
+  "nombre": "Servette Chênois",
+  "alias": [
+   "SERVETTE",
+   "SERVETTE CHENOIS"
+  ],
+  "espn": "20835",
+  "color": "png/escudos/servette-chenois.png",
+  "origen": {
+   "url": "https://a.espncdn.com/i/teamlogos/soccer/500/20835.png",
+   "licencia": "ESPN"
+  }
+ },
+ {
+  "id": "ac",
+  "tipo": "bandera",
+  "nombre": "Isla de la Ascensión",
+  "alias": [
+   "ASCENSION ISLAND"
+  ],
+  "color": "svg/banderas/ac.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "ad",
+  "tipo": "bandera",
+  "nombre": "Andorra",
+  "alias": [
+   "AND"
+  ],
+  "color": "svg/banderas/ad.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "587",
+  "espn_codigo": "and"
+ },
+ {
+  "id": "ae",
+  "tipo": "bandera",
+  "nombre": "Emiratos Árabes Unidos",
+  "alias": [
+   "UNITED ARAB EMIRATES",
+   "UAE",
+   "EAU",
+   "EMIRATOS"
+  ],
+  "color": "svg/banderas/ae.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4397",
+  "espn_codigo": "uae"
+ },
+ {
+  "id": "af",
+  "tipo": "bandera",
+  "nombre": "Afganistán",
+  "alias": [
+   "AFGHANISTAN",
+   "AFG"
+  ],
+  "color": "svg/banderas/af.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "5780",
+  "espn_codigo": "afg"
+ },
+ {
+  "id": "ag",
+  "tipo": "bandera",
+  "nombre": "Antigua y Barbuda",
+  "alias": [
+   "ANTIGUA & BARBUDA",
+   "ANTIGUA AND BARBUDA",
+   "ATG"
+  ],
+  "color": "svg/banderas/ag.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2638",
+  "espn_codigo": "atg"
+ },
+ {
+  "id": "ai",
+  "tipo": "bandera",
+  "nombre": "Anguila",
+  "alias": [
+   "ANGUILLA",
+   "AIA"
+  ],
+  "color": "svg/banderas/ai.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "8942",
+  "espn_codigo": "aia"
+ },
+ {
+  "id": "al",
+  "tipo": "bandera",
+  "nombre": "Albania",
+  "alias": [
+   "ALB"
+  ],
+  "color": "svg/banderas/al.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "585",
+  "espn_codigo": "alb"
+ },
+ {
+  "id": "am",
+  "tipo": "bandera",
+  "nombre": "Armenia",
+  "alias": [
+   "ARM"
+  ],
+  "color": "svg/banderas/am.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "579"
+ },
+ {
+  "id": "ao",
+  "tipo": "bandera",
+  "nombre": "Angola",
+  "alias": [
+   "ANG"
+  ],
+  "color": "svg/banderas/ao.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "653",
+  "espn_codigo": "ang"
+ },
+ {
+  "id": "aq",
+  "tipo": "bandera",
+  "nombre": "Antártida",
+  "alias": [
+   "ANTARCTICA"
+  ],
+  "color": "svg/banderas/aq.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "ar",
+  "tipo": "bandera",
+  "nombre": "Argentina",
+  "alias": [
+   "ARG"
+  ],
+  "color": "svg/banderas/ar.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "202",
+  "espn_codigo": "arg"
+ },
+ {
+  "id": "as",
+  "tipo": "bandera",
+  "nombre": "Samoa Americana",
+  "alias": [
+   "AMERICAN SAMOA",
+   "ASA"
+  ],
+  "color": "svg/banderas/as.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4886",
+  "espn_codigo": "asa"
+ },
+ {
+  "id": "at",
+  "tipo": "bandera",
+  "nombre": "Austria",
+  "alias": [
+   "AUT"
+  ],
+  "color": "svg/banderas/at.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "474",
+  "espn_codigo": "aut"
+ },
+ {
+  "id": "au",
+  "tipo": "bandera",
+  "nombre": "Australia",
+  "alias": [
+   "AUS"
+  ],
+  "color": "svg/banderas/au.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "628",
+  "espn_codigo": "aus"
+ },
+ {
+  "id": "aw",
+  "tipo": "bandera",
+  "nombre": "Aruba",
+  "alias": [
+   "ARU"
+  ],
+  "color": "svg/banderas/aw.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2642",
+  "espn_codigo": "aru"
+ },
+ {
+  "id": "ax",
+  "tipo": "bandera",
+  "nombre": "Islas Aland",
+  "alias": [
+   "ÅLAND ISLANDS"
+  ],
+  "color": "svg/banderas/ax.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "az",
+  "tipo": "bandera",
+  "nombre": "Azerbaiyán",
+  "alias": [
+   "AZERBAIJAN",
+   "AZE"
+  ],
+  "color": "svg/banderas/az.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "581",
+  "espn_codigo": "aze"
+ },
+ {
+  "id": "ba",
+  "tipo": "bandera",
+  "nombre": "Bosnia y Herzegovina",
+  "alias": [
+   "BOSNIA & HERZEGOVINA",
+   "BOSNIA-HERZEGOVINA",
+   "BIH",
+   "BOSNIA",
+   "BOSNIA HERZEGOVINA"
+  ],
+  "color": "svg/banderas/ba.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "452",
+  "espn_codigo": "bih"
+ },
+ {
+  "id": "bb",
+  "tipo": "bandera",
+  "nombre": "Barbados",
+  "alias": [
+   "BRB"
+  ],
+  "color": "svg/banderas/bb.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2637",
+  "espn_codigo": "brb"
+ },
+ {
+  "id": "bd",
+  "tipo": "bandera",
+  "nombre": "Bangladés",
+  "alias": [
+   "BANGLADESH",
+   "BAN"
+  ],
+  "color": "svg/banderas/bd.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "5783",
+  "espn_codigo": "ban"
+ },
+ {
+  "id": "be",
+  "tipo": "bandera",
+  "nombre": "Bélgica",
+  "alias": [
+   "BELGIUM",
+   "BEL"
+  ],
+  "color": "svg/banderas/be.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "459",
+  "espn_codigo": "bel"
+ },
+ {
+  "id": "bf",
+  "tipo": "bandera",
+  "nombre": "Burkina Faso",
+  "alias": [
+   "BKA"
+  ],
+  "color": "svg/banderas/bf.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2845",
+  "espn_codigo": "bka"
+ },
+ {
+  "id": "bg",
+  "tipo": "bandera",
+  "nombre": "Bulgaria",
+  "alias": [
+   "BUL"
+  ],
+  "color": "svg/banderas/bg.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "462",
+  "espn_codigo": "bul"
+ },
+ {
+  "id": "bh",
+  "tipo": "bandera",
+  "nombre": "Baréin",
+  "alias": [
+   "BAHRAIN",
+   "BHR"
+  ],
+  "color": "svg/banderas/bh.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4381",
+  "espn_codigo": "bhr"
+ },
+ {
+  "id": "bi",
+  "tipo": "bandera",
+  "nombre": "Burundi",
+  "alias": [
+   "BDI"
+  ],
+  "color": "svg/banderas/bi.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "5779",
+  "espn_codigo": "bdi"
+ },
+ {
+  "id": "bj",
+  "tipo": "bandera",
+  "nombre": "Benín",
+  "alias": [
+   "BENIN",
+   "BEN"
+  ],
+  "color": "svg/banderas/bj.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2844",
+  "espn_codigo": "ben"
+ },
+ {
+  "id": "bl",
+  "tipo": "bandera",
+  "nombre": "San Bartolomé",
+  "alias": [
+   "ST. BARTHÉLEMY"
+  ],
+  "color": "svg/banderas/bl.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "bm",
+  "tipo": "bandera",
+  "nombre": "Bermudas",
+  "alias": [
+   "BERMUDA",
+   "BER"
+  ],
+  "color": "svg/banderas/bm.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2643",
+  "espn_codigo": "ber"
+ },
+ {
+  "id": "bn",
+  "tipo": "bandera",
+  "nombre": "Brunéi",
+  "alias": [
+   "BRUNEI",
+   "BRUNEI DARUSSALAM",
+   "BRU"
+  ],
+  "color": "svg/banderas/bn.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "10525"
+ },
+ {
+  "id": "bo",
+  "tipo": "bandera",
+  "nombre": "Bolivia",
+  "alias": [
+   "BOLÍVIA",
+   "BOL"
+  ],
+  "color": "svg/banderas/bo.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "204",
+  "espn_codigo": "bol"
+ },
+ {
+  "id": "bq",
+  "tipo": "bandera",
+  "nombre": "Caribe neerlandés",
+  "alias": [
+   "CARIBBEAN NETHERLANDS",
+   "BONAIRE",
+   "BOE"
+  ],
+  "color": "svg/banderas/bq.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "19314",
+  "espn_codigo": "boe"
+ },
+ {
+  "id": "br",
+  "tipo": "bandera",
+  "nombre": "Brasil",
+  "alias": [
+   "BRAZIL",
+   "BRA"
+  ],
+  "color": "svg/banderas/br.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "205",
+  "espn_codigo": "bra"
+ },
+ {
+  "id": "bs",
+  "tipo": "bandera",
+  "nombre": "Bahamas",
+  "alias": [
+   "BAH"
+  ],
+  "color": "svg/banderas/bs.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2640",
+  "espn_codigo": "bah"
+ },
+ {
+  "id": "bt",
+  "tipo": "bandera",
+  "nombre": "Bután",
+  "alias": [
+   "BHUTAN",
+   "BHU"
+  ],
+  "color": "svg/banderas/bt.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "5784"
+ },
+ {
+  "id": "bv",
+  "tipo": "bandera",
+  "nombre": "Isla Bouvet",
+  "alias": [
+   "BOUVET ISLAND"
+  ],
+  "color": "svg/banderas/bv.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "bw",
+  "tipo": "bandera",
+  "nombre": "Botsuana",
+  "alias": [
+   "BOTSWANA",
+   "BOT"
+  ],
+  "color": "svg/banderas/bw.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4245",
+  "espn_codigo": "bot"
+ },
+ {
+  "id": "by",
+  "tipo": "bandera",
+  "nombre": "Bielorrusia",
+  "alias": [
+   "BELARUS",
+   "BLR"
+  ],
+  "color": "svg/banderas/by.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "583",
+  "espn_codigo": "blr"
+ },
+ {
+  "id": "bz",
+  "tipo": "bandera",
+  "nombre": "Belice",
+  "alias": [
+   "BELIZE",
+   "BLZ"
+  ],
+  "color": "svg/banderas/bz.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2641",
+  "espn_codigo": "blz"
+ },
+ {
+  "id": "ca",
+  "tipo": "bandera",
+  "nombre": "Canadá",
+  "alias": [
+   "CANADA",
+   "CAN"
+  ],
+  "color": "svg/banderas/ca.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "206",
+  "espn_codigo": "can"
+ },
+ {
+  "id": "cc",
+  "tipo": "bandera",
+  "nombre": "Islas Cocos",
+  "alias": [
+   "COCOS (KEELING) ISLANDS"
+  ],
+  "color": "svg/banderas/cc.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "cd",
+  "tipo": "bandera",
+  "nombre": "República Democrática del Congo",
+  "alias": [
+   "CONGO - KINSHASA",
+   "CONGO DR",
+   "COD",
+   "RD CONGO",
+   "REPUBLICA DEMOCRATICA DEL CONGO"
+  ],
+  "color": "svg/banderas/cd.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2850",
+  "espn_codigo": "rdc"
+ },
+ {
+  "id": "cf",
+  "tipo": "bandera",
+  "nombre": "República Centroafricana",
+  "alias": [
+   "CENTRAL AFRICAN REPUBLIC",
+   "CTA"
+  ],
+  "color": "svg/banderas/cf.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "10528"
+ },
+ {
+  "id": "cg",
+  "tipo": "bandera",
+  "nombre": "Congo",
+  "alias": [
+   "CONGO - BRAZZAVILLE",
+   "CGO"
+  ],
+  "color": "svg/banderas/cg.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4276",
+  "espn_codigo": "cgo"
+ },
+ {
+  "id": "ch",
+  "tipo": "bandera",
+  "nombre": "Suiza",
+  "alias": [
+   "SWITZERLAND",
+   "SUI"
+  ],
+  "color": "svg/banderas/ch.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "475",
+  "espn_codigo": "sui"
+ },
+ {
+  "id": "ci",
+  "tipo": "bandera",
+  "nombre": "Côte d’Ivoire",
+  "alias": [
+   "COSTA DE MARFIL",
+   "IVORY COAST",
+   "CIV"
+  ],
+  "color": "svg/banderas/ci.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4789",
+  "espn_codigo": "civ"
+ },
+ {
+  "id": "ck",
+  "tipo": "bandera",
+  "nombre": "Islas Cook",
+  "alias": [
+   "COOK ISLANDS",
+   "COK"
+  ],
+  "color": "svg/banderas/ck.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4884",
+  "espn_codigo": "cok"
+ },
+ {
+  "id": "cl",
+  "tipo": "bandera",
+  "nombre": "Chile",
+  "alias": [
+   "CHI"
+  ],
+  "color": "svg/banderas/cl.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "207",
+  "espn_codigo": "chi"
+ },
+ {
+  "id": "cm",
+  "tipo": "bandera",
+  "nombre": "Camerún",
+  "alias": [
+   "CAMEROON",
+   "CMR"
+  ],
+  "color": "svg/banderas/cm.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "656",
+  "espn_codigo": "crm"
+ },
+ {
+  "id": "cn",
+  "tipo": "bandera",
+  "nombre": "China",
+  "alias": [
+   "CHN"
+  ],
+  "color": "svg/banderas/cn.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "658",
+  "espn_codigo": "chn"
+ },
+ {
+  "id": "co",
+  "tipo": "bandera",
+  "nombre": "Colombia",
+  "alias": [
+   "COL"
+  ],
+  "color": "svg/banderas/co.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "208",
+  "espn_codigo": "col"
+ },
+ {
+  "id": "cp",
+  "tipo": "bandera",
+  "nombre": "Isla Clipperton",
+  "alias": [
+   "CLIPPERTON ISLAND"
+  ],
+  "color": "svg/banderas/cp.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "cq",
+  "tipo": "bandera",
+  "nombre": "Sark",
+  "alias": [],
+  "color": "svg/banderas/cq.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "cr",
+  "tipo": "bandera",
+  "nombre": "Costa Rica",
+  "alias": [
+   "CRC"
+  ],
+  "color": "svg/banderas/cr.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "214",
+  "espn_codigo": "crc"
+ },
+ {
+  "id": "cu",
+  "tipo": "bandera",
+  "nombre": "Cuba",
+  "alias": [
+   "CUB"
+  ],
+  "color": "svg/banderas/cu.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2647",
+  "espn_codigo": "cub"
+ },
+ {
+  "id": "cv",
+  "tipo": "bandera",
+  "nombre": "Cabo Verde",
+  "alias": [
+   "CAPE VERDE",
+   "CPV"
+  ],
+  "color": "svg/banderas/cv.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2597",
+  "espn_codigo": "cpv"
+ },
+ {
+  "id": "cw",
+  "tipo": "bandera",
+  "nombre": "Curazao",
+  "alias": [
+   "CURAÇAO",
+   "CUW"
+  ],
+  "color": "svg/banderas/cw.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "11678"
+ },
+ {
+  "id": "cx",
+  "tipo": "bandera",
+  "nombre": "Isla de Navidad",
+  "alias": [
+   "CHRISTMAS ISLAND"
+  ],
+  "color": "svg/banderas/cx.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "cy",
+  "tipo": "bandera",
+  "nombre": "Chipre",
+  "alias": [
+   "CYPRUS",
+   "CYP"
+  ],
+  "color": "svg/banderas/cy.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "445",
+  "espn_codigo": "cyp"
+ },
+ {
+  "id": "cz",
+  "tipo": "bandera",
+  "nombre": "Chequia",
+  "alias": [
+   "CZECHIA",
+   "CZE",
+   "REPUBLICA CHECA"
+  ],
+  "color": "svg/banderas/cz.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "450",
+  "espn_codigo": "cze"
+ },
+ {
+  "id": "de",
+  "tipo": "bandera",
+  "nombre": "Alemania",
+  "alias": [
+   "GERMANY",
+   "GER"
+  ],
+  "color": "svg/banderas/de.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "481",
+  "espn_codigo": "ger"
+ },
+ {
+  "id": "dg",
+  "tipo": "bandera",
+  "nombre": "Diego García",
+  "alias": [
+   "DIEGO GARCIA"
+  ],
+  "color": "svg/banderas/dg.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "dj",
+  "tipo": "bandera",
+  "nombre": "Yibuti",
+  "alias": [
+   "DJIBOUTI",
+   "DJI"
+  ],
+  "color": "svg/banderas/dj.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "5775",
+  "espn_codigo": "dji"
+ },
+ {
+  "id": "dk",
+  "tipo": "bandera",
+  "nombre": "Dinamarca",
+  "alias": [
+   "DENMARK",
+   "DEN"
+  ],
+  "color": "svg/banderas/dk.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "479",
+  "espn_codigo": "den"
+ },
+ {
+  "id": "dm",
+  "tipo": "bandera",
+  "nombre": "Dominica",
+  "alias": [
+   "DMA"
+  ],
+  "color": "svg/banderas/dm.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "13582",
+  "espn_codigo": "dma"
+ },
+ {
+  "id": "do",
+  "tipo": "bandera",
+  "nombre": "República Dominicana",
+  "alias": [
+   "DOMINICAN REPUBLIC",
+   "DOM"
+  ],
+  "color": "svg/banderas/do.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2649",
+  "espn_codigo": "dom"
+ },
+ {
+  "id": "dz",
+  "tipo": "bandera",
+  "nombre": "Argelia",
+  "alias": [
+   "ALGERIA",
+   "ALG"
+  ],
+  "color": "svg/banderas/dz.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "624",
+  "espn_codigo": "alg"
+ },
+ {
+  "id": "ea",
+  "tipo": "bandera",
+  "nombre": "Ceuta y Melilla",
+  "alias": [
+   "CEUTA & MELILLA"
+  ],
+  "color": "svg/banderas/ea.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "ec",
+  "tipo": "bandera",
+  "nombre": "Ecuador",
+  "alias": [
+   "ECU"
+  ],
+  "color": "svg/banderas/ec.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "209",
+  "espn_codigo": "ecu"
+ },
+ {
+  "id": "ee",
+  "tipo": "bandera",
+  "nombre": "Estonia",
+  "alias": [
+   "EST"
+  ],
+  "color": "svg/banderas/ee.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "444",
+  "espn_codigo": "est"
+ },
+ {
+  "id": "eg",
+  "tipo": "bandera",
+  "nombre": "Egipto",
+  "alias": [
+   "EGYPT",
+   "EGY"
+  ],
+  "color": "svg/banderas/eg.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2620",
+  "espn_codigo": "egy"
+ },
+ {
+  "id": "eh",
+  "tipo": "bandera",
+  "nombre": "Sáhara Occidental",
+  "alias": [
+   "WESTERN SAHARA"
+  ],
+  "color": "svg/banderas/eh.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "er",
+  "tipo": "bandera",
+  "nombre": "Eritrea",
+  "alias": [
+   "ERI"
+  ],
+  "color": "svg/banderas/er.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "5774",
+  "espn_codigo": "eri"
+ },
+ {
+  "id": "es",
+  "tipo": "bandera",
+  "nombre": "España",
+  "alias": [
+   "SPAIN",
+   "ESP"
+  ],
+  "color": "svg/banderas/es.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "164",
+  "espn_codigo": "esp"
+ },
+ {
+  "id": "et",
+  "tipo": "bandera",
+  "nombre": "Etiopía",
+  "alias": [
+   "ETHIOPIA",
+   "ETH"
+  ],
+  "color": "svg/banderas/et.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "5777",
+  "espn_codigo": "eth"
+ },
+ {
+  "id": "eu",
+  "tipo": "bandera",
+  "nombre": "Unión Europea",
+  "alias": [
+   "EUROPEAN UNION"
+  ],
+  "color": "svg/banderas/eu.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "fi",
+  "tipo": "bandera",
+  "nombre": "Finlandia",
+  "alias": [
+   "FINLAND",
+   "FIN"
+  ],
+  "color": "svg/banderas/fi.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "458",
+  "espn_codigo": "fin"
+ },
+ {
+  "id": "fj",
+  "tipo": "bandera",
+  "nombre": "Fiyi",
+  "alias": [
+   "FIJI",
+   "FIJ"
+  ],
+  "color": "svg/banderas/fj.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4862",
+  "espn_codigo": "fij"
+ },
+ {
+  "id": "fk",
+  "tipo": "bandera",
+  "nombre": "Islas Malvinas",
+  "alias": [
+   "FALKLAND ISLANDS"
+  ],
+  "color": "svg/banderas/fk.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "fm",
+  "tipo": "bandera",
+  "nombre": "Micronesia",
+  "alias": [],
+  "color": "svg/banderas/fm.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "fo",
+  "tipo": "bandera",
+  "nombre": "Islas Feroe",
+  "alias": [
+   "FAROE ISLANDS",
+   "FRO"
+  ],
+  "color": "svg/banderas/fo.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "447",
+  "espn_codigo": "fro"
+ },
+ {
+  "id": "fr",
+  "tipo": "bandera",
+  "nombre": "Francia",
+  "alias": [
+   "FRANCE",
+   "FRA"
+  ],
+  "color": "svg/banderas/fr.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "478",
+  "espn_codigo": "fra"
+ },
+ {
+  "id": "ga",
+  "tipo": "bandera",
+  "nombre": "Gabón",
+  "alias": [
+   "GABON",
+   "GAB"
+  ],
+  "color": "svg/banderas/ga.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4231",
+  "espn_codigo": "gab"
+ },
+ {
+  "id": "gb",
+  "tipo": "bandera",
+  "nombre": "Reino Unido",
+  "alias": [
+   "UNITED KINGDOM",
+   "GRAN BRETANA"
+  ],
+  "color": "svg/banderas/gb.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "gd",
+  "tipo": "bandera",
+  "nombre": "Granada",
+  "alias": [
+   "GRENADA",
+   "GRN"
+  ],
+  "color": "svg/banderas/gd.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2651",
+  "espn_codigo": "grn"
+ },
+ {
+  "id": "ge",
+  "tipo": "bandera",
+  "nombre": "Georgia",
+  "alias": [
+   "GEO"
+  ],
+  "color": "svg/banderas/ge.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "584",
+  "espn_codigo": "geo"
+ },
+ {
+  "id": "gf",
+  "tipo": "bandera",
+  "nombre": "Guayana Francesa",
+  "alias": [
+   "FRENCH GUIANA"
+  ],
+  "color": "svg/banderas/gf.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "gg",
+  "tipo": "bandera",
+  "nombre": "Guernesey",
+  "alias": [
+   "GUERNSEY"
+  ],
+  "color": "svg/banderas/gg.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "gh",
+  "tipo": "bandera",
+  "nombre": "Ghana",
+  "alias": [
+   "GHA"
+  ],
+  "color": "svg/banderas/gh.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4469",
+  "espn_codigo": "gha"
+ },
+ {
+  "id": "gi",
+  "tipo": "bandera",
+  "nombre": "Gibraltar",
+  "alias": [
+   "GIB"
+  ],
+  "color": "svg/banderas/gi.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "16721",
+  "espn_codigo": "gib"
+ },
+ {
+  "id": "gl",
+  "tipo": "bandera",
+  "nombre": "Groenlandia",
+  "alias": [
+   "GREENLAND"
+  ],
+  "color": "svg/banderas/gl.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "gm",
+  "tipo": "bandera",
+  "nombre": "Gambia",
+  "alias": [
+   "GAM"
+  ],
+  "color": "svg/banderas/gm.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "7368",
+  "espn_codigo": "gam"
+ },
+ {
+  "id": "gn",
+  "tipo": "bandera",
+  "nombre": "Guinea",
+  "alias": [
+   "GUI"
+  ],
+  "color": "svg/banderas/gn.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2847",
+  "espn_codigo": "gui"
+ },
+ {
+  "id": "gp",
+  "tipo": "bandera",
+  "nombre": "Guadalupe",
+  "alias": [
+   "GUADELOUPE"
+  ],
+  "color": "svg/banderas/gp.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "gq",
+  "tipo": "bandera",
+  "nombre": "Guinea Ecuatorial",
+  "alias": [
+   "EQUATORIAL GUINEA",
+   "EQG"
+  ],
+  "color": "svg/banderas/gq.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "8938",
+  "espn_codigo": "eqg"
+ },
+ {
+  "id": "gr",
+  "tipo": "bandera",
+  "nombre": "Grecia",
+  "alias": [
+   "GREECE",
+   "GRE"
+  ],
+  "color": "svg/banderas/gr.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "455",
+  "espn_codigo": "gre"
+ },
+ {
+  "id": "gs",
+  "tipo": "bandera",
+  "nombre": "Islas Georgia del Sur y Sandwich del Sur",
+  "alias": [
+   "SOUTH GEORGIA & SOUTH SANDWICH ISLANDS"
+  ],
+  "color": "svg/banderas/gs.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "gt",
+  "tipo": "bandera",
+  "nombre": "Guatemala",
+  "alias": [
+   "GUA"
+  ],
+  "color": "svg/banderas/gt.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2652",
+  "espn_mas": [
+   "10529"
+  ],
+  "espn_codigo": "gua"
+ },
+ {
+  "id": "gu",
+  "tipo": "bandera",
+  "nombre": "Guam",
+  "alias": [
+   "GUA"
+  ],
+  "color": "svg/banderas/gu.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2652",
+  "espn_mas": [
+   "10529"
+  ]
+ },
+ {
+  "id": "gw",
+  "tipo": "bandera",
+  "nombre": "Guinea-Bisáu",
+  "alias": [
+   "GUINEA-BISSAU",
+   "GNB"
+  ],
+  "color": "svg/banderas/gw.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "8602",
+  "espn_codigo": "gnb"
+ },
+ {
+  "id": "gy",
+  "tipo": "bandera",
+  "nombre": "Guyana",
+  "alias": [
+   "GUY"
+  ],
+  "color": "svg/banderas/gy.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2653",
+  "espn_codigo": "guy"
+ },
+ {
+  "id": "hk",
+  "tipo": "bandera",
+  "nombre": "RAE de Hong Kong (China)",
+  "alias": [
+   "HONG KONG SAR CHINA",
+   "HONG KONG",
+   "HKG"
+  ],
+  "color": "svg/banderas/hk.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "1928",
+  "espn_codigo": "hkg"
+ },
+ {
+  "id": "hm",
+  "tipo": "bandera",
+  "nombre": "Islas Heard y McDonald",
+  "alias": [
+   "HEARD ISLAND & MCDONALD ISLANDS"
+  ],
+  "color": "svg/banderas/hm.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "hn",
+  "tipo": "bandera",
+  "nombre": "Honduras",
+  "alias": [
+   "HON"
+  ],
+  "color": "svg/banderas/hn.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "215",
+  "espn_codigo": "hon"
+ },
+ {
+  "id": "hr",
+  "tipo": "bandera",
+  "nombre": "Croacia",
+  "alias": [
+   "CROATIA",
+   "CRO"
+  ],
+  "color": "svg/banderas/hr.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "477",
+  "espn_codigo": "cro"
+ },
+ {
+  "id": "ht",
+  "tipo": "bandera",
+  "nombre": "Haití",
+  "alias": [
+   "HAITI",
+   "HAI"
+  ],
+  "color": "svg/banderas/ht.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2654",
+  "espn_codigo": "hai"
+ },
+ {
+  "id": "hu",
+  "tipo": "bandera",
+  "nombre": "Hungría",
+  "alias": [
+   "HUNGARY",
+   "HUN"
+  ],
+  "color": "svg/banderas/hu.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "480",
+  "espn_codigo": "hun"
+ },
+ {
+  "id": "ic",
+  "tipo": "bandera",
+  "nombre": "Canarias",
+  "alias": [
+   "CANARY ISLANDS"
+  ],
+  "color": "svg/banderas/ic.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "id",
+  "tipo": "bandera",
+  "nombre": "Indonesia",
+  "alias": [
+   "IDN"
+  ],
+  "color": "svg/banderas/id.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4895",
+  "espn_codigo": "idn"
+ },
+ {
+  "id": "ie",
+  "tipo": "bandera",
+  "nombre": "Irlanda",
+  "alias": [
+   "IRELAND",
+   "REPUBLIC OF IRELAND",
+   "IRL",
+   "REPUBLICA DE IRLANDA",
+   "EIRE"
+  ],
+  "color": "svg/banderas/ie.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "476",
+  "espn_codigo": "irl"
+ },
+ {
+  "id": "il",
+  "tipo": "bandera",
+  "nombre": "Israel",
+  "alias": [
+   "ISR"
+  ],
+  "color": "svg/banderas/il.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "461",
+  "espn_codigo": "isr"
+ },
+ {
+  "id": "im",
+  "tipo": "bandera",
+  "nombre": "Isla de Man",
+  "alias": [
+   "ISLE OF MAN"
+  ],
+  "color": "svg/banderas/im.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "in",
+  "tipo": "bandera",
+  "nombre": "India",
+  "alias": [
+   "IND"
+  ],
+  "color": "svg/banderas/in.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4385",
+  "espn_codigo": "ind"
+ },
+ {
+  "id": "io",
+  "tipo": "bandera",
+  "nombre": "Territorio Británico del Océano Índico",
+  "alias": [
+   "BRITISH INDIAN OCEAN TERRITORY"
+  ],
+  "color": "svg/banderas/io.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "iq",
+  "tipo": "bandera",
+  "nombre": "Irak",
+  "alias": [
+   "IRAQ",
+   "IRQ"
+  ],
+  "color": "svg/banderas/iq.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4375",
+  "espn_codigo": "irq"
+ },
+ {
+  "id": "ir",
+  "tipo": "bandera",
+  "nombre": "Irán",
+  "alias": [
+   "IRAN",
+   "IRN"
+  ],
+  "color": "svg/banderas/ir.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "469",
+  "espn_codigo": "irn"
+ },
+ {
+  "id": "is",
+  "tipo": "bandera",
+  "nombre": "Islandia",
+  "alias": [
+   "ICELAND",
+   "ISL"
+  ],
+  "color": "svg/banderas/is.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "470",
+  "espn_codigo": "isl"
+ },
+ {
+  "id": "it",
+  "tipo": "bandera",
+  "nombre": "Italia",
+  "alias": [
+   "ITALY",
+   "ITA"
+  ],
+  "color": "svg/banderas/it.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "162",
+  "espn_codigo": "ita"
+ },
+ {
+  "id": "je",
+  "tipo": "bandera",
+  "nombre": "Jersey",
+  "alias": [],
+  "color": "svg/banderas/je.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "jm",
+  "tipo": "bandera",
+  "nombre": "Jamaica",
+  "alias": [
+   "JAM"
+  ],
+  "color": "svg/banderas/jm.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "1038",
+  "espn_codigo": "jam"
+ },
+ {
+  "id": "jo",
+  "tipo": "bandera",
+  "nombre": "Jordania",
+  "alias": [
+   "JORDAN",
+   "JOR"
+  ],
+  "color": "svg/banderas/jo.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2917",
+  "espn_codigo": "jor"
+ },
+ {
+  "id": "jp",
+  "tipo": "bandera",
+  "nombre": "Japón",
+  "alias": [
+   "JAPAN",
+   "JPN"
+  ],
+  "color": "svg/banderas/jp.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "627",
+  "espn_codigo": "jpn"
+ },
+ {
+  "id": "ke",
+  "tipo": "bandera",
+  "nombre": "Kenia",
+  "alias": [
+   "KENYA",
+   "KEN"
+  ],
+  "color": "svg/banderas/ke.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2848",
+  "espn_codigo": "ken"
+ },
+ {
+  "id": "kg",
+  "tipo": "bandera",
+  "nombre": "Kirguistán",
+  "alias": [
+   "KYRGYZSTAN",
+   "KYRGYZ REPUBLIC",
+   "KGZ"
+  ],
+  "color": "svg/banderas/kg.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "6724",
+  "espn_codigo": "kgz"
+ },
+ {
+  "id": "kh",
+  "tipo": "bandera",
+  "nombre": "Camboya",
+  "alias": [
+   "CAMBODIA",
+   "CAM"
+  ],
+  "color": "svg/banderas/kh.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "5518",
+  "espn_codigo": "cam"
+ },
+ {
+  "id": "ki",
+  "tipo": "bandera",
+  "nombre": "Kiribati",
+  "alias": [],
+  "color": "svg/banderas/ki.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "km",
+  "tipo": "bandera",
+  "nombre": "Comoras",
+  "alias": [
+   "COMOROS",
+   "COM"
+  ],
+  "color": "svg/banderas/km.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "8601",
+  "espn_codigo": "com"
+ },
+ {
+  "id": "kn",
+  "tipo": "bandera",
+  "nombre": "San Cristóbal y Nieves",
+  "alias": [
+   "ST. KITTS & NEVIS",
+   "ST. KITTS AND NEVIS",
+   "SKN"
+  ],
+  "color": "svg/banderas/kn.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2662",
+  "espn_codigo": "skn"
+ },
+ {
+  "id": "kp",
+  "tipo": "bandera",
+  "nombre": "Corea del Norte",
+  "alias": [
+   "NORTH KOREA",
+   "PRK"
+  ],
+  "color": "svg/banderas/kp.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4860",
+  "espn_codigo": "korn"
+ },
+ {
+  "id": "kr",
+  "tipo": "bandera",
+  "nombre": "Corea del Sur",
+  "alias": [
+   "SOUTH KOREA",
+   "KOR",
+   "COREA"
+  ],
+  "color": "svg/banderas/kr.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "451",
+  "espn_codigo": "kors"
+ },
+ {
+  "id": "kw",
+  "tipo": "bandera",
+  "nombre": "Kuwait",
+  "alias": [
+   "KUW"
+  ],
+  "color": "svg/banderas/kw.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "841",
+  "espn_codigo": "kuw"
+ },
+ {
+  "id": "ky",
+  "tipo": "bandera",
+  "nombre": "Islas Caimán",
+  "alias": [
+   "CAYMAN ISLANDS",
+   "CAY"
+  ],
+  "color": "svg/banderas/ky.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2646",
+  "espn_codigo": "cay"
+ },
+ {
+  "id": "kz",
+  "tipo": "bandera",
+  "nombre": "Kazajistán",
+  "alias": [
+   "KAZAKHSTAN",
+   "KAZ"
+  ],
+  "color": "svg/banderas/kz.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2619",
+  "espn_codigo": "kaz"
+ },
+ {
+  "id": "la",
+  "tipo": "bandera",
+  "nombre": "Laos",
+  "alias": [
+   "LAO"
+  ],
+  "color": "svg/banderas/la.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "7348",
+  "espn_codigo": "lao"
+ },
+ {
+  "id": "lb",
+  "tipo": "bandera",
+  "nombre": "Líbano",
+  "alias": [
+   "LEBANON",
+   "LIB"
+  ],
+  "color": "svg/banderas/lb.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4388",
+  "espn_codigo": "lib"
+ },
+ {
+  "id": "lc",
+  "tipo": "bandera",
+  "nombre": "Santa Lucía",
+  "alias": [
+   "ST. LUCIA",
+   "LCA"
+  ],
+  "color": "svg/banderas/lc.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2661",
+  "espn_codigo": "lca"
+ },
+ {
+  "id": "li",
+  "tipo": "bandera",
+  "nombre": "Liechtenstein",
+  "alias": [
+   "LIE"
+  ],
+  "color": "svg/banderas/li.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "589",
+  "espn_codigo": "lie"
+ },
+ {
+  "id": "lk",
+  "tipo": "bandera",
+  "nombre": "Sri Lanka",
+  "alias": [
+   "SRI"
+  ],
+  "color": "svg/banderas/lk.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "5782",
+  "espn_codigo": "sri"
+ },
+ {
+  "id": "lr",
+  "tipo": "bandera",
+  "nombre": "Liberia",
+  "alias": [
+   "LBR"
+  ],
+  "color": "svg/banderas/lr.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4205",
+  "espn_codigo": "lbr"
+ },
+ {
+  "id": "ls",
+  "tipo": "bandera",
+  "nombre": "Lesoto",
+  "alias": [
+   "LESOTHO",
+   "LES"
+  ],
+  "color": "svg/banderas/ls.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "6640",
+  "espn_codigo": "les"
+ },
+ {
+  "id": "lt",
+  "tipo": "bandera",
+  "nombre": "Lituania",
+  "alias": [
+   "LITHUANIA",
+   "LTU"
+  ],
+  "color": "svg/banderas/lt.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "460",
+  "espn_codigo": "ltu"
+ },
+ {
+  "id": "lu",
+  "tipo": "bandera",
+  "nombre": "Luxemburgo",
+  "alias": [
+   "LUXEMBOURG",
+   "LUX"
+  ],
+  "color": "svg/banderas/lu.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "582",
+  "espn_codigo": "lux"
+ },
+ {
+  "id": "lv",
+  "tipo": "bandera",
+  "nombre": "Letonia",
+  "alias": [
+   "LATVIA",
+   "LVA"
+  ],
+  "color": "svg/banderas/lv.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "456",
+  "espn_codigo": "lva"
+ },
+ {
+  "id": "ly",
+  "tipo": "bandera",
+  "nombre": "Libia",
+  "alias": [
+   "LIBYA",
+   "LBY"
+  ],
+  "color": "svg/banderas/ly.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2621",
+  "espn_codigo": "lby"
+ },
+ {
+  "id": "ma",
+  "tipo": "bandera",
+  "nombre": "Marruecos",
+  "alias": [
+   "MOROCCO",
+   "MAR"
+  ],
+  "color": "svg/banderas/ma.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2869",
+  "espn_codigo": "mar"
+ },
+ {
+  "id": "mc",
+  "tipo": "bandera",
+  "nombre": "Mónaco",
+  "alias": [
+   "MONACO"
+  ],
+  "color": "svg/banderas/mc.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "md",
+  "tipo": "bandera",
+  "nombre": "Moldavia",
+  "alias": [
+   "MOLDOVA",
+   "MDA"
+  ],
+  "color": "svg/banderas/md.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "483",
+  "espn_codigo": "mda"
+ },
+ {
+  "id": "me",
+  "tipo": "bandera",
+  "nombre": "Montenegro",
+  "alias": [
+   "MNE"
+  ],
+  "color": "svg/banderas/me.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "6775",
+  "espn_codigo": "mtg"
+ },
+ {
+  "id": "mf",
+  "tipo": "bandera",
+  "nombre": "San Martín",
+  "alias": [
+   "ST. MARTIN",
+   "SMN"
+  ],
+  "color": "svg/banderas/mf.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "10596",
+  "espn_codigo": "stm"
+ },
+ {
+  "id": "mg",
+  "tipo": "bandera",
+  "nombre": "Madagascar",
+  "alias": [
+   "MAD"
+  ],
+  "color": "svg/banderas/mg.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "5533",
+  "espn_codigo": "mad"
+ },
+ {
+  "id": "mh",
+  "tipo": "bandera",
+  "nombre": "Islas Marshall",
+  "alias": [
+   "MARSHALL ISLANDS"
+  ],
+  "color": "svg/banderas/mh.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "mk",
+  "tipo": "bandera",
+  "nombre": "Macedonia del Norte",
+  "alias": [
+   "NORTH MACEDONIA",
+   "MKD",
+   "MACEDONIA"
+  ],
+  "color": "svg/banderas/mk.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "463",
+  "espn_codigo": "mkd"
+ },
+ {
+  "id": "ml",
+  "tipo": "bandera",
+  "nombre": "Mali",
+  "alias": [
+   "MLI"
+  ],
+  "color": "svg/banderas/ml.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2849",
+  "espn_codigo": "mli"
+ },
+ {
+  "id": "mm",
+  "tipo": "bandera",
+  "nombre": "Myanmar (Birmania)",
+  "alias": [
+   "MYANMAR (BURMA)",
+   "BIRMANIA",
+   "MYANMAR",
+   "MYA"
+  ],
+  "color": "svg/banderas/mm.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "6770",
+  "espn_codigo": "mya"
+ },
+ {
+  "id": "mn",
+  "tipo": "bandera",
+  "nombre": "Mongolia",
+  "alias": [
+   "MGL"
+  ],
+  "color": "svg/banderas/mn.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "8663",
+  "espn_codigo": "mgl"
+ },
+ {
+  "id": "mo",
+  "tipo": "bandera",
+  "nombre": "RAE de Macao (China)",
+  "alias": [
+   "MACAO SAR CHINA",
+   "MACAU",
+   "MAC"
+  ],
+  "color": "svg/banderas/mo.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "6722",
+  "espn_codigo": "mac"
+ },
+ {
+  "id": "mp",
+  "tipo": "bandera",
+  "nombre": "Islas Marianas del Norte",
+  "alias": [
+   "NORTHERN MARIANA ISLANDS"
+  ],
+  "color": "svg/banderas/mp.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "mq",
+  "tipo": "bandera",
+  "nombre": "Martinica",
+  "alias": [
+   "MARTINIQUE",
+   "MTQ"
+  ],
+  "color": "svg/banderas/mq.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2728",
+  "espn_codigo": "marq"
+ },
+ {
+  "id": "mr",
+  "tipo": "bandera",
+  "nombre": "Mauritania",
+  "alias": [
+   "MTN"
+  ],
+  "color": "svg/banderas/mr.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "8940",
+  "espn_codigo": "mtn"
+ },
+ {
+  "id": "ms",
+  "tipo": "bandera",
+  "nombre": "Montserrat",
+  "alias": [
+   "MSR"
+  ],
+  "color": "svg/banderas/ms.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2655",
+  "espn_codigo": "msr"
+ },
+ {
+  "id": "mt",
+  "tipo": "bandera",
+  "nombre": "Malta",
+  "alias": [
+   "MLT"
+  ],
+  "color": "svg/banderas/mt.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "453",
+  "espn_codigo": "mlt"
+ },
+ {
+  "id": "mu",
+  "tipo": "bandera",
+  "nombre": "Mauricio",
+  "alias": [
+   "MAURITIUS",
+   "MRI"
+  ],
+  "color": "svg/banderas/mu.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "5534",
+  "espn_codigo": "mri"
+ },
+ {
+  "id": "mv",
+  "tipo": "bandera",
+  "nombre": "Maldivas",
+  "alias": [
+   "MALDIVES",
+   "MDV"
+  ],
+  "color": "svg/banderas/mv.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4390",
+  "espn_codigo": "mdv"
+ },
+ {
+  "id": "mw",
+  "tipo": "bandera",
+  "nombre": "Malaui",
+  "alias": [
+   "MALAWI",
+   "MWI"
+  ],
+  "color": "svg/banderas/mw.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4325",
+  "espn_codigo": "mwi"
+ },
+ {
+  "id": "mx",
+  "tipo": "bandera",
+  "nombre": "México",
+  "alias": [
+   "MEXICO",
+   "MEX"
+  ],
+  "color": "svg/banderas/mx.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "203",
+  "espn_codigo": "mex"
+ },
+ {
+  "id": "my",
+  "tipo": "bandera",
+  "nombre": "Malasia",
+  "alias": [
+   "MALAYSIA",
+   "MAS"
+  ],
+  "color": "svg/banderas/my.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2405",
+  "espn_codigo": "mas"
+ },
+ {
+  "id": "mz",
+  "tipo": "bandera",
+  "nombre": "Mozambique",
+  "alias": [
+   "MOZ"
+  ],
+  "color": "svg/banderas/mz.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "8939",
+  "espn_codigo": "moz"
+ },
+ {
+  "id": "na",
+  "tipo": "bandera",
+  "nombre": "Namibia",
+  "alias": [
+   "NAM"
+  ],
+  "color": "svg/banderas/na.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "6725",
+  "espn_codigo": "nam"
+ },
+ {
+  "id": "nc",
+  "tipo": "bandera",
+  "nombre": "Nueva Caledonia",
+  "alias": [
+   "NEW CALEDONIA",
+   "NCD"
+  ],
+  "color": "svg/banderas/nc.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4888",
+  "espn_codigo": "ncd"
+ },
+ {
+  "id": "ne",
+  "tipo": "bandera",
+  "nombre": "Níger",
+  "alias": [
+   "NIGER",
+   "NIG"
+  ],
+  "color": "svg/banderas/ne.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "8937",
+  "espn_codigo": "nig"
+ },
+ {
+  "id": "nf",
+  "tipo": "bandera",
+  "nombre": "Isla Norfolk",
+  "alias": [
+   "NORFOLK ISLAND"
+  ],
+  "color": "svg/banderas/nf.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "ng",
+  "tipo": "bandera",
+  "nombre": "Nigeria",
+  "alias": [
+   "NGA"
+  ],
+  "color": "svg/banderas/ng.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "657",
+  "espn_codigo": "nga"
+ },
+ {
+  "id": "ni",
+  "tipo": "bandera",
+  "nombre": "Nicaragua",
+  "alias": [
+   "NCA"
+  ],
+  "color": "svg/banderas/ni.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2658",
+  "espn_codigo": "nca"
+ },
+ {
+  "id": "nl",
+  "tipo": "bandera",
+  "nombre": "Países Bajos",
+  "alias": [
+   "NETHERLANDS",
+   "NED",
+   "HOLANDA"
+  ],
+  "color": "svg/banderas/nl.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "449",
+  "espn_codigo": "ned"
+ },
+ {
+  "id": "no",
+  "tipo": "bandera",
+  "nombre": "Noruega",
+  "alias": [
+   "NORWAY",
+   "NOR"
+  ],
+  "color": "svg/banderas/no.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "464",
+  "espn_codigo": "nor"
+ },
+ {
+  "id": "np",
+  "tipo": "bandera",
+  "nombre": "Nepal",
+  "alias": [
+   "NEP"
+  ],
+  "color": "svg/banderas/np.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "5785",
+  "espn_codigo": "nep"
+ },
+ {
+  "id": "nr",
+  "tipo": "bandera",
+  "nombre": "Nauru",
+  "alias": [],
+  "color": "svg/banderas/nr.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "nu",
+  "tipo": "bandera",
+  "nombre": "Niue",
+  "alias": [],
+  "color": "svg/banderas/nu.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "nz",
+  "tipo": "bandera",
+  "nombre": "Nueva Zelanda",
+  "alias": [
+   "NEW ZEALAND",
+   "NZL"
+  ],
+  "color": "svg/banderas/nz.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2666",
+  "espn_codigo": "nzl"
+ },
+ {
+  "id": "om",
+  "tipo": "bandera",
+  "nombre": "Omán",
+  "alias": [
+   "OMAN",
+   "OMA"
+  ],
+  "color": "svg/banderas/om.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2841",
+  "espn_codigo": "oma"
+ },
+ {
+  "id": "pa",
+  "tipo": "bandera",
+  "nombre": "Panamá",
+  "alias": [
+   "PANAMA",
+   "PAN"
+  ],
+  "color": "svg/banderas/pa.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2659",
+  "espn_codigo": "pan"
+ },
+ {
+  "id": "pe",
+  "tipo": "bandera",
+  "nombre": "Perú",
+  "alias": [
+   "PERU",
+   "PER"
+  ],
+  "color": "svg/banderas/pe.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "211",
+  "espn_codigo": "per"
+ },
+ {
+  "id": "pf",
+  "tipo": "bandera",
+  "nombre": "Polinesia Francesa",
+  "alias": [
+   "FRENCH POLYNESIA",
+   "TAHITI",
+   "TAH"
+  ],
+  "color": "svg/banderas/pf.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4863",
+  "espn_codigo": "tah"
+ },
+ {
+  "id": "pg",
+  "tipo": "bandera",
+  "nombre": "Papúa Nueva Guinea",
+  "alias": [
+   "PAPUA NEW GUINEA",
+   "PNG"
+  ],
+  "color": "svg/banderas/pg.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4885",
+  "espn_codigo": "png"
+ },
+ {
+  "id": "ph",
+  "tipo": "bandera",
+  "nombre": "Filipinas",
+  "alias": [
+   "PHILIPPINES",
+   "PHI"
+  ],
+  "color": "svg/banderas/ph.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "7347",
+  "espn_codigo": "phi"
+ },
+ {
+  "id": "pk",
+  "tipo": "bandera",
+  "nombre": "Pakistán",
+  "alias": [
+   "PAKISTAN",
+   "PAK"
+  ],
+  "color": "svg/banderas/pk.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "5781",
+  "espn_codigo": "pak"
+ },
+ {
+  "id": "pl",
+  "tipo": "bandera",
+  "nombre": "Polonia",
+  "alias": [
+   "POLAND",
+   "POL"
+  ],
+  "color": "svg/banderas/pl.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "471",
+  "espn_codigo": "pol"
+ },
+ {
+  "id": "pm",
+  "tipo": "bandera",
+  "nombre": "San Pedro y Miquelón",
+  "alias": [
+   "ST. PIERRE & MIQUELON"
+  ],
+  "color": "svg/banderas/pm.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "pn",
+  "tipo": "bandera",
+  "nombre": "Islas Pitcairn",
+  "alias": [
+   "PITCAIRN ISLANDS"
+  ],
+  "color": "svg/banderas/pn.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "pr",
+  "tipo": "bandera",
+  "nombre": "Puerto Rico",
+  "alias": [
+   "PUR"
+  ],
+  "color": "svg/banderas/pr.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "11766"
+ },
+ {
+  "id": "ps",
+  "tipo": "bandera",
+  "nombre": "Territorios Palestinos",
+  "alias": [
+   "PALESTINIAN TERRITORIES",
+   "PALESTINA",
+   "PALESTINE",
+   "PLE"
+  ],
+  "color": "svg/banderas/ps.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "6167",
+  "espn_codigo": "pal"
+ },
+ {
+  "id": "pt",
+  "tipo": "bandera",
+  "nombre": "Portugal",
+  "alias": [
+   "POR"
+  ],
+  "color": "svg/banderas/pt.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "482",
+  "espn_codigo": "por"
+ },
+ {
+  "id": "pw",
+  "tipo": "bandera",
+  "nombre": "Palaos",
+  "alias": [
+   "PALAU"
+  ],
+  "color": "svg/banderas/pw.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "py",
+  "tipo": "bandera",
+  "nombre": "Paraguay",
+  "alias": [
+   "PAR"
+  ],
+  "color": "svg/banderas/py.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "210",
+  "espn_codigo": "par"
+ },
+ {
+  "id": "qa",
+  "tipo": "bandera",
+  "nombre": "Catar",
+  "alias": [
+   "QATAR",
+   "QAT"
+  ],
+  "color": "svg/banderas/qa.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4398",
+  "espn_codigo": "qat"
+ },
+ {
+  "id": "re",
+  "tipo": "bandera",
+  "nombre": "Reunión",
+  "alias": [
+   "RÉUNION"
+  ],
+  "color": "svg/banderas/re.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "ro",
+  "tipo": "bandera",
+  "nombre": "Rumanía",
+  "alias": [
+   "ROMANIA",
+   "RUMANIA",
+   "ROU"
+  ],
+  "color": "svg/banderas/ro.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "473",
+  "espn_codigo": "rom"
+ },
+ {
+  "id": "rs",
+  "tipo": "bandera",
+  "nombre": "Serbia",
+  "alias": [
+   "SRB"
+  ],
+  "color": "svg/banderas/rs.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "6757",
+  "espn_codigo": "sba"
+ },
+ {
+  "id": "ru",
+  "tipo": "bandera",
+  "nombre": "Rusia",
+  "alias": [
+   "RUSSIA",
+   "RUS"
+  ],
+  "color": "svg/banderas/ru.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "454",
+  "espn_codigo": "rus"
+ },
+ {
+  "id": "rw",
+  "tipo": "bandera",
+  "nombre": "Ruanda",
+  "alias": [
+   "RWANDA",
+   "RWA"
+  ],
+  "color": "svg/banderas/rw.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2851",
+  "espn_codigo": "rwa"
+ },
+ {
+  "id": "sa",
+  "tipo": "bandera",
+  "nombre": "Arabia Saudí",
+  "alias": [
+   "SAUDI ARABIA",
+   "ARABIA SAUDITA",
+   "KSA",
+   "ARABIA SAUDI"
+  ],
+  "color": "svg/banderas/sa.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "655",
+  "espn_codigo": "ksa"
+ },
+ {
+  "id": "sb",
+  "tipo": "bandera",
+  "nombre": "Islas Salomón",
+  "alias": [
+   "SOLOMON ISLANDS",
+   "SOL"
+  ],
+  "color": "svg/banderas/sb.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4861",
+  "espn_codigo": "sol"
+ },
+ {
+  "id": "sc",
+  "tipo": "bandera",
+  "nombre": "Seychelles",
+  "alias": [
+   "SEY"
+  ],
+  "color": "svg/banderas/sc.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "6726",
+  "espn_codigo": "sey"
+ },
+ {
+  "id": "sd",
+  "tipo": "bandera",
+  "nombre": "Sudán",
+  "alias": [
+   "SUDAN",
+   "SUD"
+  ],
+  "color": "svg/banderas/sd.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4319",
+  "espn_codigo": "sud"
+ },
+ {
+  "id": "se",
+  "tipo": "bandera",
+  "nombre": "Suecia",
+  "alias": [
+   "SWEDEN",
+   "SWE"
+  ],
+  "color": "svg/banderas/se.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "466",
+  "espn_codigo": "swe"
+ },
+ {
+  "id": "sg",
+  "tipo": "bandera",
+  "nombre": "Singapur",
+  "alias": [
+   "SINGAPORE",
+   "SIN"
+  ],
+  "color": "svg/banderas/sg.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4384",
+  "espn_codigo": "sin"
+ },
+ {
+  "id": "sh",
+  "tipo": "bandera",
+  "nombre": "Santa Elena",
+  "alias": [
+   "ST. HELENA, ASCENSION & TRISTAN DA CUNHA"
+  ],
+  "color": "svg/banderas/sh.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "si",
+  "tipo": "bandera",
+  "nombre": "Eslovenia",
+  "alias": [
+   "SLOVENIA",
+   "SVN"
+  ],
+  "color": "svg/banderas/si.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "472",
+  "espn_codigo": "svn"
+ },
+ {
+  "id": "sj",
+  "tipo": "bandera",
+  "nombre": "Svalbard y Jan Mayen",
+  "alias": [
+   "SVALBARD & JAN MAYEN"
+  ],
+  "color": "svg/banderas/sj.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "sk",
+  "tipo": "bandera",
+  "nombre": "Eslovaquia",
+  "alias": [
+   "SLOVAKIA",
+   "SVK"
+  ],
+  "color": "svg/banderas/sk.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "468",
+  "espn_codigo": "svk"
+ },
+ {
+  "id": "sl",
+  "tipo": "bandera",
+  "nombre": "Sierra Leona",
+  "alias": [
+   "SIERRA LEONE",
+   "SLE"
+  ],
+  "color": "svg/banderas/sl.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "8600",
+  "espn_codigo": "sle"
+ },
+ {
+  "id": "sm",
+  "tipo": "bandera",
+  "nombre": "San Marino",
+  "alias": [
+   "SMR"
+  ],
+  "color": "svg/banderas/sm.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "588",
+  "espn_codigo": "smr"
+ },
+ {
+  "id": "sn",
+  "tipo": "bandera",
+  "nombre": "Senegal",
+  "alias": [
+   "SEN"
+  ],
+  "color": "svg/banderas/sn.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "654",
+  "espn_codigo": "sen"
+ },
+ {
+  "id": "so",
+  "tipo": "bandera",
+  "nombre": "Somalia",
+  "alias": [
+   "SOM"
+  ],
+  "color": "svg/banderas/so.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "5776",
+  "espn_codigo": "som"
+ },
+ {
+  "id": "sr",
+  "tipo": "bandera",
+  "nombre": "Surinam",
+  "alias": [
+   "SURINAME",
+   "SUR"
+  ],
+  "color": "svg/banderas/sr.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2664",
+  "espn_codigo": "sur"
+ },
+ {
+  "id": "ss",
+  "tipo": "bandera",
+  "nombre": "Sudán del Sur",
+  "alias": [
+   "SOUTH SUDAN"
+  ],
+  "color": "svg/banderas/ss.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "14075"
+ },
+ {
+  "id": "st",
+  "tipo": "bandera",
+  "nombre": "Santo Tomé y Príncipe",
+  "alias": [
+   "SÃO TOMÉ & PRÍNCIPE",
+   "SAO TOME AND PRINCIPE",
+   "STP"
+  ],
+  "color": "svg/banderas/st.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "11808"
+ },
+ {
+  "id": "sv",
+  "tipo": "bandera",
+  "nombre": "El Salvador",
+  "alias": [
+   "SLV"
+  ],
+  "color": "svg/banderas/sv.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2650",
+  "espn_codigo": "slv"
+ },
+ {
+  "id": "sx",
+  "tipo": "bandera",
+  "nombre": "Sint Maarten",
+  "alias": [
+   "SMA"
+  ],
+  "color": "svg/banderas/sx.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "18243",
+  "espn_codigo": "sma"
+ },
+ {
+  "id": "sy",
+  "tipo": "bandera",
+  "nombre": "Siria",
+  "alias": [
+   "SYRIA",
+   "SYR"
+  ],
+  "color": "svg/banderas/sy.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4380",
+  "espn_codigo": "syr"
+ },
+ {
+  "id": "sz",
+  "tipo": "bandera",
+  "nombre": "Esuatini",
+  "alias": [
+   "ESWATINI",
+   "SWZ",
+   "SUAZILANDIA"
+  ],
+  "color": "svg/banderas/sz.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "6686",
+  "espn_codigo": "swz"
+ },
+ {
+  "id": "ta",
+  "tipo": "bandera",
+  "nombre": "Tristán de Acuña",
+  "alias": [
+   "TRISTAN DA CUNHA"
+  ],
+  "color": "svg/banderas/ta.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "tc",
+  "tipo": "bandera",
+  "nombre": "Islas Turcas y Caicos",
+  "alias": [
+   "TURKS & CAICOS ISLANDS",
+   "TURKS AND CAICOS ISLANDS",
+   "TCA"
+  ],
+  "color": "svg/banderas/tc.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2665",
+  "espn_codigo": "tca"
+ },
+ {
+  "id": "td",
+  "tipo": "bandera",
+  "nombre": "Chad",
+  "alias": [
+   "CHA"
+  ],
+  "color": "svg/banderas/td.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "8941",
+  "espn_codigo": "cha"
+ },
+ {
+  "id": "tf",
+  "tipo": "bandera",
+  "nombre": "Territorios Australes Franceses",
+  "alias": [
+   "FRENCH SOUTHERN AND ANTARCTIC LANDS"
+  ],
+  "color": "svg/banderas/tf.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "tg",
+  "tipo": "bandera",
+  "nombre": "Togo",
+  "alias": [
+   "TOG"
+  ],
+  "color": "svg/banderas/tg.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4356",
+  "espn_codigo": "tog"
+ },
+ {
+  "id": "th",
+  "tipo": "bandera",
+  "nombre": "Tailandia",
+  "alias": [
+   "THAILAND",
+   "THA"
+  ],
+  "color": "svg/banderas/th.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4396",
+  "espn_codigo": "tha"
+ },
+ {
+  "id": "tj",
+  "tipo": "bandera",
+  "nombre": "Tayikistán",
+  "alias": [
+   "TAJIKISTAN",
+   "TJK"
+  ],
+  "color": "svg/banderas/tj.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "6723",
+  "espn_codigo": "tjk"
+ },
+ {
+  "id": "tk",
+  "tipo": "bandera",
+  "nombre": "Tokelau",
+  "alias": [],
+  "color": "svg/banderas/tk.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "tl",
+  "tipo": "bandera",
+  "nombre": "Timor-Leste",
+  "alias": [
+   "TIMOR ORIENTAL",
+   "TLS"
+  ],
+  "color": "svg/banderas/tl.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "8664",
+  "espn_codigo": "tmp"
+ },
+ {
+  "id": "tm",
+  "tipo": "bandera",
+  "nombre": "Turkmenistán",
+  "alias": [
+   "TURKMENISTAN",
+   "TKM"
+  ],
+  "color": "svg/banderas/tm.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "7507",
+  "espn_codigo": "tkm"
+ },
+ {
+  "id": "tn",
+  "tipo": "bandera",
+  "nombre": "Túnez",
+  "alias": [
+   "TUNISIA",
+   "TUN"
+  ],
+  "color": "svg/banderas/tn.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "659",
+  "espn_codigo": "tun"
+ },
+ {
+  "id": "to",
+  "tipo": "bandera",
+  "nombre": "Tonga",
+  "alias": [],
+  "color": "svg/banderas/to.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "tr",
+  "tipo": "bandera",
+  "nombre": "Turquía",
+  "alias": [
+   "TÜRKIYE",
+   "TUR",
+   "TURQUIA",
+   "TURKEY",
+   "TURKIYE"
+  ],
+  "color": "svg/banderas/tr.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "465",
+  "espn_codigo": "tur"
+ },
+ {
+  "id": "tt",
+  "tipo": "bandera",
+  "nombre": "Trinidad y Tobago",
+  "alias": [
+   "TRINIDAD & TOBAGO",
+   "TRINIDAD AND TOBAGO",
+   "TRI"
+  ],
+  "color": "svg/banderas/tt.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2627",
+  "espn_codigo": "tri"
+ },
+ {
+  "id": "tv",
+  "tipo": "bandera",
+  "nombre": "Tuvalu",
+  "alias": [],
+  "color": "svg/banderas/tv.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "tw",
+  "tipo": "bandera",
+  "nombre": "Taiwán",
+  "alias": [
+   "TAIWAN",
+   "CHINA TAIPÉI",
+   "CHINESE TAIPEI",
+   "TPE",
+   "CHINA TAIPEI"
+  ],
+  "color": "svg/banderas/tw.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "14561"
+ },
+ {
+  "id": "tz",
+  "tipo": "bandera",
+  "nombre": "Tanzania",
+  "alias": [
+   "TAN"
+  ],
+  "color": "svg/banderas/tz.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "5778",
+  "espn_codigo": "tan"
+ },
+ {
+  "id": "ua",
+  "tipo": "bandera",
+  "nombre": "Ucrania",
+  "alias": [
+   "UKRAINE",
+   "UKR"
+  ],
+  "color": "svg/banderas/ua.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "457",
+  "espn_codigo": "ukr"
+ },
+ {
+  "id": "ug",
+  "tipo": "bandera",
+  "nombre": "Uganda",
+  "alias": [
+   "UGA"
+  ],
+  "color": "svg/banderas/ug.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4211",
+  "espn_codigo": "uga"
+ },
+ {
+  "id": "um",
+  "tipo": "bandera",
+  "nombre": "Islas menores alejadas de EE. UU.",
+  "alias": [
+   "U.S. OUTLYING ISLANDS"
+  ],
+  "color": "svg/banderas/um.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "un",
+  "tipo": "bandera",
+  "nombre": "Naciones Unidas",
+  "alias": [
+   "UNITED NATIONS"
+  ],
+  "color": "svg/banderas/un.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "us",
+  "tipo": "bandera",
+  "nombre": "Estados Unidos",
+  "alias": [
+   "UNITED STATES",
+   "USA",
+   "EE UU",
+   "EEUU",
+   "ESTADOS UNIDOS DE AMERICA"
+  ],
+  "color": "svg/banderas/us.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "660",
+  "espn_codigo": "usa"
+ },
+ {
+  "id": "uy",
+  "tipo": "bandera",
+  "nombre": "Uruguay",
+  "alias": [
+   "URU"
+  ],
+  "color": "svg/banderas/uy.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "212",
+  "espn_codigo": "uru"
+ },
+ {
+  "id": "uz",
+  "tipo": "bandera",
+  "nombre": "Uzbekistán",
+  "alias": [
+   "UZBEKISTAN",
+   "UZB"
+  ],
+  "color": "svg/banderas/uz.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2570",
+  "espn_codigo": "uzb"
+ },
+ {
+  "id": "va",
+  "tipo": "bandera",
+  "nombre": "Ciudad del Vaticano",
+  "alias": [
+   "VATICAN CITY",
+   "VATICANO"
+  ],
+  "color": "svg/banderas/va.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "vc",
+  "tipo": "bandera",
+  "nombre": "San Vicente y las Granadinas",
+  "alias": [
+   "ST. VINCENT & GRENADINES",
+   "ST. VINCENT AND THE GRENADINES",
+   "VIN"
+  ],
+  "color": "svg/banderas/vc.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "13584",
+  "espn_codigo": "vin"
+ },
+ {
+  "id": "ve",
+  "tipo": "bandera",
+  "nombre": "Venezuela",
+  "alias": [
+   "VEN"
+  ],
+  "color": "svg/banderas/ve.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "213",
+  "espn_codigo": "ven"
+ },
+ {
+  "id": "vg",
+  "tipo": "bandera",
+  "nombre": "Islas Vírgenes Británicas",
+  "alias": [
+   "BRITISH VIRGIN ISLANDS",
+   "BVI"
+  ],
+  "color": "svg/banderas/vg.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2644",
+  "espn_codigo": "bvr"
+ },
+ {
+  "id": "vi",
+  "tipo": "bandera",
+  "nombre": "Islas Vírgenes de EE. UU.",
+  "alias": [
+   "U.S. VIRGIN ISLANDS",
+   "US VIRGIN ISLANDS",
+   "USVI"
+  ],
+  "color": "svg/banderas/vi.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "2645",
+  "espn_codigo": "vir"
+ },
+ {
+  "id": "vn",
+  "tipo": "bandera",
+  "nombre": "Vietnam",
+  "alias": [
+   "VIE"
+  ],
+  "color": "svg/banderas/vn.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "7349",
+  "espn_codigo": "vie"
+ },
+ {
+  "id": "vu",
+  "tipo": "bandera",
+  "nombre": "Vanuatu",
+  "alias": [
+   "VAN"
+  ],
+  "color": "svg/banderas/vu.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4864",
+  "espn_codigo": "van"
+ },
+ {
+  "id": "wf",
+  "tipo": "bandera",
+  "nombre": "Wallis y Futuna",
+  "alias": [
+   "WALLIS & FUTUNA"
+  ],
+  "color": "svg/banderas/wf.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "ws",
+  "tipo": "bandera",
+  "nombre": "Samoa",
+  "alias": [],
+  "color": "svg/banderas/ws.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "xk",
+  "tipo": "bandera",
+  "nombre": "Kosovo",
+  "alias": [
+   "KOS"
+  ],
+  "color": "svg/banderas/xk.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "18272",
+  "espn_codigo": "kosovo"
+ },
+ {
+  "id": "ye",
+  "tipo": "bandera",
+  "nombre": "Yemen",
+  "alias": [
+   "YEM"
+  ],
+  "color": "svg/banderas/ye.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "6014",
+  "espn_codigo": "yem"
+ },
+ {
+  "id": "yt",
+  "tipo": "bandera",
+  "nombre": "Mayotte",
+  "alias": [],
+  "color": "svg/banderas/yt.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  }
+ },
+ {
+  "id": "za",
+  "tipo": "bandera",
+  "nombre": "Sudáfrica",
+  "alias": [
+   "SOUTH AFRICA",
+   "RSA"
+  ],
+  "color": "svg/banderas/za.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "467",
+  "espn_codigo": "rsa"
+ },
+ {
+  "id": "zm",
+  "tipo": "bandera",
+  "nombre": "Zambia",
+  "alias": [
+   "ZAM"
+  ],
+  "color": "svg/banderas/zm.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4277",
+  "espn_codigo": "zam"
+ },
+ {
+  "id": "zw",
+  "tipo": "bandera",
+  "nombre": "Zimbabue",
+  "alias": [
+   "ZIMBABWE",
+   "ZIM"
+  ],
+  "color": "svg/banderas/zw.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "4214"
+ },
+ {
+  "id": "gb-eng",
+  "tipo": "bandera",
+  "nombre": "Inglaterra",
+  "alias": [
+   "ENGLAND",
+   "ENG"
+  ],
+  "color": "svg/banderas/gb-eng.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "448",
+  "espn_codigo": "eng"
+ },
+ {
+  "id": "gb-sct",
+  "tipo": "bandera",
+  "nombre": "Escocia",
+  "alias": [
+   "SCOTLAND",
+   "SCO"
+  ],
+  "color": "svg/banderas/gb-sct.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "580",
+  "espn_codigo": "sco"
+ },
+ {
+  "id": "gb-wls",
+  "tipo": "bandera",
+  "nombre": "Gales",
+  "alias": [
+   "WALES",
+   "PAIS DE GALES",
+   "WAL"
+  ],
+  "color": "svg/banderas/gb-wls.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "578",
+  "espn_codigo": "wal"
+ },
+ {
+  "id": "gb-nir",
+  "tipo": "bandera",
+  "nombre": "Irlanda del Norte",
+  "alias": [
+   "NORTHERN IRELAND",
+   "NIR"
+  ],
+  "color": "svg/banderas/gb-nir.svg",
+  "origen": {
+   "url": "https://github.com/HatScripts/circle-flags",
+   "licencia": "MIT"
+  },
+  "espn": "586",
+  "espn_codigo": "nir"
+ },
+ {
+  "id": "supercopa",
+  "tipo": "competicion",
+  "nombre": "Supercopa de España",
+  "alias": [
+   "SUPERCOPA",
+   "SUPERCOPA DE ESPANA",
+   "SPANISH SUPER CUP"
+  ],
+  "color": "svg/supercopa.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Supercopa-de-Espa%C3%B1a-RFEF.svg",
+   "licencia": "Fair use"
+  },
+  "pais": "es"
+ },
+ {
+  "id": "fifa",
+  "tipo": "competicion",
+  "nombre": "FIFA",
+  "alias": [
+   "FIFA",
+   "AMISTOSO",
+   "AMISTOSO INTERNACIONAL"
+  ],
+  "color": "svg/fifa.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:FIFA_logo_without_slogan.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "liga-f",
+  "tipo": "competicion",
+  "nombre": "Liga F",
+  "alias": [
+   "LIGA F",
+   "LIGA F MOEVE",
+   "PRIMERA DIVISION FEMENINA"
+  ],
+  "color": "svg/liga-f.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Ligafwomen.svg",
+   "licencia": "Fair use"
+  },
+  "pais": "es",
+  "mono": {
+   "modo": "silueta"
+  }
+ },
+ {
+  "id": "primera-federacion",
+  "tipo": "competicion",
+  "nombre": "Primera Federación",
+  "alias": [
+   "PRIMERA FEDERACION",
+   "PRIMERA RFEF",
+   "1 RFEF"
+  ],
+  "color": "svg/primera-federacion.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Primera_Federaci%C3%B3n.svg",
+   "licencia": "Public domain"
+  },
+  "pais": "es"
+ },
+ {
+  "id": "champions-femenina",
+  "tipo": "competicion",
+  "nombre": "UEFA Women's Champions League",
+  "alias": [
+   "CHAMPIONS FEMENINA",
+   "UEFA WOMENS CHAMPIONS LEAGUE",
+   "LIGA DE CAMPEONES FEMENINA"
+  ],
+  "color": "svg/champions-femenina.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:UEFA_Women%27s_Champions_League_logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "copa-de-la-reina",
+  "tipo": "competicion",
+  "nombre": "Copa de la Reina",
+  "alias": [
+   "COPA DE LA REINA"
+  ],
+  "color": "svg/copa-de-la-reina.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Textlogo_Copa_de_la_Reina.svg",
+   "licencia": "Public domain"
+  },
+  "pais": "es"
  }
 ]
