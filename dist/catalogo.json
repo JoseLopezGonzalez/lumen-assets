@@ -1,7 +1,7 @@
 {
  "formato": 1,
- "version": 10,
- "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v10/dist/",
+ "version": 11,
+ "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v11/dist/",
  "tipos": {
   "canal": {
    "carpeta": "canales",
@@ -29,6 +29,13 @@
    "lienzo": [
     384,
     384
+   ]
+  },
+  "plataforma": {
+   "carpeta": "plataformas",
+   "lienzo": [
+    512,
+    256
    ]
   },
   "circuito": {
@@ -20719,6 +20726,142 @@
    "lienzo": [
     384,
     384
+   ]
+  },
+  {
+   "id": "netflix",
+   "tipo": "plataforma",
+   "nombre": "Netflix",
+   "alias": [
+    "NETFLIX"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "prime-video",
+   "tipo": "plataforma",
+   "nombre": "Prime Video",
+   "alias": [
+    "PRIME VIDEO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "disney-plus",
+   "tipo": "plataforma",
+   "nombre": "Disney+",
+   "alias": [
+    "DISNEY+"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "hbo-max",
+   "tipo": "plataforma",
+   "nombre": "HBO Max",
+   "alias": [
+    "HBO MAX"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "movistar-plus",
+   "tipo": "plataforma",
+   "nombre": "Movistar Plus+",
+   "alias": [
+    "MOVISTAR PLUS+"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "apple-tv",
+   "tipo": "plataforma",
+   "nombre": "Apple TV",
+   "alias": [
+    "APPLE TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "skyshowtime",
+   "tipo": "plataforma",
+   "nombre": "SkyShowtime",
+   "alias": [
+    "SKYSHOWTIME"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "filmin",
+   "tipo": "plataforma",
+   "nombre": "Filmin",
+   "alias": [
+    "FILMIN"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
    ]
   }
  ]

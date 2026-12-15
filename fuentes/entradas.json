@@ -17790,5 +17790,133 @@
    "tolerancia": 200
   },
   "mono_desde": "png/competiciones/supertaca-blanco.png"
+ },
+ {
+  "id": "netflix",
+  "tipo": "plataforma",
+  "nombre": "Netflix",
+  "alias": [
+   "NETFLIX"
+  ],
+  "color": "svg/plataforma-netflix.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Netflix_2015_logo.svg",
+   "licencia": "Public domain"
+  },
+  "mono": {
+   "modo": "silueta"
+  }
+ },
+ {
+  "id": "prime-video",
+  "tipo": "plataforma",
+  "nombre": "Prime Video",
+  "alias": [
+   "PRIME VIDEO"
+  ],
+  "color": "svg/plataforma-prime-video.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Prime_Video_logo_(2024).svg",
+   "licencia": "Public domain"
+  },
+  "mono": {
+   "modo": "silueta"
+  }
+ },
+ {
+  "id": "disney-plus",
+  "tipo": "plataforma",
+  "nombre": "Disney+",
+  "alias": [
+   "DISNEY+"
+  ],
+  "color": "svg/plataforma-disney-plus.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Disney%2B_2024.svg",
+   "licencia": "Public domain"
+  },
+  "mono": {
+   "modo": "silueta"
+  }
+ },
+ {
+  "id": "hbo-max",
+  "tipo": "plataforma",
+  "nombre": "HBO Max",
+  "alias": [
+   "HBO MAX"
+  ],
+  "color": "svg/plataforma-hbo-max.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:HBO_Max_(2025).svg",
+   "licencia": "Public domain"
+  },
+  "mono": {
+   "modo": "silueta"
+  }
+ },
+ {
+  "id": "movistar-plus",
+  "tipo": "plataforma",
+  "nombre": "Movistar Plus+",
+  "alias": [
+   "MOVISTAR PLUS+"
+  ],
+  "color": "svg/movistar-plus.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Movistar_Plus%2B_2022_logo.svg",
+   "licencia": "Public domain"
+  },
+  "mono": {
+   "modo": "silueta"
+  }
+ },
+ {
+  "id": "apple-tv",
+  "tipo": "plataforma",
+  "nombre": "Apple TV",
+  "alias": [
+   "APPLE TV"
+  ],
+  "color": "svg/plataforma-apple-tv.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Apple_TV_logo.svg",
+   "licencia": "Public domain"
+  },
+  "mono": {
+   "modo": "silueta"
+  }
+ },
+ {
+  "id": "skyshowtime",
+  "tipo": "plataforma",
+  "nombre": "SkyShowtime",
+  "alias": [
+   "SKYSHOWTIME"
+  ],
+  "color": "svg/plataforma-skyshowtime.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:SkyShowtime_Logo.svg",
+   "licencia": "Public domain"
+  },
+  "mono": {
+   "modo": "silueta"
+  }
+ },
+ {
+  "id": "filmin",
+  "tipo": "plataforma",
+  "nombre": "Filmin",
+  "alias": [
+   "FILMIN"
+  ],
+  "color": "png/plataforma-filmin.png",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Logotipo_Filmin_2023.png",
+   "licencia": "CC BY-SA 4.0"
+  },
+  "mono": {
+   "modo": "silueta"
+  }
  }
 ]

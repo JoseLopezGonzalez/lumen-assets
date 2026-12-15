@@ -47,6 +47,9 @@ TYPES = {
     "bandera": {"dir": "banderas", "canvas": (384, 384), "pad": 0.0, "k": 10000, "a": 0.5, "mono": False},
     # Circuitos: sólo una foto (`foto.jpg`, 16:9), de fondo en las miniaturas de motor. Su país
     # (`pais`, código ISO) da la bandera.
+    # Plataformas de vídeo (Netflix, Prime Video…): la app pinta su blanco sobre el degradado
+    # de la marca, en la tarjeta, la animación al abrirla y su menú.
+    "plataforma": {"dir": "plataformas", "canvas": (512, 256), "pad": 0.07, "k": 200, "a": 0.35},
     "circuito": {"dir": "circuitos", "canvas": (960, 540), "pad": 0.0, "k": 0, "a": 0.5, "mono": False, "photo_only": True},
 }
 PHOTO = (960, 540)     # foto.jpg; foto-p.jpg a la mitad
