@@ -13,8 +13,11 @@ por jsDelivr:
   Bundesliga, Ligue 1, las tres competiciones europeas, Liga F y la Champions femenina. Con el
   id de su escudo en ESPN (`espn`), para casarlos con el calendario, y en `espn_mas` los equipos
   femeninos que llevan el mismo escudo (los que tienen uno propio son entradas aparte).
-- 90 competiciones (`competiciones/`): fútbol (también Supercopa, Primera Federación, Liga F,
-  Copa de la Reina y la FIFA para los amistosos), motor (F1, MotoGP, Superbikes, Dakar,
+- 120 competiciones (`competiciones/`): fútbol (también Supercopa, Primera Federación, Liga F,
+  Copa de la Reina y la FIFA para los amistosos; copas, supercopas y segundas de Italia,
+  Francia, Inglaterra, Escocia, Alemania y Portugal; Liga Saudí, Eredivisie, Süper Lig, Liga MX,
+  Brasileirão, Argentina, Libertadores, Sudamericana, Copa América, Eurocopa, Supercopa de
+  Europa y las continentales de Asia, África y la CONCACAF), motor (F1, MotoGP, Superbikes, Dakar,
   WRC, Le Mans…), baloncesto, balonmano, tenis, golf, ciclismo, atletismo, combate (UFC,
   WWE), snooker, dardos, Juegos Olímpicos y las ligas de EE. UU. 13 de motor llevan además
   una foto genérica (`foto`, 960×540) para el fondo de su miniatura.

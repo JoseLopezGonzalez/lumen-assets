@@ -1,7 +1,7 @@
 {
  "formato": 1,
- "version": 8,
- "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v8/dist/",
+ "version": 9,
+ "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v9/dist/",
  "tipos": {
   "canal": {
    "carpeta": "canales",
@@ -19897,6 +19897,757 @@
    "lienzo": [
     960,
     540
+   ]
+  },
+  {
+   "id": "coppa-italia",
+   "tipo": "competicion",
+   "nombre": "Coppa Italia",
+   "pais": "it",
+   "alias": [
+    "COPPA ITALIA",
+    "COPA ITALIA",
+    "COPA DE ITALIA",
+    "COPPA ITALIA FRECCIAROSSA",
+    "ITALIAN CUP",
+    "COPPA ITALIA FRECCIAROSSA 2025-26"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "supercoppa-italiana",
+   "tipo": "competicion",
+   "nombre": "Supercoppa Italiana",
+   "pais": "it",
+   "alias": [
+    "SUPERCOPPA ITALIANA",
+    "SUPERCOPA DE ITALIA",
+    "SUPERCOPA ITALIANA",
+    "EA SPORTS FC SUPERCUP",
+    "SUPERCOPPA ITALIANA EA SPORTS FC",
+    "ITALIAN SUPER CUP",
+    "ITALIAN SUPERCUP",
+    "SUPERCOPPA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "serie-b",
+   "tipo": "competicion",
+   "nombre": "Serie B",
+   "pais": "it",
+   "alias": [
+    "SERIE B",
+    "SERIE BKT",
+    "ITALIAN SERIE B",
+    "SERIE B ITALIANA",
+    "SERIE B DE ITALIA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "coupe-de-france",
+   "tipo": "competicion",
+   "nombre": "Coupe de France",
+   "pais": "fr",
+   "alias": [
+    "COUPE DE FRANCE",
+    "COPA DE FRANCIA",
+    "FRENCH CUP",
+    "COUPE DE FRANCE DE FOOTBALL",
+    "COPA FRANCESA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "trophee-des-champions",
+   "tipo": "competicion",
+   "nombre": "Trophée des Champions",
+   "pais": "fr",
+   "alias": [
+    "TROPHEE DES CHAMPIONS",
+    "TROPHÉE DES CHAMPIONS",
+    "SUPERCOPA DE FRANCIA",
+    "FRENCH SUPER CUP",
+    "FRENCH SUPERCUP",
+    "SUPERCOPA FRANCESA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ligue-2",
+   "tipo": "competicion",
+   "nombre": "Ligue 2",
+   "pais": "fr",
+   "alias": [
+    "LIGUE 2",
+    "LIGUE 2 BKT",
+    "FRENCH LIGUE 2",
+    "LIGA 2 FRANCESA",
+    "SEGUNDA DIVISION FRANCESA",
+    "SEGUNDA DIVISIÓN FRANCESA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "efl-cup",
+   "tipo": "competicion",
+   "nombre": "Carabao Cup",
+   "alias": [
+    "CARABAO CUP",
+    "EFL CUP",
+    "LEAGUE CUP",
+    "ENGLISH LEAGUE CUP",
+    "ENGLISH CARABAO CUP",
+    "COPA DE LA LIGA INGLESA",
+    "COPA DE LA LIGA DE INGLATERRA",
+    "COPA DE LA LIGA",
+    "CARABAO"
+   ],
+   "pais": "gb",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "community-shield",
+   "tipo": "competicion",
+   "nombre": "FA Community Shield",
+   "alias": [
+    "COMMUNITY SHIELD",
+    "FA COMMUNITY SHIELD",
+    "THE FA COMMUNITY SHIELD",
+    "ENGLISH FA COMMUNITY SHIELD",
+    "SUPERCOPA DE INGLATERRA",
+    "SUPERCOPA INGLESA"
+   ],
+   "pais": "gb",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "efl-championship",
+   "tipo": "competicion",
+   "nombre": "Sky Bet Championship",
+   "alias": [
+    "EFL CHAMPIONSHIP",
+    "SKY BET CHAMPIONSHIP",
+    "CHAMPIONSHIP",
+    "ENGLISH LEAGUE CHAMPIONSHIP",
+    "ENGLISH CHAMPIONSHIP",
+    "CHAMPIONSHIP INGLESA",
+    "SEGUNDA DIVISION INGLESA",
+    "SEGUNDA DIVISIÓN INGLESA"
+   ],
+   "pais": "gb",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "scottish-premiership",
+   "tipo": "competicion",
+   "nombre": "William Hill Premiership",
+   "alias": [
+    "SCOTTISH PREMIERSHIP",
+    "WILLIAM HILL PREMIERSHIP",
+    "SCOTTISH PREMIER LEAGUE",
+    "SPFL",
+    "SPFL PREMIERSHIP",
+    "LIGA ESCOCESA",
+    "PREMIERSHIP ESCOCESA",
+    "PREMIER LEAGUE ESCOCESA",
+    "PRIMERA DIVISION ESCOCESA",
+    "PRIMERA DIVISIÓN ESCOCESA"
+   ],
+   "pais": "gb-sct",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "dfb-pokal",
+   "tipo": "competicion",
+   "nombre": "DFB-Pokal",
+   "alias": [
+    "DFB POKAL",
+    "DFB-POKAL",
+    "GERMAN DFB POKAL",
+    "GERMAN CUP",
+    "COPA DE ALEMANIA",
+    "COPA ALEMANA"
+   ],
+   "pais": "de",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "dfl-supercup",
+   "tipo": "competicion",
+   "nombre": "Franz Beckenbauer Supercup",
+   "alias": [
+    "DFL-SUPERCUP",
+    "DFL SUPERCUP",
+    "FRANZ BECKENBAUER SUPERCUP",
+    "FRANZ BECKENBAUER SUPERCUP DFL",
+    "GERMAN SUPER CUP",
+    "GERMAN SUPERCUP",
+    "SUPERCOPA DE ALEMANIA",
+    "SUPERCOPA ALEMANA"
+   ],
+   "pais": "de",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "2-bundesliga",
+   "tipo": "competicion",
+   "nombre": "2. Bundesliga",
+   "alias": [
+    "2. BUNDESLIGA",
+    "2 BUNDESLIGA",
+    "2.BUNDESLIGA",
+    "BUNDESLIGA 2",
+    "GERMAN 2. BUNDESLIGA",
+    "SEGUNDA BUNDESLIGA",
+    "2ª BUNDESLIGA",
+    "SEGUNDA DIVISION ALEMANA",
+    "SEGUNDA DIVISIÓN ALEMANA"
+   ],
+   "pais": "de",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "liga-portugal",
+   "tipo": "competicion",
+   "nombre": "Liga Portugal Betclic",
+   "alias": [
+    "LIGA PORTUGAL",
+    "LIGA PORTUGAL BETCLIC",
+    "PRIMEIRA LIGA",
+    "LIGA PORTUGUESA",
+    "LIGA DE PORTUGAL",
+    "LIGA BETCLIC",
+    "PORTUGUESE PRIMEIRA LIGA",
+    "PORTUGUESE LIGA",
+    "PRIMERA LIGA PORTUGUESA",
+    "LIGA PORTUGAL BWIN",
+    "LIGA NOS"
+   ],
+   "pais": "pt",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "liga-portugal-2",
+   "tipo": "competicion",
+   "nombre": "Liga Portugal 2 Meu Super",
+   "alias": [
+    "LIGA PORTUGAL 2",
+    "LIGA PORTUGAL 2 MEU SUPER",
+    "SEGUNDA LIGA",
+    "LIGA PORTUGAL MEU SUPER",
+    "SEGUNDA LIGA PORTUGUESA",
+    "SEGUNDA DIVISION DE PORTUGAL",
+    "PORTUGUESE SEGUNDA LIGA",
+    "LIGA PORTUGAL SABSEG",
+    "LIGAPRO"
+   ],
+   "pais": "pt",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "saudi-pro-league",
+   "tipo": "competicion",
+   "nombre": "Roshn Saudi League",
+   "pais": "sa",
+   "alias": [
+    "SAUDI PRO LEAGUE",
+    "ROSHN SAUDI LEAGUE",
+    "ROSHN SAUDI PRO LEAGUE",
+    "LIGA SAUDI",
+    "LIGA SAUDÍ",
+    "LIGA DE ARABIA SAUDI",
+    "LIGA DE ARABIA SAUDITA",
+    "LIGA PROFESIONAL SAUDI",
+    "SAUDI PROFESSIONAL LEAGUE",
+    "SAUDI ARABIAN PRO LEAGUE",
+    "SAUDI LEAGUE",
+    "LIGA ROSHN",
+    "RSL",
+    "SPL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "eredivisie",
+   "tipo": "competicion",
+   "nombre": "Eredivisie",
+   "pais": "nl",
+   "alias": [
+    "EREDIVISIE",
+    "VRIENDENLOTERIJ EREDIVISIE",
+    "DUTCH EREDIVISIE",
+    "LIGA NEERLANDESA",
+    "LIGA HOLANDESA",
+    "LIGA DE PAISES BAJOS",
+    "LIGA DE HOLANDA",
+    "NETHERLANDS EREDIVISIE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "super-lig",
+   "tipo": "competicion",
+   "nombre": "Trendyol Süper Lig",
+   "pais": "tr",
+   "alias": [
+    "SUPER LIG",
+    "SÜPER LIG",
+    "TRENDYOL SUPER LIG",
+    "TRENDYOL SÜPER LIG",
+    "TURKISH SUPER LIG",
+    "TURKISH SÜPER LIG",
+    "LIGA TURCA",
+    "SUPERLIGA TURCA",
+    "SUPER LIGA TURCA",
+    "LIGA DE TURQUIA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "jupiler-pro-league",
+   "tipo": "competicion",
+   "nombre": "Jupiler Pro League",
+   "pais": "be",
+   "alias": [
+    "JUPILER PRO LEAGUE",
+    "BELGIAN PRO LEAGUE",
+    "PRO LEAGUE",
+    "BELGIAN FIRST DIVISION A",
+    "FIRST DIVISION A",
+    "LIGA BELGA",
+    "PRIMERA DIVISION BELGA",
+    "LIGA DE BELGICA",
+    "BELGIUM PRO LEAGUE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "liga-mx",
+   "tipo": "competicion",
+   "nombre": "Liga MX",
+   "pais": "mx",
+   "alias": [
+    "LIGA MX",
+    "LIGA BBVA MX",
+    "LIGA BBVA BANCOMER",
+    "LIGA MEXICANA",
+    "PRIMERA DIVISION DE MEXICO",
+    "MEXICAN LIGA MX",
+    "MEXICAN LIGA BBVA MX",
+    "LIGA MX APERTURA",
+    "LIGA MX CLAUSURA",
+    "APERTURA MX",
+    "CLAUSURA MX",
+    "FUTBOL MEXICANO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "uefa-super-cup",
+   "tipo": "competicion",
+   "nombre": "Supercopa de la UEFA",
+   "alias": [
+    "UEFA SUPER CUP",
+    "SUPERCOPA DE EUROPA",
+    "SUPERCOPA DE LA UEFA",
+    "SUPERCOPA UEFA",
+    "SUPERCOPA EUROPEA",
+    "EUROPEAN SUPER CUP",
+    "UEFA SUPERCUP"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "eurocopa",
+   "tipo": "competicion",
+   "nombre": "UEFA EURO 2028",
+   "alias": [
+    "EUROCOPA",
+    "UEFA EURO",
+    "UEFA EURO 2028",
+    "EURO 2028",
+    "EUROCOPA 2028",
+    "EUROPEAN CHAMPIONSHIP",
+    "UEFA EUROPEAN CHAMPIONSHIP",
+    "CAMPEONATO DE EUROPA",
+    "CAMPEONATO EUROPEO",
+    "EURO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "libertadores",
+   "tipo": "competicion",
+   "nombre": "CONMEBOL Libertadores",
+   "alias": [
+    "COPA LIBERTADORES",
+    "CONMEBOL LIBERTADORES",
+    "LIBERTADORES",
+    "COPA LIBERTADORES DE AMERICA",
+    "COPA CONMEBOL LIBERTADORES",
+    "CONMEBOL LIBERTADORES BRIDGESTONE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sudamericana",
+   "tipo": "competicion",
+   "nombre": "CONMEBOL Sudamericana",
+   "alias": [
+    "COPA SUDAMERICANA",
+    "CONMEBOL SUDAMERICANA",
+    "SUDAMERICANA",
+    "COPA CONMEBOL SUDAMERICANA",
+    "COPA SUL-AMERICANA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "copa-america",
+   "tipo": "competicion",
+   "nombre": "CONMEBOL Copa América",
+   "alias": [
+    "COPA AMERICA",
+    "CONMEBOL COPA AMERICA",
+    "COPA AMÉRICA",
+    "CONMEBOL COPA AMÉRICA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "afc-champions",
+   "tipo": "competicion",
+   "nombre": "AFC Champions League Elite",
+   "alias": [
+    "AFC CHAMPIONS LEAGUE",
+    "AFC CHAMPIONS LEAGUE ELITE",
+    "CHAMPIONS ASIATICA",
+    "CHAMPIONS ASIÁTICA",
+    "LIGA DE CAMPEONES DE LA AFC",
+    "LIGA DE CAMPEONES DE ELITE DE LA AFC",
+    "LIGA DE CAMPEONES ASIATICA",
+    "ACL ELITE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "concacaf-champions",
+   "tipo": "competicion",
+   "nombre": "Concacaf Champions Cup",
+   "alias": [
+    "CONCACAF CHAMPIONS CUP",
+    "CONCACAF CHAMPIONS LEAGUE",
+    "CONCACAF",
+    "COPA DE CAMPEONES DE LA CONCACAF",
+    "LIGA DE CAMPEONES DE LA CONCACAF",
+    "CONCACAF LIGA DE CAMPEONES"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "brasileirao",
+   "tipo": "competicion",
+   "nombre": "Campeonato Brasileiro Série A",
+   "alias": [
+    "BRASILEIRAO",
+    "BRASILEIRÃO",
+    "CAMPEONATO BRASILEIRO",
+    "CAMPEONATO BRASILEIRO SERIE A",
+    "CAMPEONATO BRASILEÑO",
+    "SERIE A DE BRASIL",
+    "LIGA BRASILEÑA",
+    "BRASILEIRAO BETANO",
+    "BRAZILIAN SERIE A"
+   ],
+   "pais": "br",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "liga-argentina",
+   "tipo": "competicion",
+   "nombre": "Liga Profesional de Fútbol (Argentina)",
+   "alias": [
+    "LIGA PROFESIONAL ARGENTINA",
+    "LIGA PROFESIONAL DE FUTBOL",
+    "LIGA PROFESIONAL DE FÚTBOL",
+    "LIGA PROFESIONAL",
+    "LPF",
+    "PRIMERA DIVISION DE ARGENTINA",
+    "PRIMERA DIVISIÓN DE ARGENTINA",
+    "PRIMERA DIVISION ARGENTINA",
+    "TORNEO BETANO",
+    "LIGA ARGENTINA",
+    "LIGA PROFESIONAL DE FUTBOL ARGENTINA",
+    "TORNEO APERTURA",
+    "TORNEO CLAUSURA",
+    "ARGENTINE LIGA PROFESIONAL",
+    "ARGENTINE PRIMERA DIVISION",
+    "FUTBOL ARGENTINO"
+   ],
+   "pais": "ar",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "copa-africa",
+   "tipo": "competicion",
+   "nombre": "TotalEnergies CAF Africa Cup of Nations",
+   "alias": [
+    "COPA AFRICANA DE NACIONES",
+    "COPA DE AFRICA",
+    "COPA DE ÁFRICA",
+    "COPA AFRICA",
+    "COPA ÁFRICA DE NACIONES",
+    "COPA DE AFRICA DE NACIONES",
+    "AFRICA CUP OF NATIONS",
+    "AFRICAN CUP OF NATIONS",
+    "AFCON",
+    "CAN",
+    "TOTALENERGIES AFRICA CUP OF NATIONS",
+    "TOTALENERGIES CAF AFRICA CUP OF NATIONS",
+    "COUPE D'AFRIQUE DES NATIONS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
    ]
   }
  ]
