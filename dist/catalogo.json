@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v2/dist/",
+ "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v3/dist/",
  "tipos": {
   "canal": {
    "carpeta": "canales",
@@ -31,7 +31,9 @@
    "nombre": "24 Horas",
    "pais": "es",
    "alias": [
-    "24 HORAS"
+    "24 HORAS",
+    "24H TVE",
+    "24H"
    ],
    "estilos": [
     "color",
@@ -67,7 +69,10 @@
    "nombre": "7 Región de Murcia",
    "pais": "es",
    "alias": [
-    "7 REGIÓN DE MURCIA"
+    "7 REGIÓN DE MURCIA",
+    "7 TV REGIÓN MURCIA",
+    "7RM",
+    "7RM MURCIA"
    ],
    "estilos": [
     "color",
@@ -288,7 +293,8 @@
    "nombre": "Atreseries",
    "pais": "es",
    "alias": [
-    "ATRESERIES"
+    "ATRESERIES",
+    "A TRES SERIES"
    ],
    "estilos": [
     "color",
@@ -558,7 +564,8 @@
    "nombre": "Canal Cocina",
    "pais": "es",
    "alias": [
-    "CANAL COCINA"
+    "CANAL COCINA",
+    "COCINA"
    ],
    "estilos": [
     "color",
@@ -576,7 +583,8 @@
    "nombre": "Canal Extremadura",
    "pais": "es",
    "alias": [
-    "CANAL EXTREMADURA"
+    "CANAL EXTREMADURA",
+    "EXTREMADURA"
    ],
    "estilos": [
     "color",
@@ -630,7 +638,8 @@
    "nombre": "Canal Hollywood",
    "pais": "es",
    "alias": [
-    "CANAL HOLLYWOOD"
+    "CANAL HOLLYWOOD",
+    "HOLLYWOOD"
    ],
    "estilos": [
     "color",
@@ -720,7 +729,11 @@
    "nombre": "CMM TV",
    "pais": "es",
    "alias": [
-    "CMM TV"
+    "CMM TV",
+    "CMM",
+    "CASTILLA LA MANCHA",
+    "CMM CASTILLA LA MANCHA",
+    "CASTILLA LA MANCHA TV"
    ],
    "estilos": [
     "color",
@@ -774,7 +787,8 @@
    "nombre": "#0",
    "pais": "es",
    "alias": [
-    "#0"
+    "#0",
+    "CERO POR M+"
    ],
    "estilos": [
     "color",
@@ -792,7 +806,8 @@
    "nombre": "CGTN Español",
    "pais": "es",
    "alias": [
-    "CGTN ESPAÑOL"
+    "CGTN ESPAÑOL",
+    "CGTN ESPANHOL"
    ],
    "estilos": [
     "color",
@@ -854,7 +869,8 @@
    "nombre": "Clan",
    "pais": "es",
    "alias": [
-    "CLAN"
+    "CLAN",
+    "CLAN TVE"
    ],
    "estilos": [
     "color",
@@ -1187,7 +1203,8 @@
    "nombre": "Decasa",
    "pais": "es",
    "alias": [
-    "DECASA"
+    "DECASA",
+    "CANAL DECASA"
    ],
    "estilos": [
     "color",
@@ -1591,7 +1608,10 @@
     "ELLAS VAMOS POR M+",
     "M+ ELLAS VAMOS",
     "MOVISTAR ELLAS VAMOS",
-    "MOVISTAR+ ELLAS VAMOS"
+    "MOVISTAR+ ELLAS VAMOS",
+    "M+ ELLAS V",
+    "M.ELLAS #V",
+    "ELLAS #V"
    ],
    "estilos": [
     "color",
@@ -1663,7 +1683,9 @@
    "nombre": "ETB Basque",
    "pais": "es",
    "alias": [
-    "ETB BASQUE"
+    "ETB BASQUE",
+    "EITB BASQUE",
+    "EITB"
    ],
    "estilos": [
     "color",
@@ -1845,7 +1867,8 @@
    "nombre": "FDF",
    "pais": "es",
    "alias": [
-    "FDF"
+    "FDF",
+    "FACTORÍA DE FICCIÓN"
    ],
    "estilos": [
     "color",
@@ -1971,7 +1994,8 @@
    "nombre": "TVG 2",
    "pais": "es",
    "alias": [
-    "TVG 2"
+    "TVG 2",
+    "TVGA2"
    ],
    "estilos": [
     "color",
@@ -1989,7 +2013,12 @@
    "nombre": "TVG",
    "pais": "es",
    "alias": [
-    "TVG"
+    "TVG",
+    "TV GALICIA",
+    "TVG GALICIA",
+    "TVG TV GALICIA",
+    "TVG -TV GALICIA",
+    "TVGA"
    ],
    "estilos": [
     "color",
@@ -2235,7 +2264,9 @@
    "nombre": "La 7",
    "pais": "es",
    "alias": [
-    "LA 7"
+    "LA 7",
+    "CYL7",
+    "CYLTV LA 7"
    ],
    "estilos": [
     "color",
@@ -2253,7 +2284,9 @@
    "nombre": "La 8",
    "pais": "es",
    "alias": [
-    "LA 8"
+    "LA 8",
+    "CYL8",
+    "CYLTV LA 8"
    ],
    "estilos": [
     "color",
@@ -2499,7 +2532,10 @@
     "LALIGA POR M+",
     "LALIGA TV POR MOVISTAR PLUS+",
     "MOVISTAR LALIGA TV",
-    "MOVISTAR+ LALIGA TV"
+    "MOVISTAR+ LALIGA TV",
+    "LALIGATV",
+    "LA LIGA",
+    "LALIGA TV"
    ],
    "estilos": [
     "color",
@@ -2891,7 +2927,8 @@
     "LIGA DE CAMPEONES POR M+",
     "M+ LIGA DE CAMPEONES",
     "MOVISTAR LIGA DE CAMPEONES",
-    "MOVISTAR+ LIGA DE CAMPEONES"
+    "MOVISTAR+ LIGA DE CAMPEONES",
+    "M+ LALIGA DE CAMPEONES"
    ],
    "estilos": [
     "color",
@@ -3186,7 +3223,8 @@
    "nombre": "National Geographic",
    "pais": "es",
    "alias": [
-    "NATIONAL GEOGRAPHIC"
+    "NATIONAL GEOGRAPHIC",
+    "NAT GEO"
    ],
    "estilos": [
     "color",
@@ -3222,7 +3260,8 @@
    "nombre": "Nautical Channel",
    "pais": "es",
    "alias": [
-    "NAUTICAL CHANNEL"
+    "NAUTICAL CHANNEL",
+    "NAUTICATV"
    ],
    "estilos": [
     "color",
@@ -3312,7 +3351,8 @@
    "nombre": "Nick Jr.",
    "pais": "es",
    "alias": [
-    "NICK JR."
+    "NICK JR.",
+    "NICK JUNIOR"
    ],
    "estilos": [
     "color",
@@ -3424,7 +3464,8 @@
    "nombre": "Paramount Network",
    "pais": "es",
    "alias": [
-    "PARAMOUNT NETWORK"
+    "PARAMOUNT NETWORK",
+    "PARAMOUNTN"
    ],
    "estilos": [
     "color",
@@ -3716,7 +3757,8 @@
    "nombre": "Stingray Classica",
    "pais": "es",
    "alias": [
-    "STINGRAY CLASSICA"
+    "STINGRAY CLASSICA",
+    "CLASSICA"
    ],
    "estilos": [
     "color",
@@ -3974,7 +4016,12 @@
    "nombre": "Televisión Canaria",
    "pais": "es",
    "alias": [
-    "TELEVISIÓN CANARIA"
+    "TELEVISIÓN CANARIA",
+    "TV CANARIA",
+    "TVCANARIA",
+    "TV CANARIAS",
+    "RTVC CANARIAS",
+    "RTVC"
    ],
    "estilos": [
     "color",
@@ -4010,7 +4057,8 @@
    "nombre": "Televisión Murciana",
    "pais": "es",
    "alias": [
-    "TELEVISIÓN MURCIANA"
+    "TELEVISIÓN MURCIANA",
+    "TVMURCIANA"
    ],
    "estilos": [
     "color",
@@ -4172,7 +4220,9 @@
    "nombre": "TRECE",
    "pais": "es",
    "alias": [
-    "TRECE"
+    "TRECE",
+    "TRECETV",
+    "13 TV"
    ],
    "estilos": [
     "color",
@@ -4190,7 +4240,9 @@
    "nombre": "TV3",
    "pais": "es",
    "alias": [
-    "TV3"
+    "TV3",
+    "TV3 CATALUÑA",
+    "TV 3 CATALUNIA"
    ],
    "estilos": [
     "color",
@@ -4305,7 +4357,8 @@
     "VAMOS POR M+",
     "M+ VAMOS",
     "MOVISTAR VAMOS",
-    "MOVISTAR+ VAMOS"
+    "MOVISTAR+ VAMOS",
+    "#VAMOS"
    ],
    "estilos": [
     "color",
@@ -6529,7 +6582,529 @@
     384,
     384
    ]
+  },
+  {
+   "id": "historia",
+   "tipo": "canal",
+   "nombre": "Historia",
+   "pais": "es",
+   "alias": [
+    "HISTORIA",
+    "CANAL HISTORIA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "skyshowtime",
+   "tipo": "canal",
+   "nombre": "SkyShowtime",
+   "pais": "es",
+   "alias": [
+    "SKY SHOWTIME",
+    "SKY SHOWTIME 1",
+    "SKYSHOWTIME"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "euronews",
+   "tipo": "canal",
+   "nombre": "Euronews",
+   "pais": "int",
+   "alias": [
+    "EURONEWS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "cnn",
+   "tipo": "canal",
+   "nombre": "CNN",
+   "pais": "int",
+   "alias": [
+    "CNN",
+    "CNN INT",
+    "CNN INTERNATIONAL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "cnbc",
+   "tipo": "canal",
+   "nombre": "CNBC",
+   "pais": "int",
+   "alias": [
+    "CNBC"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "france-24",
+   "tipo": "canal",
+   "nombre": "France 24",
+   "pais": "int",
+   "alias": [
+    "FRANCE 24",
+    "FRANCE24"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "dw",
+   "tipo": "canal",
+   "nombre": "DW",
+   "pais": "int",
+   "alias": [
+    "DW",
+    "DW EN ESPAÑOL",
+    "DW ESPAÑOL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "tv5monde",
+   "tipo": "canal",
+   "nombre": "TV5Monde",
+   "pais": "int",
+   "alias": [
+    "TV5 MONDE",
+    "TV5MONDE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "ewtn",
+   "tipo": "canal",
+   "nombre": "EWTN",
+   "pais": "int",
+   "alias": [
+    "EWTN"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "tlc",
+   "tipo": "canal",
+   "nombre": "TLC",
+   "pais": "int",
+   "alias": [
+    "TLC"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "red-bull-tv",
+   "tipo": "canal",
+   "nombre": "Red Bull TV",
+   "pais": "int",
+   "alias": [
+    "RED BULL TV",
+    "REDBUL TV",
+    "REDBULL TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "bbc-earth",
+   "tipo": "canal",
+   "nombre": "BBC Earth",
+   "pais": "int",
+   "alias": [
+    "BBC EARTH"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "bbc-lifestyle",
+   "tipo": "canal",
+   "nombre": "BBC Lifestyle",
+   "pais": "int",
+   "alias": [
+    "BBC LIFESTYLE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "bbc-drama",
+   "tipo": "canal",
+   "nombre": "BBC Drama",
+   "pais": "int",
+   "alias": [
+    "BBC DRAMA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "bbc-three",
+   "tipo": "canal",
+   "nombre": "BBC Three",
+   "pais": "int",
+   "alias": [
+    "BBC THREE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "discovery-kids",
+   "tipo": "canal",
+   "nombre": "Discovery Kids",
+   "pais": "int",
+   "alias": [
+    "DISCOVERY KIDS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "tnt-series",
+   "tipo": "canal",
+   "nombre": "TNT Series",
+   "pais": "int",
+   "alias": [
+    "TNT SERIES"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "tnt-novelas",
+   "tipo": "canal",
+   "nombre": "TNT Novelas",
+   "pais": "int",
+   "alias": [
+    "TNT NOVELAS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "travelxp",
+   "tipo": "canal",
+   "nombre": "Travelxp",
+   "pais": "int",
+   "alias": [
+    "TRAVELXP",
+    "TRAVEL XP"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "nba-tv",
+   "tipo": "canal",
+   "nombre": "NBA TV",
+   "pais": "int",
+   "alias": [
+    "NBA",
+    "NBA TV",
+    "NBA TV INTERNATIONAL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "nfl-network",
+   "tipo": "canal",
+   "nombre": "NFL Network",
+   "pais": "int",
+   "alias": [
+    "NFL NETWORK"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "tennis-channel",
+   "tipo": "canal",
+   "nombre": "Tennis Channel",
+   "pais": "int",
+   "alias": [
+    "TENNIS CHANNEL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "motorvision-tv",
+   "tipo": "canal",
+   "nombre": "Motorvision TV",
+   "pais": "int",
+   "alias": [
+    "MOTORVISION TV",
+    "MOTORVISION"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "trt-world",
+   "tipo": "canal",
+   "nombre": "TRT World",
+   "pais": "int",
+   "alias": [
+    "TRT WORLD"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "studio-universal",
+   "tipo": "canal",
+   "nombre": "Studio Universal",
+   "pais": "int",
+   "alias": [
+    "STUDIO UNIVERSAL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "cinemax",
+   "tipo": "canal",
+   "nombre": "Cinemax",
+   "pais": "int",
+   "alias": [
+    "CINEMAX"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "a-and-e",
+   "tipo": "canal",
+   "nombre": "A&E",
+   "pais": "int",
+   "alias": [
+    "A & E",
+    "A&E",
+    "AE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "arirang",
+   "tipo": "canal",
+   "nombre": "Arirang",
+   "pais": "int",
+   "alias": [
+    "ARIRANG",
+    "ARIRANG INTERNACIONAL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
   }
  ],
- "version": 2
+ "version": 3
 }

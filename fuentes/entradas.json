@@ -5,7 +5,9 @@
   "nombre": "24 Horas",
   "pais": "es",
   "alias": [
-   "24 HORAS"
+   "24 HORAS",
+   "24H TVE",
+   "24H"
   ],
   "color": "png/24h.png",
   "origen": {
@@ -33,7 +35,10 @@
   "nombre": "7 Región de Murcia",
   "pais": "es",
   "alias": [
-   "7 REGIÓN DE MURCIA"
+   "7 REGIÓN DE MURCIA",
+   "7 TV REGIÓN MURCIA",
+   "7RM",
+   "7RM MURCIA"
   ],
   "color": "png/7-television-region-de-murcia.png",
   "origen": {
@@ -206,7 +211,8 @@
   "nombre": "Atreseries",
   "pais": "es",
   "alias": [
-   "ATRESERIES"
+   "ATRESERIES",
+   "A TRES SERIES"
   ],
   "color": "png/atreseries.png",
   "origen": {
@@ -416,7 +422,8 @@
   "nombre": "Canal Cocina",
   "pais": "es",
   "alias": [
-   "CANAL COCINA"
+   "CANAL COCINA",
+   "COCINA"
   ],
   "color": "png/canal-cocina.png",
   "origen": {
@@ -430,7 +437,8 @@
   "nombre": "Canal Extremadura",
   "pais": "es",
   "alias": [
-   "CANAL EXTREMADURA"
+   "CANAL EXTREMADURA",
+   "EXTREMADURA"
   ],
   "color": "png/canal-extremadura.png",
   "origen": {
@@ -472,7 +480,8 @@
   "nombre": "Canal Hollywood",
   "pais": "es",
   "alias": [
-   "CANAL HOLLYWOOD"
+   "CANAL HOLLYWOOD",
+   "HOLLYWOOD"
   ],
   "color": "png/canal-hollywood.png",
   "origen": {
@@ -542,7 +551,11 @@
   "nombre": "CMM TV",
   "pais": "es",
   "alias": [
-   "CMM TV"
+   "CMM TV",
+   "CMM",
+   "CASTILLA LA MANCHA",
+   "CMM CASTILLA LA MANCHA",
+   "CASTILLA LA MANCHA TV"
   ],
   "color": "png/castilla-de-mancha.png",
   "origen": {
@@ -584,7 +597,8 @@
   "nombre": "#0",
   "pais": "es",
   "alias": [
-   "#0"
+   "#0",
+   "CERO POR M+"
   ],
   "color": "png/cero.png",
   "origen": {
@@ -598,7 +612,8 @@
   "nombre": "CGTN Español",
   "pais": "es",
   "alias": [
-   "CGTN ESPAÑOL"
+   "CGTN ESPAÑOL",
+   "CGTN ESPANHOL"
   ],
   "color": "png/cgtn-espanol.png",
   "origen": {
@@ -648,7 +663,8 @@
   "nombre": "Clan",
   "pais": "es",
   "alias": [
-   "CLAN"
+   "CLAN",
+   "CLAN TVE"
   ],
   "color": "png/clan.png",
   "origen": {
@@ -909,7 +925,8 @@
   "nombre": "Decasa",
   "pais": "es",
   "alias": [
-   "DECASA"
+   "DECASA",
+   "CANAL DECASA"
   ],
   "color": "png/decasa.png",
   "origen": {
@@ -1233,7 +1250,10 @@
    "ELLAS VAMOS POR M+",
    "M+ ELLAS VAMOS",
    "MOVISTAR ELLAS VAMOS",
-   "MOVISTAR+ ELLAS VAMOS"
+   "MOVISTAR+ ELLAS VAMOS",
+   "M+ ELLAS V",
+   "M.ELLAS #V",
+   "ELLAS #V"
   ],
   "color": "png/ellas-vamos-por-movistar-plus.png",
   "origen": {
@@ -1289,7 +1309,9 @@
   "nombre": "ETB Basque",
   "pais": "es",
   "alias": [
-   "ETB BASQUE"
+   "ETB BASQUE",
+   "EITB BASQUE",
+   "EITB"
   ],
   "color": "png/etb-basque.png",
   "origen": {
@@ -1433,7 +1455,8 @@
   "nombre": "FDF",
   "pais": "es",
   "alias": [
-   "FDF"
+   "FDF",
+   "FACTORÍA DE FICCIÓN"
   ],
   "color": "png/fdf.png",
   "origen": {
@@ -1531,7 +1554,8 @@
   "nombre": "TVG 2",
   "pais": "es",
   "alias": [
-   "TVG 2"
+   "TVG 2",
+   "TVGA2"
   ],
   "color": "png/galicia-2.png",
   "origen": {
@@ -1545,7 +1569,12 @@
   "nombre": "TVG",
   "pais": "es",
   "alias": [
-   "TVG"
+   "TVG",
+   "TV GALICIA",
+   "TVG GALICIA",
+   "TVG TV GALICIA",
+   "TVG -TV GALICIA",
+   "TVGA"
   ],
   "color": "png/galicia.png",
   "origen": {
@@ -1739,7 +1768,9 @@
   "nombre": "La 7",
   "pais": "es",
   "alias": [
-   "LA 7"
+   "LA 7",
+   "CYL7",
+   "CYLTV LA 7"
   ],
   "color": "png/la7.png",
   "origen": {
@@ -1753,7 +1784,9 @@
   "nombre": "La 8",
   "pais": "es",
   "alias": [
-   "LA 8"
+   "LA 8",
+   "CYL8",
+   "CYLTV LA 8"
   ],
   "color": "png/la8.png",
   "origen": {
@@ -1951,7 +1984,10 @@
    "LALIGA POR M+",
    "LALIGA TV POR MOVISTAR PLUS+",
    "MOVISTAR LALIGA TV",
-   "MOVISTAR+ LALIGA TV"
+   "MOVISTAR+ LALIGA TV",
+   "LALIGATV",
+   "LA LIGA",
+   "LALIGA TV"
   ],
   "color": "svg/laliga-tv-por-movistar-plus.svg",
   "origen": {
@@ -2275,7 +2311,8 @@
    "LIGA DE CAMPEONES POR M+",
    "M+ LIGA DE CAMPEONES",
    "MOVISTAR LIGA DE CAMPEONES",
-   "MOVISTAR+ LIGA DE CAMPEONES"
+   "MOVISTAR+ LIGA DE CAMPEONES",
+   "M+ LALIGA DE CAMPEONES"
   ],
   "color": "png/liga-de-campeones-por-movistar-plus.png",
   "origen": {
@@ -2506,7 +2543,8 @@
   "nombre": "National Geographic",
   "pais": "es",
   "alias": [
-   "NATIONAL GEOGRAPHIC"
+   "NATIONAL GEOGRAPHIC",
+   "NAT GEO"
   ],
   "color": "png/national-geographic.png",
   "origen": {
@@ -2534,7 +2572,8 @@
   "nombre": "Nautical Channel",
   "pais": "es",
   "alias": [
-   "NAUTICAL CHANNEL"
+   "NAUTICAL CHANNEL",
+   "NAUTICATV"
   ],
   "color": "png/nautical-channel.png",
   "origen": {
@@ -2604,7 +2643,8 @@
   "nombre": "Nick Jr.",
   "pais": "es",
   "alias": [
-   "NICK JR."
+   "NICK JR.",
+   "NICK JUNIOR"
   ],
   "color": "png/nick-jr.png",
   "origen": {
@@ -2692,7 +2732,8 @@
   "nombre": "Paramount Network",
   "pais": "es",
   "alias": [
-   "PARAMOUNT NETWORK"
+   "PARAMOUNT NETWORK",
+   "PARAMOUNTN"
   ],
   "color": "png/paramount-network.png",
   "origen": {
@@ -2920,7 +2961,8 @@
   "nombre": "Stingray Classica",
   "pais": "es",
   "alias": [
-   "STINGRAY CLASSICA"
+   "STINGRAY CLASSICA",
+   "CLASSICA"
   ],
   "color": "png/stingray-classica.png",
   "origen": {
@@ -3123,7 +3165,12 @@
   "nombre": "Televisión Canaria",
   "pais": "es",
   "alias": [
-   "TELEVISIÓN CANARIA"
+   "TELEVISIÓN CANARIA",
+   "TV CANARIA",
+   "TVCANARIA",
+   "TV CANARIAS",
+   "RTVC CANARIAS",
+   "RTVC"
   ],
   "color": "png/television-canaria.png",
   "origen": {
@@ -3151,7 +3198,8 @@
   "nombre": "Televisión Murciana",
   "pais": "es",
   "alias": [
-   "TELEVISIÓN MURCIANA"
+   "TELEVISIÓN MURCIANA",
+   "TVMURCIANA"
   ],
   "color": "png/television-murciana.png",
   "origen": {
@@ -3277,7 +3325,9 @@
   "nombre": "TRECE",
   "pais": "es",
   "alias": [
-   "TRECE"
+   "TRECE",
+   "TRECETV",
+   "13 TV"
   ],
   "color": "png/trece.png",
   "origen": {
@@ -3291,7 +3341,9 @@
   "nombre": "TV3",
   "pais": "es",
   "alias": [
-   "TV3"
+   "TV3",
+   "TV3 CATALUÑA",
+   "TV 3 CATALUNIA"
   ],
   "color": "png/tv3-cat.png",
   "origen": {
@@ -3390,7 +3442,8 @@
    "VAMOS POR M+",
    "M+ VAMOS",
    "MOVISTAR VAMOS",
-   "MOVISTAR+ VAMOS"
+   "MOVISTAR+ VAMOS",
+   "#VAMOS"
   ],
   "color": "png/vamos-por-movistar-plus.png",
   "origen": {
@@ -5175,6 +5228,419 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:Logo_Davis_Cup.svg",
    "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "historia",
+  "tipo": "canal",
+  "nombre": "Historia",
+  "pais": "es",
+  "alias": [
+   "HISTORIA",
+   "CANAL HISTORIA"
+  ],
+  "color": "png/historia.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/spain/historia-es.png",
+   "licencia": "tv-logos"
+  },
+  "mono": {
+   "modo": "silueta"
+  }
+ },
+ {
+  "id": "skyshowtime",
+  "tipo": "canal",
+  "nombre": "SkyShowtime",
+  "pais": "es",
+  "alias": [
+   "SKY SHOWTIME",
+   "SKY SHOWTIME 1",
+   "SKYSHOWTIME"
+  ],
+  "color": "png/skyshowtime.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/nordic/norway/sky-showtime-1-no.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "euronews",
+  "tipo": "canal",
+  "nombre": "Euronews",
+  "pais": "int",
+  "alias": [
+   "EURONEWS"
+  ],
+  "color": "png/euronews.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/international/euro-news-int.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "cnn",
+  "tipo": "canal",
+  "nombre": "CNN",
+  "pais": "int",
+  "alias": [
+   "CNN",
+   "CNN INT",
+   "CNN INTERNATIONAL"
+  ],
+  "color": "png/cnn.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/cnn-us.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "cnbc",
+  "tipo": "canal",
+  "nombre": "CNBC",
+  "pais": "int",
+  "alias": [
+   "CNBC"
+  ],
+  "color": "png/cnbc.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/world-europe/cnbc-eu.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "france-24",
+  "tipo": "canal",
+  "nombre": "France 24",
+  "pais": "int",
+  "alias": [
+   "FRANCE 24",
+   "FRANCE24"
+  ],
+  "color": "png/france-24.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/international/france-24-int.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "dw",
+  "tipo": "canal",
+  "nombre": "DW",
+  "pais": "int",
+  "alias": [
+   "DW",
+   "DW EN ESPAÑOL",
+   "DW ESPAÑOL"
+  ],
+  "color": "png/dw.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/international/dw-int.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "tv5monde",
+  "tipo": "canal",
+  "nombre": "TV5Monde",
+  "pais": "int",
+  "alias": [
+   "TV5 MONDE",
+   "TV5MONDE"
+  ],
+  "color": "png/tv5monde.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/international/tv5-monde-int.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "ewtn",
+  "tipo": "canal",
+  "nombre": "EWTN",
+  "pais": "int",
+  "alias": [
+   "EWTN"
+  ],
+  "color": "png/ewtn.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/international/ewtn-int.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "tlc",
+  "tipo": "canal",
+  "nombre": "TLC",
+  "pais": "int",
+  "alias": [
+   "TLC"
+  ],
+  "color": "png/tlc.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/international/tlc-int.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "red-bull-tv",
+  "tipo": "canal",
+  "nombre": "Red Bull TV",
+  "pais": "int",
+  "alias": [
+   "RED BULL TV",
+   "REDBUL TV",
+   "REDBULL TV"
+  ],
+  "color": "png/red-bull-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/international/red-bull-tv-int.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "bbc-earth",
+  "tipo": "canal",
+  "nombre": "BBC Earth",
+  "pais": "int",
+  "alias": [
+   "BBC EARTH"
+  ],
+  "color": "png/bbc-earth.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/canada/bbc-earth-ca.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "bbc-lifestyle",
+  "tipo": "canal",
+  "nombre": "BBC Lifestyle",
+  "pais": "int",
+  "alias": [
+   "BBC LIFESTYLE"
+  ],
+  "color": "png/bbc-lifestyle.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/poland/bbc-lifestyle-pl.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "bbc-drama",
+  "tipo": "canal",
+  "nombre": "BBC Drama",
+  "pais": "int",
+  "alias": [
+   "BBC DRAMA"
+  ],
+  "color": "png/bbc-drama.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/australia/bbc-drama-au.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "bbc-three",
+  "tipo": "canal",
+  "nombre": "BBC Three",
+  "pais": "int",
+  "alias": [
+   "BBC THREE"
+  ],
+  "color": "png/bbc-three.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/bbc-three-uk.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "discovery-kids",
+  "tipo": "canal",
+  "nombre": "Discovery Kids",
+  "pais": "int",
+  "alias": [
+   "DISCOVERY KIDS"
+  ],
+  "color": "png/discovery-kids.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/india/discovery-kids-in.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "tnt-series",
+  "tipo": "canal",
+  "nombre": "TNT Series",
+  "pais": "int",
+  "alias": [
+   "TNT SERIES"
+  ],
+  "color": "png/tnt-series.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/tnt-series-br.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "tnt-novelas",
+  "tipo": "canal",
+  "nombre": "TNT Novelas",
+  "pais": "int",
+  "alias": [
+   "TNT NOVELAS"
+  ],
+  "color": "png/tnt-novelas.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/tnt-novelas-lam.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "travelxp",
+  "tipo": "canal",
+  "nombre": "Travelxp",
+  "pais": "int",
+  "alias": [
+   "TRAVELXP",
+   "TRAVEL XP"
+  ],
+  "color": "png/travelxp.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/india/travelxp-in.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "nba-tv",
+  "tipo": "canal",
+  "nombre": "NBA TV",
+  "pais": "int",
+  "alias": [
+   "NBA",
+   "NBA TV",
+   "NBA TV INTERNATIONAL"
+  ],
+  "color": "png/nba-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nba-tv-us.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "nfl-network",
+  "tipo": "canal",
+  "nombre": "NFL Network",
+  "pais": "int",
+  "alias": [
+   "NFL NETWORK"
+  ],
+  "color": "png/nfl-network.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nfl-network-us.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "tennis-channel",
+  "tipo": "canal",
+  "nombre": "Tennis Channel",
+  "pais": "int",
+  "alias": [
+   "TENNIS CHANNEL"
+  ],
+  "color": "png/tennis-channel.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/tennis-channel-us.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "motorvision-tv",
+  "tipo": "canal",
+  "nombre": "Motorvision TV",
+  "pais": "int",
+  "alias": [
+   "MOTORVISION TV",
+   "MOTORVISION"
+  ],
+  "color": "png/motorvision-tv.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/france/motorvision-tv-fr.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "trt-world",
+  "tipo": "canal",
+  "nombre": "TRT World",
+  "pais": "int",
+  "alias": [
+   "TRT WORLD"
+  ],
+  "color": "png/trt-world.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/turkey/trt-world-tr.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "studio-universal",
+  "tipo": "canal",
+  "nombre": "Studio Universal",
+  "pais": "int",
+  "alias": [
+   "STUDIO UNIVERSAL"
+  ],
+  "color": "png/studio-universal.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/studio-universal-br.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "cinemax",
+  "tipo": "canal",
+  "nombre": "Cinemax",
+  "pais": "int",
+  "alias": [
+   "CINEMAX"
+  ],
+  "color": "png/cinemax.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/cinemax-br.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "a-and-e",
+  "tipo": "canal",
+  "nombre": "A&E",
+  "pais": "int",
+  "alias": [
+   "A & E",
+   "A&E",
+   "AE"
+  ],
+  "color": "png/a-and-e.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/a-and-e-br.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "arirang",
+  "tipo": "canal",
+  "nombre": "Arirang",
+  "pais": "int",
+  "alias": [
+   "ARIRANG",
+   "ARIRANG INTERNACIONAL"
+  ],
+  "color": "png/arirang.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/international/arirang-int.png",
+   "licencia": "tv-logos"
   }
  }
 ]

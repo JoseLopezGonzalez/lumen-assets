@@ -5696,5 +5696,409 @@
     "tinta": true
    }
   ]
+ },
+ "historia": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#d48c3c",
+    "tinta": false
+   },
+   {
+    "color": "#b45c2c",
+    "tinta": true
+   },
+   {
+    "color": "#f4bc4c",
+    "tinta": false
+   },
+   {
+    "color": "#ec3434",
+    "tinta": true
+   }
+  ]
+ },
+ "skyshowtime": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "euronews": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#2474bc",
+    "tinta": true
+   }
+  ]
+ },
+ "cnn": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#cc0c14",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "cnbc": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#cc144c",
+    "tinta": false
+   },
+   {
+    "color": "#ec7434",
+    "tinta": false
+   },
+   {
+    "color": "#6464ac",
+    "tinta": false
+   },
+   {
+    "color": "#148ccc",
+    "tinta": false
+   },
+   {
+    "color": "#fcb434",
+    "tinta": false
+   },
+   {
+    "color": "#2cac54",
+    "tinta": false
+   }
+  ]
+ },
+ "france-24": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#04a4e4",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   }
+  ]
+ },
+ "dw": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#0464c4",
+    "tinta": true
+   }
+  ]
+ },
+ "tv5monde": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#2c9ccc",
+    "tinta": true
+   }
+  ]
+ },
+ "ewtn": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "tlc": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#ec142c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   }
+  ]
+ },
+ "red-bull-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#ec2444",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#fcd434",
+    "tinta": true
+   },
+   {
+    "color": "#142c5c",
+    "tinta": true
+   },
+   {
+    "color": "#f4842c",
+    "tinta": false
+   },
+   {
+    "color": "#447cbc",
+    "tinta": false
+   },
+   {
+    "color": "#343c6c",
+    "tinta": false
+   },
+   {
+    "color": "#445c94",
+    "tinta": false
+   }
+  ]
+ },
+ "bbc-earth": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "bbc-lifestyle": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#54b44c",
+    "tinta": false
+   },
+   {
+    "color": "#84c44c",
+    "tinta": false
+   },
+   {
+    "color": "#34ac54",
+    "tinta": true
+   }
+  ]
+ },
+ "bbc-drama": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "bbc-three": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#94fc34",
+    "tinta": true
+   }
+  ]
+ },
+ "discovery-kids": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#04d404",
+    "tinta": false
+   },
+   {
+    "color": "#0c4464",
+    "tinta": true
+   },
+   {
+    "color": "#fcfc04",
+    "tinta": false
+   }
+  ]
+ },
+ "tnt-series": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fc4c5c",
+    "tinta": true
+   }
+  ]
+ },
+ "tnt-novelas": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fc4c44",
+    "tinta": true
+   }
+  ]
+ },
+ "travelxp": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#dc243c",
+    "tinta": true
+   }
+  ]
+ },
+ "nba-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#d42434",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#04448c",
+    "tinta": false
+   }
+  ]
+ },
+ "nfl-network": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#043464",
+    "tinta": false
+   },
+   {
+    "color": "#d4141c",
+    "tinta": false
+   }
+  ]
+ },
+ "tennis-channel": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#44ac4c",
+    "tinta": true
+   }
+  ]
+ },
+ "motorvision-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#fcd404",
+    "tinta": true
+   }
+  ]
+ },
+ "trt-world": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#ececec",
+    "tinta": false
+   },
+   {
+    "color": "#24a4cc",
+    "tinta": false
+   },
+   {
+    "color": "#1494b4",
+    "tinta": true
+   },
+   {
+    "color": "#bcbcbc",
+    "tinta": false
+   },
+   {
+    "color": "#3cbcd4",
+    "tinta": false
+   },
+   {
+    "color": "#d4d4d4",
+    "tinta": true
+   },
+   {
+    "color": "#a4a4a4",
+    "tinta": true
+   }
+  ]
+ },
+ "studio-universal": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "cinemax": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcbc14",
+    "tinta": true
+   },
+   {
+    "color": "#040404",
+    "tinta": false
+   },
+   {
+    "color": "#fcdc14",
+    "tinta": false
+   }
+  ]
+ },
+ "a-and-e": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "arirang": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#ec144c",
+    "tinta": true
+   }
+  ]
  }
 }
