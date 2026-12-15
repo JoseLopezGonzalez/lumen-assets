@@ -1,7 +1,7 @@
 {
  "formato": 1,
- "version": 7,
- "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v7/dist/",
+ "version": 8,
+ "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v8/dist/",
  "tipos": {
   "canal": {
    "carpeta": "canales",
@@ -29,6 +29,13 @@
    "lienzo": [
     384,
     384
+   ]
+  },
+  "circuito": {
+   "carpeta": "circuitos",
+   "lienzo": [
+    960,
+    540
    ]
   }
  },
@@ -6372,7 +6379,8 @@
    "estilos": [
     "color",
     "blanco",
-    "negro"
+    "negro",
+    "foto"
    ],
    "lienzo": [
     384,
@@ -6389,7 +6397,8 @@
    "estilos": [
     "color",
     "blanco",
-    "negro"
+    "negro",
+    "foto"
    ],
    "lienzo": [
     384,
@@ -17913,6 +17922,1981 @@
    "lienzo": [
     384,
     384
+   ]
+  },
+  {
+   "id": "europeo-sub21",
+   "tipo": "competicion",
+   "nombre": "Europeo Sub-21",
+   "alias": [
+    "EUROPEO SUB-21",
+    "EUROPEO SUB 21",
+    "EURO SUB-21",
+    "EUROPEO SUB21",
+    "UEFA EUROPEAN UNDER-21 CHAMPIONSHIP",
+    "UEFA UNDER-21 EURO",
+    "UEFA U21 EURO",
+    "U21 EURO",
+    "UEFA EUROPEAN UNDER-21 CHAMPIONSHIP QUALIFYING",
+    "CLASIFICACION EUROPEO SUB-21"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "moto2",
+   "tipo": "competicion",
+   "nombre": "Moto2",
+   "alias": [
+    "MOTO2",
+    "MOTO 2",
+    "MOTO2 WORLD CHAMPIONSHIP",
+    "MUNDIAL DE MOTO2"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "moto3",
+   "tipo": "competicion",
+   "nombre": "Moto3",
+   "alias": [
+    "MOTO3",
+    "MOTO 3",
+    "MOTO3 WORLD CHAMPIONSHIP",
+    "MUNDIAL DE MOTO3"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro",
+    "foto"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "motoe",
+   "tipo": "competicion",
+   "nombre": "MotoE",
+   "alias": [
+    "MOTOE",
+    "MOTO E",
+    "MOTO-E",
+    "FIM MOTOE WORLD CHAMPIONSHIP",
+    "MUNDIAL DE MOTOE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "wsbk",
+   "tipo": "competicion",
+   "nombre": "WorldSBK",
+   "alias": [
+    "WSBK",
+    "WORLDSBK",
+    "SBK",
+    "SUPERBIKES",
+    "SUPERBIKE",
+    "MUNDIAL DE SUPERBIKES",
+    "MUNDIAL DE SUPERBIKE",
+    "SUPERBIKE WORLD CHAMPIONSHIP",
+    "FIM SUPERBIKE WORLD CHAMPIONSHIP",
+    "WORLD SUPERBIKE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro",
+    "foto"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "dakar",
+   "tipo": "competicion",
+   "nombre": "Rally Dakar",
+   "alias": [
+    "DAKAR",
+    "RALLY DAKAR",
+    "DAKAR RALLY",
+    "EL DAKAR",
+    "RALLY DAKAR ARABIA SAUDI"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro",
+    "foto"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "indycar",
+   "tipo": "competicion",
+   "nombre": "IndyCar Series",
+   "alias": [
+    "INDYCAR",
+    "INDYCAR SERIES",
+    "NTT INDYCAR SERIES",
+    "INDY CAR",
+    "INDY 500",
+    "INDIANAPOLIS 500",
+    "500 MILLAS DE INDIANAPOLIS"
+   ],
+   "pais": "us",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro",
+    "foto"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "nascar",
+   "tipo": "competicion",
+   "nombre": "NASCAR",
+   "alias": [
+    "NASCAR",
+    "NASCAR CUP SERIES",
+    "NASCAR CUP",
+    "NASCAR XFINITY SERIES",
+    "DAYTONA 500"
+   ],
+   "pais": "us",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro",
+    "foto"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "wec",
+   "tipo": "competicion",
+   "nombre": "Mundial de Resistencia (WEC)",
+   "alias": [
+    "WEC",
+    "FIA WEC",
+    "FIA WORLD ENDURANCE CHAMPIONSHIP",
+    "WORLD ENDURANCE CHAMPIONSHIP",
+    "MUNDIAL DE RESISTENCIA",
+    "CAMPEONATO MUNDIAL DE RESISTENCIA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro",
+    "foto"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "24h-le-mans",
+   "tipo": "competicion",
+   "nombre": "24 Horas de Le Mans",
+   "alias": [
+    "24 HORAS DE LE MANS",
+    "24H LE MANS",
+    "24H DE LE MANS",
+    "24 HOURS OF LE MANS",
+    "24 HEURES DU MANS",
+    "LE MANS 24 HOURS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro",
+    "foto"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "wrc",
+   "tipo": "competicion",
+   "nombre": "Mundial de Rallies (WRC)",
+   "alias": [
+    "WRC",
+    "FIA WRC",
+    "FIA WORLD RALLY CHAMPIONSHIP",
+    "WORLD RALLY CHAMPIONSHIP",
+    "MUNDIAL DE RALLIES",
+    "MUNDIAL DE RALLY",
+    "CAMPEONATO DEL MUNDO DE RALLIES"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro",
+    "foto"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "formula-e",
+   "tipo": "competicion",
+   "nombre": "Fórmula E",
+   "alias": [
+    "FORMULA E",
+    "FÓRMULA E",
+    "ABB FIA FORMULA E",
+    "ABB FIA FORMULA E WORLD CHAMPIONSHIP",
+    "FIA FORMULA E",
+    "FORMULA E WORLD CHAMPIONSHIP"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro",
+    "foto"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "f2",
+   "tipo": "competicion",
+   "nombre": "Fórmula 2",
+   "alias": [
+    "F2",
+    "FORMULA 2",
+    "FÓRMULA 2",
+    "FIA FORMULA 2",
+    "FIA FORMULA 2 CHAMPIONSHIP",
+    "FIA F2"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro",
+    "foto"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "dtm",
+   "tipo": "competicion",
+   "nombre": "DTM",
+   "alias": [
+    "DTM",
+    "DEUTSCHE TOURENWAGEN MASTERS",
+    "DTM 2026"
+   ],
+   "pais": "de",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro",
+    "foto"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "extreme-e",
+   "tipo": "competicion",
+   "nombre": "Extreme E",
+   "alias": [
+    "EXTREME E",
+    "EXTREME-E",
+    "EXTREME E CHAMPIONSHIP"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "eurocup",
+   "tipo": "competicion",
+   "nombre": "BKT EuroCup",
+   "alias": [
+    "EUROCUP",
+    "BKT EUROCUP",
+    "EUROCOPA",
+    "EUROCUP BASKETBALL",
+    "7DAYS EUROCUP",
+    "ULEB EUROCUP"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "basketball-champions-league",
+   "tipo": "competicion",
+   "nombre": "Basketball Champions League",
+   "alias": [
+    "BASKETBALL CHAMPIONS LEAGUE",
+    "BCL",
+    "FIBA BASKETBALL CHAMPIONS LEAGUE",
+    "CHAMPIONS LEAGUE DE BALONCESTO",
+    "LIGA DE CAMPEONES FIBA",
+    "CHAMPIONS LEAGUE FIBA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "wnba",
+   "tipo": "competicion",
+   "nombre": "WNBA",
+   "alias": [
+    "WNBA",
+    "WOMEN'S NATIONAL BASKETBALL ASSOCIATION",
+    "WOMENS NATIONAL BASKETBALL ASSOCIATION"
+   ],
+   "pais": "us",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "eurobasket",
+   "tipo": "competicion",
+   "nombre": "FIBA EuroBasket",
+   "alias": [
+    "EUROBASKET",
+    "FIBA EUROBASKET",
+    "EUROBASKET FEMENINO",
+    "WOMEN'S EUROBASKET",
+    "EUROPEO DE BALONCESTO",
+    "CAMPEONATO DE EUROPA DE BALONCESTO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mundial-baloncesto",
+   "tipo": "competicion",
+   "nombre": "Copa del Mundo de Baloncesto FIBA",
+   "alias": [
+    "MUNDIAL DE BALONCESTO",
+    "COPA DEL MUNDO DE BALONCESTO",
+    "COPA DEL MUNDO FIBA",
+    "FIBA BASKETBALL WORLD CUP",
+    "FIBA WORLD CUP",
+    "BASKETBALL WORLD CUP",
+    "MUNDIAL FIBA",
+    "CLASIFICACION MUNDIAL FIBA",
+    "FIBA WORLD CUP QUALIFIERS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "liga-femenina-endesa",
+   "tipo": "competicion",
+   "nombre": "Liga Femenina Endesa",
+   "alias": [
+    "LIGA FEMENINA ENDESA",
+    "LF ENDESA",
+    "LIGA FEMENINA",
+    "LIGA FEMENINA DE BALONCESTO",
+    "LF1"
+   ],
+   "pais": "es",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "vnl",
+   "tipo": "competicion",
+   "nombre": "Volleyball Nations League",
+   "alias": [
+    "VNL",
+    "VOLLEYBALL NATIONS LEAGUE",
+    "LIGA DE NACIONES DE VOLEIBOL",
+    "LIGA DE NACIONES DE VOLEY",
+    "LIGA DE NACIONES FIVB",
+    "FIVB VOLLEYBALL NATIONS LEAGUE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mundial-rugby",
+   "tipo": "competicion",
+   "nombre": "Copa del Mundo de Rugby",
+   "alias": [
+    "MUNDIAL DE RUGBY",
+    "COPA DEL MUNDO DE RUGBY",
+    "RUGBY WORLD CUP",
+    "RWC",
+    "COPA MUNDIAL DE RUGBY"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "futsal-champions",
+   "tipo": "competicion",
+   "nombre": "UEFA Futsal Champions League",
+   "alias": [
+    "UEFA FUTSAL CHAMPIONS LEAGUE",
+    "FUTSAL CHAMPIONS LEAGUE",
+    "CHAMPIONS LEAGUE DE FUTBOL SALA",
+    "CHAMPIONS DE FUTBOL SALA",
+    "LIGA DE CAMPEONES DE FUTBOL SALA",
+    "UEFA FUTSAL CUP"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mls",
+   "tipo": "competicion",
+   "nombre": "MLS",
+   "alias": [
+    "MLS",
+    "MAJOR LEAGUE SOCCER",
+    "USA MLS",
+    "LIGA MLS",
+    "MLS IS BACK",
+    "MLS CUP"
+   ],
+   "pais": "us",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "liga-asobal",
+   "tipo": "competicion",
+   "nombre": "Liga ASOBAL",
+   "alias": [
+    "LIGA ASOBAL",
+    "ASOBAL",
+    "LIGA PLENITUDE ASOBAL"
+   ],
+   "pais": "es",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "copa-del-rey-acb",
+   "tipo": "competicion",
+   "nombre": "Copa del Rey de baloncesto",
+   "alias": [
+    "COPA DEL REY ACB",
+    "COPA DEL REY DE BALONCESTO",
+    "COPA DEL REY MOVISTAR"
+   ],
+   "pais": "es",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "monte-carlo",
+   "tipo": "competicion",
+   "nombre": "Rolex Monte-Carlo Masters",
+   "alias": [
+    "MONTE-CARLO MASTERS",
+    "MONTE CARLO MASTERS",
+    "ROLEX MONTE-CARLO MASTERS",
+    "MASTERS DE MONTECARLO",
+    "MASTERS 1000 DE MONTECARLO",
+    "ATP MONTECARLO",
+    "MONTE CARLO",
+    "MONTECARLO"
+   ],
+   "pais": "mc",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cincinnati",
+   "tipo": "competicion",
+   "nombre": "Cincinnati Open",
+   "alias": [
+    "CINCINNATI OPEN",
+    "MASTERS DE CINCINNATI",
+    "MASTERS 1000 DE CINCINNATI",
+    "WESTERN & SOUTHERN OPEN",
+    "ATP CINCINNATI",
+    "WTA CINCINNATI",
+    "CINCINNATI"
+   ],
+   "pais": "us",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "madrid-open",
+   "tipo": "competicion",
+   "nombre": "Mutua Madrid Open",
+   "alias": [
+    "MUTUA MADRID OPEN",
+    "MADRID OPEN",
+    "MASTERS DE MADRID",
+    "MASTERS 1000 DE MADRID",
+    "MUTUA MADRID OPEN ATP",
+    "MUTUA MADRID OPEN WTA",
+    "ATP MADRID",
+    "WTA MADRID",
+    "OPEN DE MADRID"
+   ],
+   "pais": "es",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "billie-jean-king-cup",
+   "tipo": "competicion",
+   "nombre": "Billie Jean King Cup",
+   "alias": [
+    "BILLIE JEAN KING CUP",
+    "COPA BILLIE JEAN KING",
+    "BJK CUP",
+    "BILLIE JEAN KING CUP FINALS",
+    "FINALES BILLIE JEAN KING CUP",
+    "COPA FEDERACION",
+    "FED CUP"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "wwe",
+   "tipo": "competicion",
+   "nombre": "WWE",
+   "alias": [
+    "WWE",
+    "WWE RAW",
+    "WWE SMACKDOWN",
+    "RAW",
+    "SMACKDOWN",
+    "WWE NXT",
+    "LUCHA LIBRE WWE",
+    "WORLD WRESTLING ENTERTAINMENT"
+   ],
+   "pais": "us",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "liv-golf",
+   "tipo": "competicion",
+   "nombre": "LIV Golf",
+   "alias": [
+    "LIV GOLF",
+    "LIV GOLF LEAGUE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "lpga",
+   "tipo": "competicion",
+   "nombre": "LPGA Tour",
+   "alias": [
+    "LPGA",
+    "LPGA TOUR",
+    "CIRCUITO LPGA"
+   ],
+   "pais": "us",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ryder-cup",
+   "tipo": "competicion",
+   "nombre": "Ryder Cup",
+   "alias": [
+    "RYDER CUP",
+    "COPA RYDER"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "uci",
+   "tipo": "competicion",
+   "nombre": "UCI",
+   "alias": [
+    "UCI",
+    "UNION CYCLISTE INTERNATIONALE",
+    "UNION CICLISTA INTERNACIONAL",
+    "MUNDIAL DE CICLISMO",
+    "CAMPEONATO DEL MUNDO DE CICLISMO",
+    "UCI WORLD CHAMPIONSHIPS",
+    "COPA DEL MUNDO UCI",
+    "UCI WORLD CUP"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "milan-san-remo",
+   "tipo": "competicion",
+   "nombre": "Milán-San Remo",
+   "alias": [
+    "MILAN-SAN REMO",
+    "MILAN SAN REMO",
+    "MILAN-SANREMO",
+    "MILANO-SANREMO",
+    "MILÁN-SAN REMO"
+   ],
+   "pais": "it",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "lieja",
+   "tipo": "competicion",
+   "nombre": "Lieja-Bastoña-Lieja",
+   "alias": [
+    "LIEJA-BASTOÑA-LIEJA",
+    "LIEJA BASTOÑA LIEJA",
+    "LIEGE-BASTOGNE-LIEGE",
+    "LIÈGE-BASTOGNE-LIÈGE",
+    "LIEJA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "lombardia",
+   "tipo": "competicion",
+   "nombre": "Il Lombardia",
+   "alias": [
+    "IL LOMBARDIA",
+    "GIRO DE LOMBARDIA",
+    "GIRO DI LOMBARDIA",
+    "VUELTA A LOMBARDIA"
+   ],
+   "pais": "it",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "volta-catalunya",
+   "tipo": "competicion",
+   "nombre": "Volta a Catalunya",
+   "alias": [
+    "VOLTA A CATALUNYA",
+    "VOLTA CICLISTA A CATALUNYA",
+    "VUELTA A CATALUÑA"
+   ],
+   "pais": "es",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tour-femenino",
+   "tipo": "competicion",
+   "nombre": "Tour de France Femmes",
+   "alias": [
+    "TOUR DE FRANCE FEMMES",
+    "TOUR DE FRANCIA FEMENINO",
+    "TOUR FEMENINO",
+    "TOUR DE FRANCE FEMMES AVEC ZWIFT"
+   ],
+   "pais": "fr",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "diamond-league",
+   "tipo": "competicion",
+   "nombre": "Wanda Diamond League",
+   "alias": [
+    "DIAMOND LEAGUE",
+    "WANDA DIAMOND LEAGUE",
+    "LIGA DE DIAMANTE",
+    "DIAMOND LEAGUE ATLETISMO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "world-athletics",
+   "tipo": "competicion",
+   "nombre": "World Athletics",
+   "alias": [
+    "WORLD ATHLETICS",
+    "MUNDIAL DE ATLETISMO",
+    "CAMPEONATO DEL MUNDO DE ATLETISMO",
+    "WORLD ATHLETICS CHAMPIONSHIPS",
+    "MUNDIALES DE ATLETISMO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "world-snooker",
+   "tipo": "competicion",
+   "nombre": "World Snooker Tour",
+   "alias": [
+    "WORLD SNOOKER",
+    "WORLD SNOOKER TOUR",
+    "WST",
+    "SNOOKER",
+    "CAMPEONATO DEL MUNDO DE SNOOKER"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "pdc",
+   "tipo": "competicion",
+   "nombre": "PDC",
+   "alias": [
+    "PDC",
+    "PROFESSIONAL DARTS CORPORATION",
+    "PDC WORLD DARTS CHAMPIONSHIP",
+    "MUNDIAL DE DARDOS",
+    "PREMIER LEAGUE DARTS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "juegos-olimpicos",
+   "tipo": "competicion",
+   "nombre": "Juegos Olímpicos",
+   "alias": [
+    "JUEGOS OLIMPICOS",
+    "JUEGOS OLÍMPICOS",
+    "OLYMPIC GAMES",
+    "OLIMPIADAS",
+    "JJOO",
+    "OLYMPICS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ironman",
+   "tipo": "competicion",
+   "nombre": "IRONMAN",
+   "alias": [
+    "IRONMAN",
+    "IRONMAN 70.3",
+    "IRONMAN WORLD CHAMPIONSHIP",
+    "MUNDIAL IRONMAN"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tour-de-flandes",
+   "tipo": "competicion",
+   "nombre": "Tour de Flandes",
+   "alias": [
+    "TOUR DE FLANDES",
+    "TOUR OF FLANDERS",
+    "RONDE VAN VLAANDEREN",
+    "RONDE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "paris-roubaix",
+   "tipo": "competicion",
+   "nombre": "Paris-Roubaix",
+   "alias": [
+    "PARIS-ROUBAIX",
+    "PARIS ROUBAIX",
+    "PARÍS-ROUBAIX"
+   ],
+   "pais": "fr",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "albert-park",
+   "tipo": "circuito",
+   "nombre": "Albert Park Circuit",
+   "pais": "au",
+   "alias": [
+    "ALBERT PARK CIRCUIT",
+    "ALBERT PARK GRAND PRIX CIRCUIT",
+    "MELBOURNE GRAND PRIX CIRCUIT",
+    "ALBERT PARK",
+    "CIRCUITO DE ALBERT PARK",
+    "F1:GP DE AUSTRALIA"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "shanghai",
+   "tipo": "circuito",
+   "nombre": "Shanghai International Circuit",
+   "pais": "cn",
+   "alias": [
+    "SHANGHAI INTERNATIONAL CIRCUIT",
+    "CIRCUITO INTERNACIONAL DE SHANGHAI",
+    "SHANGHAI",
+    "F1:GP DE CHINA"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "suzuka",
+   "tipo": "circuito",
+   "nombre": "Suzuka International Racing Course",
+   "pais": "jp",
+   "alias": [
+    "SUZUKA INTERNATIONAL RACING COURSE",
+    "SUZUKA CIRCUIT",
+    "CIRCUITO DE SUZUKA",
+    "SUZUKA",
+    "F1:GP DE JAPON"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "sakhir",
+   "tipo": "circuito",
+   "nombre": "Bahrain International Circuit",
+   "pais": "bh",
+   "alias": [
+    "BAHRAIN INTERNATIONAL CIRCUIT",
+    "CIRCUITO INTERNACIONAL DE BAREIN",
+    "CIRCUITO INTERNACIONAL DE BAHREIN",
+    "SAKHIR",
+    "CIRCUITO DE SAKHIR",
+    "F1:GP DE BAREIN",
+    "F1:GP DE BAHREIN"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "jeddah",
+   "tipo": "circuito",
+   "nombre": "Jeddah Corniche Circuit",
+   "pais": "sa",
+   "alias": [
+    "JEDDAH CORNICHE CIRCUIT",
+    "JEDDAH STREET CIRCUIT",
+    "CIRCUITO DE LA CORNISA DE YEDA",
+    "CIRCUITO URBANO DE YEDA",
+    "JEDDAH",
+    "YEDA",
+    "F1:GP DE ARABIA SAUDI",
+    "F1:GP DE ARABIA SAUDITA"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "miami",
+   "tipo": "circuito",
+   "nombre": "Miami International Autodrome",
+   "pais": "us",
+   "alias": [
+    "MIAMI INTERNATIONAL AUTODROME",
+    "AUTODROMO INTERNACIONAL DE MIAMI",
+    "CIRCUITO DE MIAMI",
+    "MIAMI",
+    "F1:GP DE MIAMI"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "gilles-villeneuve",
+   "tipo": "circuito",
+   "nombre": "Circuit Gilles Villeneuve",
+   "pais": "ca",
+   "alias": [
+    "CIRCUIT GILLES VILLENEUVE",
+    "CIRCUITO GILLES VILLENEUVE",
+    "GILLES VILLENEUVE",
+    "MONTREAL",
+    "F1:GP DE CANADA"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "monaco",
+   "tipo": "circuito",
+   "nombre": "Circuit de Monaco",
+   "pais": "mc",
+   "alias": [
+    "CIRCUIT DE MONACO",
+    "CIRCUITO DE MONACO",
+    "MONACO",
+    "MONTE CARLO",
+    "MONTECARLO",
+    "F1:GP DE MONACO"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "barcelona-catalunya",
+   "tipo": "circuito",
+   "nombre": "Circuit de Barcelona-Catalunya",
+   "pais": "es",
+   "alias": [
+    "CIRCUIT DE BARCELONA CATALUNYA",
+    "CIRCUIT DE CATALUNYA",
+    "CIRCUITO DE BARCELONA CATALUNA",
+    "CIRCUITO DE CATALUNA",
+    "MONTMELO",
+    "F1:GP DE BARCELONA CATALUNA",
+    "F1:GP DE BARCELONA CATALUNYA",
+    "F1:GP DE BARCELONA",
+    "F1:GP DE CATALUNA",
+    "MOTOGP:GP DE CATALUNA",
+    "MOTOGP:GP DE CATALUNYA",
+    "MOTOGP:GP DE CATALONIA"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "red-bull-ring",
+   "tipo": "circuito",
+   "nombre": "Red Bull Ring",
+   "pais": "at",
+   "alias": [
+    "RED BULL RING",
+    "SPIELBERG",
+    "CIRCUITO DE SPIELBERG",
+    "A1 RING",
+    "OSTERREICHRING",
+    "F1:GP DE AUSTRIA",
+    "MOTOGP:GP DE AUSTRIA"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "silverstone",
+   "tipo": "circuito",
+   "nombre": "Silverstone Circuit",
+   "pais": "gb",
+   "alias": [
+    "SILVERSTONE CIRCUIT",
+    "CIRCUITO DE SILVERSTONE",
+    "SILVERSTONE",
+    "F1:GP DE GRAN BRETANA",
+    "F1:GP DE REINO UNIDO",
+    "MOTOGP:GP DE GRAN BRETANA",
+    "MOTOGP:GP DE REINO UNIDO"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "spa-francorchamps",
+   "tipo": "circuito",
+   "nombre": "Circuit de Spa-Francorchamps",
+   "pais": "be",
+   "alias": [
+    "CIRCUIT DE SPA FRANCORCHAMPS",
+    "CIRCUITO DE SPA FRANCORCHAMPS",
+    "SPA FRANCORCHAMPS",
+    "SPA",
+    "F1:GP DE BELGICA"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "hungaroring",
+   "tipo": "circuito",
+   "nombre": "Hungaroring",
+   "pais": "hu",
+   "alias": [
+    "HUNGARORING",
+    "CIRCUITO DE HUNGARORING",
+    "CIRCUITO DE HUNGRIA",
+    "F1:GP DE HUNGRIA"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "zandvoort",
+   "tipo": "circuito",
+   "nombre": "Circuit Zandvoort",
+   "pais": "nl",
+   "alias": [
+    "CIRCUIT ZANDVOORT",
+    "CIRCUIT PARK ZANDVOORT",
+    "CM COM CIRCUIT ZANDVOORT",
+    "CIRCUITO DE ZANDVOORT",
+    "ZANDVOORT",
+    "F1:GP DE PAISES BAJOS",
+    "F1:GP DE LOS PAISES BAJOS",
+    "F1:GP DE HOLANDA"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "monza",
+   "tipo": "circuito",
+   "nombre": "Autodromo Nazionale Monza",
+   "pais": "it",
+   "alias": [
+    "AUTODROMO NAZIONALE MONZA",
+    "AUTODROMO NAZIONALE DI MONZA",
+    "MONZA CIRCUIT",
+    "CIRCUITO DE MONZA",
+    "AUTODROMO DE MONZA",
+    "MONZA",
+    "F1:GP DE ITALIA"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "baku",
+   "tipo": "circuito",
+   "nombre": "Baku City Circuit",
+   "pais": "az",
+   "alias": [
+    "BAKU CITY CIRCUIT",
+    "BAKU STREET CIRCUIT",
+    "CIRCUITO URBANO DE BAKU",
+    "CIRCUITO DE BAKU",
+    "BAKU",
+    "F1:GP DE AZERBAIYAN"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "marina-bay",
+   "tipo": "circuito",
+   "nombre": "Marina Bay Street Circuit",
+   "pais": "sg",
+   "alias": [
+    "MARINA BAY STREET CIRCUIT",
+    "CIRCUITO URBANO DE MARINA BAY",
+    "CIRCUITO DE MARINA BAY",
+    "MARINA BAY",
+    "SINGAPORE STREET CIRCUIT",
+    "F1:GP DE SINGAPUR"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "cota",
+   "tipo": "circuito",
+   "nombre": "Circuit of the Americas",
+   "pais": "us",
+   "alias": [
+    "CIRCUIT OF THE AMERICAS",
+    "CIRCUITO DE LAS AMERICAS",
+    "COTA",
+    "AUSTIN",
+    "F1:GP DE ESTADOS UNIDOS",
+    "F1:GP DE EEUU",
+    "F1:GP DE EE UU",
+    "MOTOGP:GP DE LAS AMERICAS",
+    "MOTOGP:GP DE ESTADOS UNIDOS"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "hermanos-rodriguez",
+   "tipo": "circuito",
+   "nombre": "Autódromo Hermanos Rodríguez",
+   "pais": "mx",
+   "alias": [
+    "AUTODROMO HERMANOS RODRIGUEZ",
+    "HERMANOS RODRIGUEZ",
+    "CIRCUITO HERMANOS RODRIGUEZ",
+    "F1:GP DE MEXICO",
+    "F1:GP DE LA CIUDAD DE MEXICO",
+    "F1:GP DE CIUDAD DE MEXICO",
+    "F1:GP DE MEXICO CITY"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "interlagos",
+   "tipo": "circuito",
+   "nombre": "Autódromo José Carlos Pace",
+   "pais": "br",
+   "alias": [
+    "AUTODROMO JOSE CARLOS PACE",
+    "INTERLAGOS CIRCUIT",
+    "AUTODROMO DE INTERLAGOS",
+    "CIRCUITO DE INTERLAGOS",
+    "INTERLAGOS",
+    "JOSE CARLOS PACE",
+    "F1:GP DE SAO PAULO",
+    "F1:GP DE BRASIL"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "las-vegas",
+   "tipo": "circuito",
+   "nombre": "Las Vegas Strip Circuit",
+   "pais": "us",
+   "alias": [
+    "LAS VEGAS STRIP CIRCUIT",
+    "LAS VEGAS STREET CIRCUIT",
+    "CIRCUITO URBANO DE LAS VEGAS",
+    "CIRCUITO DE LAS VEGAS",
+    "LAS VEGAS",
+    "F1:GP DE LAS VEGAS"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "lusail",
+   "tipo": "circuito",
+   "nombre": "Lusail International Circuit",
+   "pais": "qa",
+   "alias": [
+    "LUSAIL INTERNATIONAL CIRCUIT",
+    "LOSAIL INTERNATIONAL CIRCUIT",
+    "CIRCUITO INTERNACIONAL DE LUSAIL",
+    "CIRCUITO DE LUSAIL",
+    "CIRCUITO DE LOSAIL",
+    "LUSAIL",
+    "LOSAIL",
+    "F1:GP DE CATAR",
+    "F1:GP DE QATAR",
+    "MOTOGP:GP DE CATAR",
+    "MOTOGP:GP DE QATAR"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "yas-marina",
+   "tipo": "circuito",
+   "nombre": "Yas Marina Circuit",
+   "pais": "ae",
+   "alias": [
+    "YAS MARINA CIRCUIT",
+    "CIRCUITO DE YAS MARINA",
+    "YAS MARINA",
+    "YAS ISLAND",
+    "F1:GP DE ABU DABI",
+    "F1:GP DE ABU DHABI"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "imola",
+   "tipo": "circuito",
+   "nombre": "Autodromo Internazionale Enzo e Dino Ferrari",
+   "pais": "it",
+   "alias": [
+    "AUTODROMO INTERNAZIONALE ENZO E DINO FERRARI",
+    "AUTODROMO ENZO E DINO FERRARI",
+    "IMOLA CIRCUIT",
+    "AUTODROMO DE IMOLA",
+    "CIRCUITO DE IMOLA",
+    "IMOLA",
+    "F1:GP DE EMILIA ROMANA",
+    "F1:GP DE LA EMILIA ROMANA",
+    "F1:GP DE EMILIA ROMAGNA",
+    "F1:GP DE MADE IN ITALY Y DE EMILIA ROMANA",
+    "F1:GP DE IMOLA"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "sepang",
+   "tipo": "circuito",
+   "nombre": "Sepang International Circuit",
+   "pais": "my",
+   "alias": [
+    "SEPANG INTERNATIONAL CIRCUIT",
+    "PETRONAS SEPANG INTERNATIONAL CIRCUIT",
+    "CIRCUITO INTERNACIONAL DE SEPANG",
+    "CIRCUITO DE SEPANG",
+    "SEPANG",
+    "F1:GP DE MALASIA",
+    "MOTOGP:GP DE MALASIA"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "buriram",
+   "tipo": "circuito",
+   "nombre": "Chang International Circuit",
+   "pais": "th",
+   "alias": [
+    "CHANG INTERNATIONAL CIRCUIT",
+    "BURIRAM INTERNATIONAL CIRCUIT",
+    "CIRCUITO INTERNACIONAL CHANG",
+    "CIRCUITO DE BURIRAM",
+    "BURIRAM",
+    "CHANG",
+    "MOTOGP:GP DE TAILANDIA"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "goiania",
+   "tipo": "circuito",
+   "nombre": "Autódromo Internacional Ayrton Senna (Goiânia)",
+   "pais": "br",
+   "alias": [
+    "AUTODROMO INTERNACIONAL AYRTON SENNA",
+    "AUTDROMO INTERNACIONAL AYRTON SENNA",
+    "AUTODROMO INTERNACIONAL DE GOIANIA",
+    "AUTODROMO DE GOIANIA",
+    "CIRCUITO DE GOIANIA",
+    "GOIANIA",
+    "MOTOGP:GP DE BRASIL",
+    "MOTOGP:GP DE GOIANIA"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "jerez",
+   "tipo": "circuito",
+   "nombre": "Circuito de Jerez - Ángel Nieto",
+   "pais": "es",
+   "alias": [
+    "CIRCUITO DE JEREZ ANGEL NIETO",
+    "CIRCUITO DE JEREZ",
+    "CIRCUITO PERMANENTE DE JEREZ",
+    "JEREZ ANGEL NIETO CIRCUIT",
+    "JEREZ",
+    "MOTOGP:GP DE ESPANA",
+    "MOTOGP:GP DE JEREZ"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "le-mans-bugatti",
+   "tipo": "circuito",
+   "nombre": "Circuit Bugatti",
+   "pais": "fr",
+   "alias": [
+    "CIRCUIT BUGATTI",
+    "BUGATTI CIRCUIT",
+    "CIRCUITO BUGATTI",
+    "CIRCUITO DE LE MANS",
+    "LE MANS",
+    "LE MANS BUGATTI",
+    "MOTOGP:GP DE FRANCIA"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "mugello",
+   "tipo": "circuito",
+   "nombre": "Autodromo Internazionale del Mugello",
+   "pais": "it",
+   "alias": [
+    "AUTODROMO INTERNAZIONALE DEL MUGELLO",
+    "MUGELLO CIRCUIT",
+    "CIRCUITO DE MUGELLO",
+    "AUTODROMO DE MUGELLO",
+    "MUGELLO",
+    "MOTOGP:GP DE ITALIA"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "balaton-park",
+   "tipo": "circuito",
+   "nombre": "Balaton Park Circuit",
+   "pais": "hu",
+   "alias": [
+    "BALATON PARK CIRCUIT",
+    "CIRCUITO DE BALATON PARK",
+    "BALATON PARK",
+    "BALATON",
+    "MOTOGP:GP DE HUNGRIA"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "brno",
+   "tipo": "circuito",
+   "nombre": "Automotodrom Brno",
+   "pais": "cz",
+   "alias": [
+    "AUTOMOTODROM BRNO",
+    "MASARYK CIRCUIT",
+    "MASARYKUV OKRUH",
+    "CIRCUITO DE BRNO",
+    "BRNO CIRCUIT",
+    "BRNO",
+    "MOTOGP:GP DE LA REPUBLICA CHECA",
+    "MOTOGP:GP DE REPUBLICA CHECA",
+    "MOTOGP:GP DE CHEQUIA",
+    "MOTOGP:GP DE CZECHIA"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "assen",
+   "tipo": "circuito",
+   "nombre": "TT Circuit Assen",
+   "pais": "nl",
+   "alias": [
+    "TT CIRCUIT ASSEN",
+    "CIRCUITO DE ASSEN",
+    "ASSEN",
+    "MOTOGP:GP DE PAISES BAJOS",
+    "MOTOGP:GP DE LOS PAISES BAJOS",
+    "MOTOGP:GP DE HOLANDA"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "sachsenring",
+   "tipo": "circuito",
+   "nombre": "Sachsenring",
+   "pais": "de",
+   "alias": [
+    "SACHSENRING",
+    "CIRCUITO DE SACHSENRING",
+    "HOHENSTEIN ERNSTTHAL",
+    "MOTOGP:GP DE ALEMANIA"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "motorland-aragon",
+   "tipo": "circuito",
+   "nombre": "MotorLand Aragón",
+   "pais": "es",
+   "alias": [
+    "MOTORLAND ARAGON",
+    "CIRCUITO DE MOTORLAND ARAGON",
+    "CIUDAD DEL MOTOR DE ARAGON",
+    "MOTORLAND",
+    "ALCANIZ",
+    "MOTOGP:GP DE ARAGON"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "misano",
+   "tipo": "circuito",
+   "nombre": "Misano World Circuit Marco Simoncelli",
+   "pais": "sm",
+   "alias": [
+    "MISANO WORLD CIRCUIT MARCO SIMONCELLI",
+    "MISANO WORLD CIRCUIT",
+    "CIRCUITO DE MISANO",
+    "CIRCUITO DE MISANO MARCO SIMONCELLI",
+    "MISANO",
+    "MOTOGP:GP DE SAN MARINO",
+    "MOTOGP:GP DE SAN MARINO Y LA RIVIERA DE RIMINI",
+    "MOTOGP:GP DE SAN MARINO Y DE LA RIVIERA DE RIMINI",
+    "MOTOGP:GP DE SAN MARINO Y RIVIERA DE RIMINI"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "motegi",
+   "tipo": "circuito",
+   "nombre": "Mobility Resort Motegi",
+   "pais": "jp",
+   "alias": [
+    "MOBILITY RESORT MOTEGI",
+    "TWIN RING MOTEGI",
+    "CIRCUITO DE MOTEGI",
+    "MOTEGI",
+    "MOTOGP:GP DE JAPON"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "mandalika",
+   "tipo": "circuito",
+   "nombre": "Pertamina Mandalika International Street Circuit",
+   "pais": "id",
+   "alias": [
+    "PERTAMINA MANDALIKA INTERNATIONAL STREET CIRCUIT",
+    "MANDALIKA INTERNATIONAL STREET CIRCUIT",
+    "PERTAMINA MANDALIKA CIRCUIT",
+    "MANDALIKA INTERNATIONAL CIRCUIT",
+    "CIRCUITO DE MANDALIKA",
+    "MANDALIKA",
+    "MOTOGP:GP DE INDONESIA"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "phillip-island",
+   "tipo": "circuito",
+   "nombre": "Phillip Island Grand Prix Circuit",
+   "pais": "au",
+   "alias": [
+    "PHILLIP ISLAND GRAND PRIX CIRCUIT",
+    "PHILLIP ISLAND CIRCUIT",
+    "CIRCUITO DE PHILLIP ISLAND",
+    "PHILLIP ISLAND",
+    "MOTOGP:GP DE AUSTRALIA"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "portimao",
+   "tipo": "circuito",
+   "nombre": "Autódromo Internacional do Algarve",
+   "pais": "pt",
+   "alias": [
+    "AUTODROMO INTERNACIONAL DO ALGARVE",
+    "ALGARVE INTERNATIONAL CIRCUIT",
+    "CIRCUITO INTERNACIONAL DEL ALGARVE",
+    "CIRCUITO DE PORTIMAO",
+    "PORTIMAO",
+    "ALGARVE",
+    "MOTOGP:GP DE PORTUGAL",
+    "MOTOGP:GP DE ALGARVE"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
+   ]
+  },
+  {
+   "id": "ricardo-tormo",
+   "tipo": "circuito",
+   "nombre": "Circuit Ricardo Tormo",
+   "pais": "es",
+   "alias": [
+    "CIRCUIT RICARDO TORMO",
+    "CIRCUIT DE LA COMUNITAT VALENCIANA RICARDO TORMO",
+    "CIRCUIT DE VALENCIA RICARDO TORMO",
+    "CIRCUITO RICARDO TORMO",
+    "CIRCUITO DE LA COMUNIDAD VALENCIANA RICARDO TORMO",
+    "RICARDO TORMO",
+    "CHESTE",
+    "MOTOGP:GP DE LA COMUNITAT VALENCIANA",
+    "MOTOGP:GP DE LA COMUNIDAD VALENCIANA",
+    "MOTOGP:GP DE COMUNITAT VALENCIANA",
+    "MOTOGP:GP DE COMUNIDAD VALENCIANA",
+    "MOTOGP:GP DE VALENCIA"
+   ],
+   "estilos": [
+    "foto"
+   ],
+   "lienzo": [
+    960,
+    540
    ]
   }
  ]

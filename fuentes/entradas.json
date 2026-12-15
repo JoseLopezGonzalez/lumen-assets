@@ -5036,6 +5036,14 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:2026_FIFA_World_Cup_emblem.svg",
    "licencia": "Public domain"
+  },
+  "mono_desde": "svg/mundial-blanco.svg",
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#000000"
+   ],
+   "tolerancia": 200
   }
  },
  {
@@ -5054,10 +5062,11 @@
   "mono": {
    "modo": "silueta",
    "hueco": [
-    "#ffffff"
+    "#000000"
    ],
-   "tolerancia": 90
-  }
+   "tolerancia": 200
+  },
+  "mono_desde": "svg/nations-league-blanco.svg"
  },
  {
   "id": "mundial-clubes",
@@ -5103,6 +5112,16 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:Formula_One_logo.svg",
    "licencia": "Public domain"
+  },
+  "foto": "fotos/competiciones/f1.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen_foto": {
+   "url": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2025_Nr._1_Verstappen.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "Lukas Raich"
   }
  },
  {
@@ -5116,6 +5135,16 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:MotoGP_logo_(2024).svg",
    "licencia": "Public domain"
+  },
+  "foto": "fotos/competiciones/motogp.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen_foto": {
+   "url": "https://commons.wikimedia.org/wiki/File:MotoGP_2025_Malaysian_Grand_Prix_-_Ducati_Lenovo_-_Francesco_Bagnaia.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "Liauzh"
   }
  },
  {
@@ -5131,6 +5160,14 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:Liga_Endesa_2019_logo.svg",
    "licencia": "Public domain"
+  },
+  "mono_desde": "svg/acb-blanco.svg",
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#000000"
+   ],
+   "tolerancia": 200
   }
  },
  {
@@ -5200,6 +5237,14 @@
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:Logo_Roland-Garros.svg",
    "licencia": "Fair use"
+  },
+  "mono_desde": "svg/roland-garros-blanco.svg",
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#000000"
+   ],
+   "tolerancia": 200
   }
  },
  {
@@ -5299,6 +5344,14 @@
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:05_NHL_Shield.svg",
    "licencia": "Fair use"
+  },
+  "mono_desde": "svg/nhl-blanco.svg",
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#000000"
+   ],
+   "tolerancia": 200
   }
  },
  {
@@ -14710,6 +14763,2153 @@
   "origen": {
    "url": "https://r2.thesportsdb.com/images/media/team/badge/yk28a51677472494.png",
    "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "europeo-sub21",
+  "tipo": "competicion",
+  "nombre": "Europeo Sub-21",
+  "alias": [
+   "EUROPEO SUB-21",
+   "EUROPEO SUB 21",
+   "EURO SUB-21",
+   "EUROPEO SUB21",
+   "UEFA EUROPEAN UNDER-21 CHAMPIONSHIP",
+   "UEFA UNDER-21 EURO",
+   "UEFA U21 EURO",
+   "U21 EURO",
+   "UEFA EUROPEAN UNDER-21 CHAMPIONSHIP QUALIFYING",
+   "CLASIFICACION EUROPEO SUB-21"
+  ],
+  "color": "svg/europeo-sub21.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:UEFA_European_Under-21_Championship_logo.svg",
+   "licencia": "Fair use"
+  },
+  "mono_desde": "svg/europeo-sub21-blanco.svg",
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#000000"
+   ],
+   "tolerancia": 200
+  }
+ },
+ {
+  "id": "moto2",
+  "tipo": "competicion",
+  "nombre": "Moto2",
+  "alias": [
+   "MOTO2",
+   "MOTO 2",
+   "MOTO2 WORLD CHAMPIONSHIP",
+   "MUNDIAL DE MOTO2"
+  ],
+  "color": "svg/moto2.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Moto2_logo_(2024).svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "moto3",
+  "tipo": "competicion",
+  "nombre": "Moto3",
+  "alias": [
+   "MOTO3",
+   "MOTO 3",
+   "MOTO3 WORLD CHAMPIONSHIP",
+   "MUNDIAL DE MOTO3"
+  ],
+  "color": "svg/moto3.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Moto3_logo_(2024).svg",
+   "licencia": "Public domain"
+  },
+  "foto": "fotos/competiciones/moto3.jpg",
+  "encuadre": [
+   0.9,
+   0.5
+  ],
+  "origen_foto": {
+   "url": "https://commons.wikimedia.org/wiki/File:Moto3_riders_racing_at_2025_Dutch_TT.jpg",
+   "licencia": "Public domain",
+   "autor": "TeamEG00"
+  }
+ },
+ {
+  "id": "motoe",
+  "tipo": "competicion",
+  "nombre": "MotoE",
+  "alias": [
+   "MOTOE",
+   "MOTO E",
+   "MOTO-E",
+   "FIM MOTOE WORLD CHAMPIONSHIP",
+   "MUNDIAL DE MOTOE"
+  ],
+  "color": "svg/motoe.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Moto-E_logo_(2024).svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "wsbk",
+  "tipo": "competicion",
+  "nombre": "WorldSBK",
+  "alias": [
+   "WSBK",
+   "WORLDSBK",
+   "SBK",
+   "SUPERBIKES",
+   "SUPERBIKE",
+   "MUNDIAL DE SUPERBIKES",
+   "MUNDIAL DE SUPERBIKE",
+   "SUPERBIKE WORLD CHAMPIONSHIP",
+   "FIM SUPERBIKE WORLD CHAMPIONSHIP",
+   "WORLD SUPERBIKE"
+  ],
+  "color": "svg/wsbk.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Superbike_World_Championship_logo_(stacked,_2022).svg",
+   "licencia": "Public domain"
+  },
+  "foto": "fotos/competiciones/wsbk.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen_foto": {
+   "url": "https://commons.wikimedia.org/wiki/File:Toprak_Razgatlioglu_WSBK_French_Round_2025.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "Patrice OLIVIER France"
+  }
+ },
+ {
+  "id": "dakar",
+  "tipo": "competicion",
+  "nombre": "Rally Dakar",
+  "alias": [
+   "DAKAR",
+   "RALLY DAKAR",
+   "DAKAR RALLY",
+   "EL DAKAR",
+   "RALLY DAKAR ARABIA SAUDI"
+  ],
+  "color": "svg/dakar.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Dakar_logo.svg",
+   "licencia": "Fair use"
+  },
+  "foto": "fotos/competiciones/dakar.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen_foto": {
+   "url": "https://commons.wikimedia.org/wiki/File:Dakar_Rally_2021_-_Stage_02_(50801187862).jpg",
+   "licencia": "CC BY 2.0",
+   "autor": "EKSRX"
+  }
+ },
+ {
+  "id": "indycar",
+  "tipo": "competicion",
+  "nombre": "IndyCar Series",
+  "alias": [
+   "INDYCAR",
+   "INDYCAR SERIES",
+   "NTT INDYCAR SERIES",
+   "INDY CAR",
+   "INDY 500",
+   "INDIANAPOLIS 500",
+   "500 MILLAS DE INDIANAPOLIS"
+  ],
+  "color": "svg/indycar.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:IndyCar_Series_textlogo.svg",
+   "licencia": "Public domain"
+  },
+  "pais": "us",
+  "foto": "fotos/competiciones/indycar.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen_foto": {
+   "url": "https://commons.wikimedia.org/wiki/File:Chip_Ganassi_Racing_2025_Indy_500_Winner_-_%C3%81lex_Palou.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "OctaviaCombi"
+  }
+ },
+ {
+  "id": "nascar",
+  "tipo": "competicion",
+  "nombre": "NASCAR",
+  "alias": [
+   "NASCAR",
+   "NASCAR CUP SERIES",
+   "NASCAR CUP",
+   "NASCAR XFINITY SERIES",
+   "DAYTONA 500"
+  ],
+  "color": "svg/nascar.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:NASCAR_logo_2017.svg",
+   "licencia": "Public domain"
+  },
+  "pais": "us",
+  "foto": "fotos/competiciones/nascar.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen_foto": {
+   "url": "https://commons.wikimedia.org/wiki/File:Kyle_Larson_5_Sonoma_2025.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "TaurusEmerald"
+  }
+ },
+ {
+  "id": "wec",
+  "tipo": "competicion",
+  "nombre": "Mundial de Resistencia (WEC)",
+  "alias": [
+   "WEC",
+   "FIA WEC",
+   "FIA WORLD ENDURANCE CHAMPIONSHIP",
+   "WORLD ENDURANCE CHAMPIONSHIP",
+   "MUNDIAL DE RESISTENCIA",
+   "CAMPEONATO MUNDIAL DE RESISTENCIA"
+  ],
+  "color": "svg/wec.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:WEC_Logo.svg",
+   "licencia": "Public domain"
+  },
+  "foto": "fotos/competiciones/wec.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen_foto": {
+   "url": "https://commons.wikimedia.org/wiki/File:2024_6_Hours_of_Spa-Francorchamps_Lamborghini_Iron_Lynx_Lamborghini_SC63_No.63_(DSC02437).jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "MarcelX42"
+  }
+ },
+ {
+  "id": "24h-le-mans",
+  "tipo": "competicion",
+  "nombre": "24 Horas de Le Mans",
+  "alias": [
+   "24 HORAS DE LE MANS",
+   "24H LE MANS",
+   "24H DE LE MANS",
+   "24 HOURS OF LE MANS",
+   "24 HEURES DU MANS",
+   "LE MANS 24 HOURS"
+  ],
+  "color": "svg/24h-le-mans.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:24_Hours_of_Le_Mans_logo_(since_2014).svg",
+   "licencia": "Public domain"
+  },
+  "foto": "fotos/competiciones/24h-le-mans.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen_foto": {
+   "url": "https://commons.wikimedia.org/wiki/File:24H_Le_Mans_2025_Nr._50.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "Lukas Raich"
+  }
+ },
+ {
+  "id": "wrc",
+  "tipo": "competicion",
+  "nombre": "Mundial de Rallies (WRC)",
+  "alias": [
+   "WRC",
+   "FIA WRC",
+   "FIA WORLD RALLY CHAMPIONSHIP",
+   "WORLD RALLY CHAMPIONSHIP",
+   "MUNDIAL DE RALLIES",
+   "MUNDIAL DE RALLY",
+   "CAMPEONATO DEL MUNDO DE RALLIES"
+  ],
+  "color": "svg/wrc.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:WRC.svg",
+   "licencia": "Public domain"
+  },
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#ffffff"
+   ],
+   "tolerancia": 90
+  },
+  "foto": "fotos/competiciones/wrc.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen_foto": {
+   "url": "https://commons.wikimedia.org/wiki/File:Kalle_Rovanper%C3%A4_Rally_Finland_2025_Ouninpohja.jpg",
+   "licencia": "CC BY 4.0",
+   "autor": "Antti Leppänen"
+  }
+ },
+ {
+  "id": "formula-e",
+  "tipo": "competicion",
+  "nombre": "Fórmula E",
+  "alias": [
+   "FORMULA E",
+   "FÓRMULA E",
+   "ABB FIA FORMULA E",
+   "ABB FIA FORMULA E WORLD CHAMPIONSHIP",
+   "FIA FORMULA E",
+   "FORMULA E WORLD CHAMPIONSHIP"
+  ],
+  "color": "svg/formula-e.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Formula_E_logo_(2026).svg",
+   "licencia": "Public domain"
+  },
+  "foto": "fotos/competiciones/formula-e.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen_foto": {
+   "url": "https://commons.wikimedia.org/wiki/File:2025-07-12_Motorsport,_ABB_FIA_Formula_E_World_Championship,_Berlin_E-Prix_2025_STP_0189.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "Steffen Prößdorf"
+  }
+ },
+ {
+  "id": "f2",
+  "tipo": "competicion",
+  "nombre": "Fórmula 2",
+  "alias": [
+   "F2",
+   "FORMULA 2",
+   "FÓRMULA 2",
+   "FIA FORMULA 2",
+   "FIA FORMULA 2 CHAMPIONSHIP",
+   "FIA F2"
+  ],
+  "color": "svg/f2.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:FIA_Formula_2_Championship_logo_(2026).svg",
+   "licencia": "Public domain"
+  },
+  "foto": "fotos/competiciones/f2.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen_foto": {
+   "url": "https://commons.wikimedia.org/wiki/File:FIA_F2_Austria_2025_Nr._1_Fornaroli.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "Lukas Raich"
+  }
+ },
+ {
+  "id": "dtm",
+  "tipo": "competicion",
+  "nombre": "DTM",
+  "alias": [
+   "DTM",
+   "DEUTSCHE TOURENWAGEN MASTERS",
+   "DTM 2026"
+  ],
+  "color": "svg/dtm.svg",
+  "origen": {
+   "url": "https://de.wikipedia.org/wiki/Datei:DTM_2024_logo.svg",
+   "licencia": "Logo (de.wikipedia: sin altura de creación)"
+  },
+  "pais": "de",
+  "mono": {
+   "modo": "solo",
+   "tinta": [
+    "#fccc04"
+   ],
+   "tolerancia": 90
+  },
+  "foto": "fotos/competiciones/dtm.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen_foto": {
+   "url": "https://commons.wikimedia.org/wiki/File:2025-04-26_Motorsport,_DTM,_Oschersleben_STP_3070.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "Steffen Prößdorf"
+  }
+ },
+ {
+  "id": "extreme-e",
+  "tipo": "competicion",
+  "nombre": "Extreme E",
+  "alias": [
+   "EXTREME E",
+   "EXTREME-E",
+   "EXTREME E CHAMPIONSHIP"
+  ],
+  "color": "svg/extreme-e.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Extreme_E_logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "eurocup",
+  "tipo": "competicion",
+  "nombre": "BKT EuroCup",
+  "alias": [
+   "EUROCUP",
+   "BKT EUROCUP",
+   "EUROCOPA",
+   "EUROCUP BASKETBALL",
+   "7DAYS EUROCUP",
+   "ULEB EUROCUP"
+  ],
+  "color": "svg/eurocup.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:EuroCup_Basketball_logo.svg",
+   "licencia": "Fair use"
+  }
+ },
+ {
+  "id": "basketball-champions-league",
+  "tipo": "competicion",
+  "nombre": "Basketball Champions League",
+  "alias": [
+   "BASKETBALL CHAMPIONS LEAGUE",
+   "BCL",
+   "FIBA BASKETBALL CHAMPIONS LEAGUE",
+   "CHAMPIONS LEAGUE DE BALONCESTO",
+   "LIGA DE CAMPEONES FIBA",
+   "CHAMPIONS LEAGUE FIBA"
+  ],
+  "color": "svg/basketball-champions-league.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Basketball_Champions_League_logo.svg",
+   "licencia": "Fair use"
+  }
+ },
+ {
+  "id": "wnba",
+  "tipo": "competicion",
+  "nombre": "WNBA",
+  "alias": [
+   "WNBA",
+   "WOMEN'S NATIONAL BASKETBALL ASSOCIATION",
+   "WOMENS NATIONAL BASKETBALL ASSOCIATION"
+  ],
+  "color": "svg/wnba.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:WNBA_logo.svg",
+   "licencia": "Fair use"
+  },
+  "pais": "us"
+ },
+ {
+  "id": "eurobasket",
+  "tipo": "competicion",
+  "nombre": "FIBA EuroBasket",
+  "alias": [
+   "EUROBASKET",
+   "FIBA EUROBASKET",
+   "EUROBASKET FEMENINO",
+   "WOMEN'S EUROBASKET",
+   "EUROPEO DE BALONCESTO",
+   "CAMPEONATO DE EUROPA DE BALONCESTO"
+  ],
+  "color": "svg/eurobasket.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:FIBA_EuroBasket_logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "mundial-baloncesto",
+  "tipo": "competicion",
+  "nombre": "Copa del Mundo de Baloncesto FIBA",
+  "alias": [
+   "MUNDIAL DE BALONCESTO",
+   "COPA DEL MUNDO DE BALONCESTO",
+   "COPA DEL MUNDO FIBA",
+   "FIBA BASKETBALL WORLD CUP",
+   "FIBA WORLD CUP",
+   "BASKETBALL WORLD CUP",
+   "MUNDIAL FIBA",
+   "CLASIFICACION MUNDIAL FIBA",
+   "FIBA WORLD CUP QUALIFIERS"
+  ],
+  "color": "svg/mundial-baloncesto.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:FIBA_Basketball_World_Cup_logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "liga-femenina-endesa",
+  "tipo": "competicion",
+  "nombre": "Liga Femenina Endesa",
+  "alias": [
+   "LIGA FEMENINA ENDESA",
+   "LF ENDESA",
+   "LIGA FEMENINA",
+   "LIGA FEMENINA DE BALONCESTO",
+   "LF1"
+  ],
+  "color": "svg/liga-femenina-endesa.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Liga_Femenina_Endesa.svg",
+   "licencia": "Fair use"
+  },
+  "pais": "es"
+ },
+ {
+  "id": "vnl",
+  "tipo": "competicion",
+  "nombre": "Volleyball Nations League",
+  "alias": [
+   "VNL",
+   "VOLLEYBALL NATIONS LEAGUE",
+   "LIGA DE NACIONES DE VOLEIBOL",
+   "LIGA DE NACIONES DE VOLEY",
+   "LIGA DE NACIONES FIVB",
+   "FIVB VOLLEYBALL NATIONS LEAGUE"
+  ],
+  "color": "svg/vnl.svg",
+  "mono_desde": "svg/vnl-blanco.svg",
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#000000"
+   ],
+   "tolerancia": 200
+  },
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Volleyball_Nations_League_Logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "mundial-rugby",
+  "tipo": "competicion",
+  "nombre": "Copa del Mundo de Rugby",
+  "alias": [
+   "MUNDIAL DE RUGBY",
+   "COPA DEL MUNDO DE RUGBY",
+   "RUGBY WORLD CUP",
+   "RWC",
+   "COPA MUNDIAL DE RUGBY"
+  ],
+  "color": "svg/mundial-rugby.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Rugby_World_Cup_footer_logo_(post-2023).svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "futsal-champions",
+  "tipo": "competicion",
+  "nombre": "UEFA Futsal Champions League",
+  "alias": [
+   "UEFA FUTSAL CHAMPIONS LEAGUE",
+   "FUTSAL CHAMPIONS LEAGUE",
+   "CHAMPIONS LEAGUE DE FUTBOL SALA",
+   "CHAMPIONS DE FUTBOL SALA",
+   "LIGA DE CAMPEONES DE FUTBOL SALA",
+   "UEFA FUTSAL CUP"
+  ],
+  "color": "svg/futsal-champions.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:UEFA_Futsal_Champions_League_logo.svg",
+   "licencia": "Fair use"
+  }
+ },
+ {
+  "id": "mls",
+  "tipo": "competicion",
+  "nombre": "MLS",
+  "alias": [
+   "MLS",
+   "MAJOR LEAGUE SOCCER",
+   "USA MLS",
+   "LIGA MLS",
+   "MLS IS BACK",
+   "MLS CUP"
+  ],
+  "color": "svg/mls.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Major_League_Soccer_logo.svg",
+   "licencia": "Fair use"
+  },
+  "pais": "us",
+  "mono_desde": "svg/mls-blanco.svg",
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#000000"
+   ],
+   "tolerancia": 200
+  }
+ },
+ {
+  "id": "liga-asobal",
+  "tipo": "competicion",
+  "nombre": "Liga ASOBAL",
+  "alias": [
+   "LIGA ASOBAL",
+   "ASOBAL",
+   "LIGA PLENITUDE ASOBAL"
+  ],
+  "color": "png/competiciones/liga-asobal.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/league/badge/gktgiq1568314160.png",
+   "licencia": "TheSportsDB"
+  },
+  "pais": "es"
+ },
+ {
+  "id": "copa-del-rey-acb",
+  "tipo": "competicion",
+  "nombre": "Copa del Rey de baloncesto",
+  "alias": [
+   "COPA DEL REY ACB",
+   "COPA DEL REY DE BALONCESTO",
+   "COPA DEL REY MOVISTAR"
+  ],
+  "color": "png/competiciones/copa-del-rey-acb.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/league/badge/yzvlm71674667018.png",
+   "licencia": "TheSportsDB"
+  },
+  "pais": "es",
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#ffffff"
+   ],
+   "tolerancia": 110
+  }
+ },
+ {
+  "id": "monte-carlo",
+  "tipo": "competicion",
+  "nombre": "Rolex Monte-Carlo Masters",
+  "alias": [
+   "MONTE-CARLO MASTERS",
+   "MONTE CARLO MASTERS",
+   "ROLEX MONTE-CARLO MASTERS",
+   "MASTERS DE MONTECARLO",
+   "MASTERS 1000 DE MONTECARLO",
+   "ATP MONTECARLO",
+   "MONTE CARLO",
+   "MONTECARLO"
+  ],
+  "color": "svg/monte-carlo.svg",
+  "origen": {
+   "url": "https://de.wikipedia.org/wiki/Datei:Logo_Masters_Monte_Carlo.svg",
+   "licencia": "Logo"
+  },
+  "pais": "mc",
+  "mono_desde": "svg/monte-carlo-blanco.svg",
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#000000"
+   ],
+   "tolerancia": 200
+  }
+ },
+ {
+  "id": "cincinnati",
+  "tipo": "competicion",
+  "nombre": "Cincinnati Open",
+  "alias": [
+   "CINCINNATI OPEN",
+   "MASTERS DE CINCINNATI",
+   "MASTERS 1000 DE CINCINNATI",
+   "WESTERN & SOUTHERN OPEN",
+   "ATP CINCINNATI",
+   "WTA CINCINNATI",
+   "CINCINNATI"
+  ],
+  "color": "svg/cincinnati.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Cincinnati_Open_logo.svg",
+   "licencia": "Fair use"
+  },
+  "pais": "us"
+ },
+ {
+  "id": "madrid-open",
+  "tipo": "competicion",
+  "nombre": "Mutua Madrid Open",
+  "alias": [
+   "MUTUA MADRID OPEN",
+   "MADRID OPEN",
+   "MASTERS DE MADRID",
+   "MASTERS 1000 DE MADRID",
+   "MUTUA MADRID OPEN ATP",
+   "MUTUA MADRID OPEN WTA",
+   "ATP MADRID",
+   "WTA MADRID",
+   "OPEN DE MADRID"
+  ],
+  "color": "svg/madrid-open.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Logo_Masters_Madrid.svg",
+   "licencia": "Public domain"
+  },
+  "pais": "es"
+ },
+ {
+  "id": "billie-jean-king-cup",
+  "tipo": "competicion",
+  "nombre": "Billie Jean King Cup",
+  "alias": [
+   "BILLIE JEAN KING CUP",
+   "COPA BILLIE JEAN KING",
+   "BJK CUP",
+   "BILLIE JEAN KING CUP FINALS",
+   "FINALES BILLIE JEAN KING CUP",
+   "COPA FEDERACION",
+   "FED CUP"
+  ],
+  "color": "svg/billie-jean-king-cup.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Billie_Jean_King_Cup_Logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "wwe",
+  "tipo": "competicion",
+  "nombre": "WWE",
+  "alias": [
+   "WWE",
+   "WWE RAW",
+   "WWE SMACKDOWN",
+   "RAW",
+   "SMACKDOWN",
+   "WWE NXT",
+   "LUCHA LIBRE WWE",
+   "WORLD WRESTLING ENTERTAINMENT"
+  ],
+  "color": "svg/wwe.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:WWE_Official_Logo.svg",
+   "licencia": "Public domain"
+  },
+  "pais": "us",
+  "mono_desde": "svg/wwe-blanco.svg",
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#000000"
+   ],
+   "tolerancia": 200
+  }
+ },
+ {
+  "id": "liv-golf",
+  "tipo": "competicion",
+  "nombre": "LIV Golf",
+  "alias": [
+   "LIV GOLF",
+   "LIV GOLF LEAGUE"
+  ],
+  "color": "svg/liv-golf.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:LIV_golf_logo.svg",
+   "licencia": "PD"
+  },
+  "mono": {
+   "modo": "silueta"
+  }
+ },
+ {
+  "id": "lpga",
+  "tipo": "competicion",
+  "nombre": "LPGA Tour",
+  "alias": [
+   "LPGA",
+   "LPGA TOUR",
+   "CIRCUITO LPGA"
+  ],
+  "color": "svg/lpga.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Ladies_Professional_Golf_Association.svg",
+   "licencia": "Fair use"
+  },
+  "pais": "us",
+  "mono_desde": "svg/lpga-blanco.svg",
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#000000"
+   ],
+   "tolerancia": 200
+  }
+ },
+ {
+  "id": "ryder-cup",
+  "tipo": "competicion",
+  "nombre": "Ryder Cup",
+  "alias": [
+   "RYDER CUP",
+   "COPA RYDER"
+  ],
+  "color": "svg/ryder-cup.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:RyderCupLogo.svg",
+   "licencia": "Fair use"
+  },
+  "mono_desde": "svg/ryder-cup-blanco.svg",
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#000000"
+   ],
+   "tolerancia": 60
+  }
+ },
+ {
+  "id": "uci",
+  "tipo": "competicion",
+  "nombre": "UCI",
+  "alias": [
+   "UCI",
+   "UNION CYCLISTE INTERNATIONALE",
+   "UNION CICLISTA INTERNACIONAL",
+   "MUNDIAL DE CICLISMO",
+   "CAMPEONATO DEL MUNDO DE CICLISMO",
+   "UCI WORLD CHAMPIONSHIPS",
+   "COPA DEL MUNDO UCI",
+   "UCI WORLD CUP"
+  ],
+  "color": "svg/uci.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:UCI_Logo_2015.svg",
+   "licencia": "Public domain"
+  },
+  "mono": {
+   "modo": "auto",
+   "tinta": [
+    "#1e76bd",
+    "#c7203c",
+    "#000000",
+    "#f8df00",
+    "#35b24a"
+   ]
+  }
+ },
+ {
+  "id": "milan-san-remo",
+  "tipo": "competicion",
+  "nombre": "Milán-San Remo",
+  "alias": [
+   "MILAN-SAN REMO",
+   "MILAN SAN REMO",
+   "MILAN-SANREMO",
+   "MILANO-SANREMO",
+   "MILÁN-SAN REMO"
+  ],
+  "color": "svg/milan-san-remo.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Milan%E2%80%93San_Remo_logo.svg",
+   "licencia": "Fair use"
+  },
+  "pais": "it",
+  "mono": {
+   "modo": "silueta"
+  }
+ },
+ {
+  "id": "lieja",
+  "tipo": "competicion",
+  "nombre": "Lieja-Bastoña-Lieja",
+  "alias": [
+   "LIEJA-BASTOÑA-LIEJA",
+   "LIEJA BASTOÑA LIEJA",
+   "LIEGE-BASTOGNE-LIEGE",
+   "LIÈGE-BASTOGNE-LIÈGE",
+   "LIEJA"
+  ],
+  "color": "svg/lieja.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge%E2%80%93Bastogne%E2%80%93Li%C3%A8ge_logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "lombardia",
+  "tipo": "competicion",
+  "nombre": "Il Lombardia",
+  "alias": [
+   "IL LOMBARDIA",
+   "GIRO DE LOMBARDIA",
+   "GIRO DI LOMBARDIA",
+   "VUELTA A LOMBARDIA"
+  ],
+  "color": "svg/lombardia.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Il_Lombardia.svg",
+   "licencia": "Public domain"
+  },
+  "pais": "it",
+  "mono_desde": "svg/lombardia-blanco.svg",
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#000000"
+   ],
+   "tolerancia": 60
+  }
+ },
+ {
+  "id": "volta-catalunya",
+  "tipo": "competicion",
+  "nombre": "Volta a Catalunya",
+  "alias": [
+   "VOLTA A CATALUNYA",
+   "VOLTA CICLISTA A CATALUNYA",
+   "VUELTA A CATALUÑA"
+  ],
+  "color": "svg/volta-catalunya.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Volta_Ciclista_a_Catalunya_Logo.svg",
+   "licencia": "Public domain"
+  },
+  "pais": "es",
+  "mono": {
+   "modo": "silueta"
+  }
+ },
+ {
+  "id": "tour-femenino",
+  "tipo": "competicion",
+  "nombre": "Tour de France Femmes",
+  "alias": [
+   "TOUR DE FRANCE FEMMES",
+   "TOUR DE FRANCIA FEMENINO",
+   "TOUR FEMENINO",
+   "TOUR DE FRANCE FEMMES AVEC ZWIFT"
+  ],
+  "color": "svg/tour-femenino.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Tour_de_France_Femmes_official_logo.svg",
+   "licencia": "Public domain"
+  },
+  "pais": "fr",
+  "mono_desde": "svg/tour-femenino-blanco.svg",
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#000000"
+   ],
+   "tolerancia": 60
+  }
+ },
+ {
+  "id": "diamond-league",
+  "tipo": "competicion",
+  "nombre": "Wanda Diamond League",
+  "alias": [
+   "DIAMOND LEAGUE",
+   "WANDA DIAMOND LEAGUE",
+   "LIGA DE DIAMANTE",
+   "DIAMOND LEAGUE ATLETISMO"
+  ],
+  "color": "svg/diamond-league.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Diamond_League_logo.svg",
+   "licencia": "Public domain"
+  },
+  "mono": {
+   "modo": "silueta"
+  }
+ },
+ {
+  "id": "world-athletics",
+  "tipo": "competicion",
+  "nombre": "World Athletics",
+  "alias": [
+   "WORLD ATHLETICS",
+   "MUNDIAL DE ATLETISMO",
+   "CAMPEONATO DEL MUNDO DE ATLETISMO",
+   "WORLD ATHLETICS CHAMPIONSHIPS",
+   "MUNDIALES DE ATLETISMO"
+  ],
+  "color": "svg/world-athletics.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:World_Athletics_logo.svg",
+   "licencia": "Public domain"
+  },
+  "mono": {
+   "modo": "silueta"
+  }
+ },
+ {
+  "id": "world-snooker",
+  "tipo": "competicion",
+  "nombre": "World Snooker Tour",
+  "alias": [
+   "WORLD SNOOKER",
+   "WORLD SNOOKER TOUR",
+   "WST",
+   "SNOOKER",
+   "CAMPEONATO DEL MUNDO DE SNOOKER"
+  ],
+  "color": "svg/world-snooker.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:World_Snooker_Tour_logo.svg",
+   "licencia": "Fair use"
+  },
+  "mono": {
+   "modo": "silueta"
+  }
+ },
+ {
+  "id": "pdc",
+  "tipo": "competicion",
+  "nombre": "PDC",
+  "alias": [
+   "PDC",
+   "PROFESSIONAL DARTS CORPORATION",
+   "PDC WORLD DARTS CHAMPIONSHIP",
+   "MUNDIAL DE DARDOS",
+   "PREMIER LEAGUE DARTS"
+  ],
+  "color": "svg/pdc.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Professional_Darts_Corporation_logo.svg",
+   "licencia": "PD"
+  },
+  "mono": {
+   "modo": "silueta"
+  }
+ },
+ {
+  "id": "juegos-olimpicos",
+  "tipo": "competicion",
+  "nombre": "Juegos Olímpicos",
+  "alias": [
+   "JUEGOS OLIMPICOS",
+   "JUEGOS OLÍMPICOS",
+   "OLYMPIC GAMES",
+   "OLIMPIADAS",
+   "JJOO",
+   "OLYMPICS"
+  ],
+  "color": "svg/juegos-olimpicos.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Olympic_rings_without_rims.svg",
+   "licencia": "Public domain"
+  },
+  "mono_desde": "svg/juegos-olimpicos-blanco.svg",
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#000000"
+   ],
+   "tolerancia": 60
+  }
+ },
+ {
+  "id": "ironman",
+  "tipo": "competicion",
+  "nombre": "IRONMAN",
+  "alias": [
+   "IRONMAN",
+   "IRONMAN 70.3",
+   "IRONMAN WORLD CHAMPIONSHIP",
+   "MUNDIAL IRONMAN"
+  ],
+  "color": "svg/ironman.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Ironman_Triathlon_(logo).svg",
+   "licencia": "PD"
+  },
+  "mono": {
+   "modo": "silueta"
+  }
+ },
+ {
+  "id": "tour-de-flandes",
+  "tipo": "competicion",
+  "nombre": "Tour de Flandes",
+  "alias": [
+   "TOUR DE FLANDES",
+   "TOUR OF FLANDERS",
+   "RONDE VAN VLAANDEREN",
+   "RONDE"
+  ],
+  "color": "svg/tour-de-flandes.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:RVV_LOGO_ENG.svg",
+   "licencia": "CC BY-SA 4.0"
+  },
+  "mono_desde": "svg/tour-de-flandes-blanco.svg",
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#000000"
+   ],
+   "tolerancia": 60
+  }
+ },
+ {
+  "id": "paris-roubaix",
+  "tipo": "competicion",
+  "nombre": "Paris-Roubaix",
+  "alias": [
+   "PARIS-ROUBAIX",
+   "PARIS ROUBAIX",
+   "PARÍS-ROUBAIX"
+  ],
+  "color": "svg/paris-roubaix.svg",
+  "origen": {
+   "url": "https://fr.wikipedia.org/wiki/Fichier:Parisroubaix-hdf-logo-2026.svg",
+   "licencia": "Fair use"
+  },
+  "pais": "fr",
+  "mono": {
+   "modo": "silueta"
+  }
+ },
+ {
+  "id": "albert-park",
+  "tipo": "circuito",
+  "nombre": "Albert Park Circuit",
+  "pais": "au",
+  "alias": [
+   "ALBERT PARK CIRCUIT",
+   "ALBERT PARK GRAND PRIX CIRCUIT",
+   "MELBOURNE GRAND PRIX CIRCUIT",
+   "ALBERT PARK",
+   "CIRCUITO DE ALBERT PARK",
+   "F1:GP DE AUSTRALIA"
+  ],
+  "foto": "fotos/circuitos/albert-park.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Melbourne_Grand_Prix_Circuit,_March_22,_2018_SkySat_(cropped).jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "Planet Labs, Inc."
+  }
+ },
+ {
+  "id": "shanghai",
+  "tipo": "circuito",
+  "nombre": "Shanghai International Circuit",
+  "pais": "cn",
+  "alias": [
+   "SHANGHAI INTERNATIONAL CIRCUIT",
+   "CIRCUITO INTERNACIONAL DE SHANGHAI",
+   "SHANGHAI",
+   "F1:GP DE CHINA"
+  ],
+  "foto": "fotos/circuitos/shanghai.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:RTT_2018.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "Ericbenjaming"
+  }
+ },
+ {
+  "id": "suzuka",
+  "tipo": "circuito",
+  "nombre": "Suzuka International Racing Course",
+  "pais": "jp",
+  "alias": [
+   "SUZUKA INTERNATIONAL RACING COURSE",
+   "SUZUKA CIRCUIT",
+   "CIRCUITO DE SUZUKA",
+   "SUZUKA",
+   "F1:GP DE JAPON"
+  ],
+  "foto": "fotos/circuitos/suzuka.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Suzukacircuit_main-straight.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "Wata0929"
+  }
+ },
+ {
+  "id": "sakhir",
+  "tipo": "circuito",
+  "nombre": "Bahrain International Circuit",
+  "pais": "bh",
+  "alias": [
+   "BAHRAIN INTERNATIONAL CIRCUIT",
+   "CIRCUITO INTERNACIONAL DE BAREIN",
+   "CIRCUITO INTERNACIONAL DE BAHREIN",
+   "SAKHIR",
+   "CIRCUITO DE SAKHIR",
+   "F1:GP DE BAREIN",
+   "F1:GP DE BAHREIN"
+  ],
+  "foto": "fotos/circuitos/sakhir.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Bahrain-International-Circuit-curve-19-vip-tower.JPG",
+   "licencia": "CC BY-SA 3.0",
+   "autor": "Sjrake"
+  }
+ },
+ {
+  "id": "jeddah",
+  "tipo": "circuito",
+  "nombre": "Jeddah Corniche Circuit",
+  "pais": "sa",
+  "alias": [
+   "JEDDAH CORNICHE CIRCUIT",
+   "JEDDAH STREET CIRCUIT",
+   "CIRCUITO DE LA CORNISA DE YEDA",
+   "CIRCUITO URBANO DE YEDA",
+   "JEDDAH",
+   "YEDA",
+   "F1:GP DE ARABIA SAUDI",
+   "F1:GP DE ARABIA SAUDITA"
+  ],
+  "foto": "fotos/circuitos/jeddah.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Jeddah_Corniche_Circuit_viewed_from_above.png",
+   "licencia": "CC0",
+   "autor": "GéoFr11"
+  }
+ },
+ {
+  "id": "miami",
+  "tipo": "circuito",
+  "nombre": "Miami International Autodrome",
+  "pais": "us",
+  "alias": [
+   "MIAMI INTERNATIONAL AUTODROME",
+   "AUTODROMO INTERNACIONAL DE MIAMI",
+   "CIRCUITO DE MIAMI",
+   "MIAMI",
+   "F1:GP DE MIAMI"
+  ],
+  "foto": "fotos/circuitos/miami.jpg",
+  "encuadre": [
+   0.5,
+   0.35
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Miami_Grand_Prix_startfinish.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "Bassfish22"
+  }
+ },
+ {
+  "id": "gilles-villeneuve",
+  "tipo": "circuito",
+  "nombre": "Circuit Gilles Villeneuve",
+  "pais": "ca",
+  "alias": [
+   "CIRCUIT GILLES VILLENEUVE",
+   "CIRCUITO GILLES VILLENEUVE",
+   "GILLES VILLENEUVE",
+   "MONTREAL",
+   "F1:GP DE CANADA"
+  ],
+  "foto": "fotos/circuitos/gilles-villeneuve.jpg",
+  "encuadre": [
+   0.5,
+   0.0
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Circuit_Gilles_Villeneuve_Hairpin.jpg",
+   "licencia": "CC BY 2.0",
+   "autor": "magicfab"
+  }
+ },
+ {
+  "id": "monaco",
+  "tipo": "circuito",
+  "nombre": "Circuit de Monaco",
+  "pais": "mc",
+  "alias": [
+   "CIRCUIT DE MONACO",
+   "CIRCUITO DE MONACO",
+   "MONACO",
+   "MONTE CARLO",
+   "MONTECARLO",
+   "F1:GP DE MONACO"
+  ],
+  "foto": "fotos/circuitos/monaco.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:MONACO_FORMULA_1_TURN_1_-_panoramio.jpg",
+   "licencia": "CC BY 3.0",
+   "autor": "otterboris"
+  }
+ },
+ {
+  "id": "barcelona-catalunya",
+  "tipo": "circuito",
+  "nombre": "Circuit de Barcelona-Catalunya",
+  "pais": "es",
+  "alias": [
+   "CIRCUIT DE BARCELONA CATALUNYA",
+   "CIRCUIT DE CATALUNYA",
+   "CIRCUITO DE BARCELONA CATALUNA",
+   "CIRCUITO DE CATALUNA",
+   "MONTMELO",
+   "F1:GP DE BARCELONA CATALUNA",
+   "F1:GP DE BARCELONA CATALUNYA",
+   "F1:GP DE BARCELONA",
+   "F1:GP DE CATALUNA",
+   "MOTOGP:GP DE CATALUNA",
+   "MOTOGP:GP DE CATALUNYA",
+   "MOTOGP:GP DE CATALONIA"
+  ],
+  "foto": "fotos/circuitos/barcelona-catalunya.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:F1_Circuit_de_Catalunya_-_Tribuna.jpg",
+   "licencia": "Public domain",
+   "autor": "Mutari"
+  }
+ },
+ {
+  "id": "red-bull-ring",
+  "tipo": "circuito",
+  "nombre": "Red Bull Ring",
+  "pais": "at",
+  "alias": [
+   "RED BULL RING",
+   "SPIELBERG",
+   "CIRCUITO DE SPIELBERG",
+   "A1 RING",
+   "OSTERREICHRING",
+   "F1:GP DE AUSTRIA",
+   "MOTOGP:GP DE AUSTRIA"
+  ],
+  "foto": "fotos/circuitos/red-bull-ring.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Luftaufnahme_(c)Red_Bull_Ring.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "Vanessa Machelett"
+  }
+ },
+ {
+  "id": "silverstone",
+  "tipo": "circuito",
+  "nombre": "Silverstone Circuit",
+  "pais": "gb",
+  "alias": [
+   "SILVERSTONE CIRCUIT",
+   "CIRCUITO DE SILVERSTONE",
+   "SILVERSTONE",
+   "F1:GP DE GRAN BRETANA",
+   "F1:GP DE REINO UNIDO",
+   "MOTOGP:GP DE GRAN BRETANA",
+   "MOTOGP:GP DE REINO UNIDO"
+  ],
+  "foto": "fotos/circuitos/silverstone.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:McLaren_MP4-16A_2015_McLaren_MP4-16A_shakedown_(21219267118).jpg",
+   "licencia": "CC BY-SA 2.0",
+   "autor": "United Autosports"
+  }
+ },
+ {
+  "id": "spa-francorchamps",
+  "tipo": "circuito",
+  "nombre": "Circuit de Spa-Francorchamps",
+  "pais": "be",
+  "alias": [
+   "CIRCUIT DE SPA FRANCORCHAMPS",
+   "CIRCUITO DE SPA FRANCORCHAMPS",
+   "SPA FRANCORCHAMPS",
+   "SPA",
+   "F1:GP DE BELGICA"
+  ],
+  "foto": "fotos/circuitos/spa-francorchamps.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:2022_4_Hours_of_Spa-Francorchamps_-_Circuit.jpg",
+   "licencia": "CC BY-SA 2.0",
+   "autor": "United Autosports"
+  }
+ },
+ {
+  "id": "hungaroring",
+  "tipo": "circuito",
+  "nombre": "Hungaroring",
+  "pais": "hu",
+  "alias": [
+   "HUNGARORING",
+   "CIRCUITO DE HUNGARORING",
+   "CIRCUITO DE HUNGRIA",
+   "F1:GP DE HUNGRIA"
+  ],
+  "foto": "fotos/circuitos/hungaroring.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Hungaroring_2020.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "VargaA"
+  }
+ },
+ {
+  "id": "zandvoort",
+  "tipo": "circuito",
+  "nombre": "Circuit Zandvoort",
+  "pais": "nl",
+  "alias": [
+   "CIRCUIT ZANDVOORT",
+   "CIRCUIT PARK ZANDVOORT",
+   "CM COM CIRCUIT ZANDVOORT",
+   "CIRCUITO DE ZANDVOORT",
+   "ZANDVOORT",
+   "F1:GP DE PAISES BAJOS",
+   "F1:GP DE LOS PAISES BAJOS",
+   "F1:GP DE HOLANDA"
+  ],
+  "foto": "fotos/circuitos/zandvoort.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Circuit_Zandvoort_motorsport_race_track_in_the_Netherlands_(46940292845).jpg",
+   "licencia": "CC BY 2.0",
+   "autor": "dronepicr"
+  }
+ },
+ {
+  "id": "monza",
+  "tipo": "circuito",
+  "nombre": "Autodromo Nazionale Monza",
+  "pais": "it",
+  "alias": [
+   "AUTODROMO NAZIONALE MONZA",
+   "AUTODROMO NAZIONALE DI MONZA",
+   "MONZA CIRCUIT",
+   "CIRCUITO DE MONZA",
+   "AUTODROMO DE MONZA",
+   "MONZA",
+   "F1:GP DE ITALIA"
+  ],
+  "foto": "fotos/circuitos/monza.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Autodromo_Nazionale_Monza,_April_22,_2018_SkySat_(cropped).jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "Planet Labs, Inc."
+  }
+ },
+ {
+  "id": "baku",
+  "tipo": "circuito",
+  "nombre": "Baku City Circuit",
+  "pais": "az",
+  "alias": [
+   "BAKU CITY CIRCUIT",
+   "BAKU STREET CIRCUIT",
+   "CIRCUITO URBANO DE BAKU",
+   "CIRCUITO DE BAKU",
+   "BAKU",
+   "F1:GP DE AZERBAIYAN"
+  ],
+  "foto": "fotos/circuitos/baku.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Baku_City_Circuit,_April_9,_2018_SkySat.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "Planet Labs, Inc."
+  }
+ },
+ {
+  "id": "marina-bay",
+  "tipo": "circuito",
+  "nombre": "Marina Bay Street Circuit",
+  "pais": "sg",
+  "alias": [
+   "MARINA BAY STREET CIRCUIT",
+   "CIRCUITO URBANO DE MARINA BAY",
+   "CIRCUITO DE MARINA BAY",
+   "MARINA BAY",
+   "SINGAPORE STREET CIRCUIT",
+   "F1:GP DE SINGAPUR"
+  ],
+  "foto": "fotos/circuitos/marina-bay.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Marina_Bay_Street_Circuit,_F1_Pit_Building_--_2019_--_4478.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "Dietmar Rabich"
+  }
+ },
+ {
+  "id": "cota",
+  "tipo": "circuito",
+  "nombre": "Circuit of the Americas",
+  "pais": "us",
+  "alias": [
+   "CIRCUIT OF THE AMERICAS",
+   "CIRCUITO DE LAS AMERICAS",
+   "COTA",
+   "AUSTIN",
+   "F1:GP DE ESTADOS UNIDOS",
+   "F1:GP DE EEUU",
+   "F1:GP DE EE UU",
+   "MOTOGP:GP DE LAS AMERICAS",
+   "MOTOGP:GP DE ESTADOS UNIDOS"
+  ],
+  "foto": "fotos/circuitos/cota.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:CircuitOfTheAmericasAerial-July2015.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "Formulanone"
+  }
+ },
+ {
+  "id": "hermanos-rodriguez",
+  "tipo": "circuito",
+  "nombre": "Autódromo Hermanos Rodríguez",
+  "pais": "mx",
+  "alias": [
+   "AUTODROMO HERMANOS RODRIGUEZ",
+   "HERMANOS RODRIGUEZ",
+   "CIRCUITO HERMANOS RODRIGUEZ",
+   "F1:GP DE MEXICO",
+   "F1:GP DE LA CIUDAD DE MEXICO",
+   "F1:GP DE CIUDAD DE MEXICO",
+   "F1:GP DE MEXICO CITY"
+  ],
+  "foto": "fotos/circuitos/hermanos-rodriguez.jpg",
+  "encuadre": [
+   0.5,
+   1.0
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Formula_1_2016_-i---i-_(30061627393).jpg",
+   "licencia": "CC0",
+   "autor": "Gobierno CDMX"
+  }
+ },
+ {
+  "id": "interlagos",
+  "tipo": "circuito",
+  "nombre": "Autódromo José Carlos Pace",
+  "pais": "br",
+  "alias": [
+   "AUTODROMO JOSE CARLOS PACE",
+   "INTERLAGOS CIRCUIT",
+   "AUTODROMO DE INTERLAGOS",
+   "CIRCUITO DE INTERLAGOS",
+   "INTERLAGOS",
+   "JOSE CARLOS PACE",
+   "F1:GP DE SAO PAULO",
+   "F1:GP DE BRASIL"
+  ],
+  "foto": "fotos/circuitos/interlagos.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_del_Aut%C3%B3dromo_Jos%C3%A9_Carlos_Pace_02.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "ProtoplasmaKid"
+  }
+ },
+ {
+  "id": "las-vegas",
+  "tipo": "circuito",
+  "nombre": "Las Vegas Strip Circuit",
+  "pais": "us",
+  "alias": [
+   "LAS VEGAS STRIP CIRCUIT",
+   "LAS VEGAS STREET CIRCUIT",
+   "CIRCUITO URBANO DE LAS VEGAS",
+   "CIRCUITO DE LAS VEGAS",
+   "LAS VEGAS",
+   "F1:GP DE LAS VEGAS"
+  ],
+  "foto": "fotos/circuitos/las-vegas.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:2024_Las_Vegas_Grand_Prix_at_the_Sphere_-_Saturday,_November_23,_Orbi.jpg",
+   "licencia": "CC BY 4.0",
+   "autor": "Nascar9919"
+  }
+ },
+ {
+  "id": "lusail",
+  "tipo": "circuito",
+  "nombre": "Lusail International Circuit",
+  "pais": "qa",
+  "alias": [
+   "LUSAIL INTERNATIONAL CIRCUIT",
+   "LOSAIL INTERNATIONAL CIRCUIT",
+   "CIRCUITO INTERNACIONAL DE LUSAIL",
+   "CIRCUITO DE LUSAIL",
+   "CIRCUITO DE LOSAIL",
+   "LUSAIL",
+   "LOSAIL",
+   "F1:GP DE CATAR",
+   "F1:GP DE QATAR",
+   "MOTOGP:GP DE CATAR",
+   "MOTOGP:GP DE QATAR"
+  ],
+  "foto": "fotos/circuitos/lusail.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:WTCC_2016,_Qatar.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "Dmitry Racer"
+  }
+ },
+ {
+  "id": "yas-marina",
+  "tipo": "circuito",
+  "nombre": "Yas Marina Circuit",
+  "pais": "ae",
+  "alias": [
+   "YAS MARINA CIRCUIT",
+   "CIRCUITO DE YAS MARINA",
+   "YAS MARINA",
+   "YAS ISLAND",
+   "F1:GP DE ABU DABI",
+   "F1:GP DE ABU DHABI"
+  ],
+  "foto": "fotos/circuitos/yas-marina.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:YasMarina1.jpeg",
+   "licencia": "CC BY-SA 3.0",
+   "autor": "Pi3.124"
+  }
+ },
+ {
+  "id": "imola",
+  "tipo": "circuito",
+  "nombre": "Autodromo Internazionale Enzo e Dino Ferrari",
+  "pais": "it",
+  "alias": [
+   "AUTODROMO INTERNAZIONALE ENZO E DINO FERRARI",
+   "AUTODROMO ENZO E DINO FERRARI",
+   "IMOLA CIRCUIT",
+   "AUTODROMO DE IMOLA",
+   "CIRCUITO DE IMOLA",
+   "IMOLA",
+   "F1:GP DE EMILIA ROMANA",
+   "F1:GP DE LA EMILIA ROMANA",
+   "F1:GP DE EMILIA ROMAGNA",
+   "F1:GP DE MADE IN ITALY Y DE EMILIA ROMANA",
+   "F1:GP DE IMOLA"
+  ],
+  "foto": "fotos/circuitos/imola.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:2025_Emilia_Romagna_Grand_Prix_03.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "Jmmuguerza"
+  }
+ },
+ {
+  "id": "sepang",
+  "tipo": "circuito",
+  "nombre": "Sepang International Circuit",
+  "pais": "my",
+  "alias": [
+   "SEPANG INTERNATIONAL CIRCUIT",
+   "PETRONAS SEPANG INTERNATIONAL CIRCUIT",
+   "CIRCUITO INTERNACIONAL DE SEPANG",
+   "CIRCUITO DE SEPANG",
+   "SEPANG",
+   "F1:GP DE MALASIA",
+   "MOTOGP:GP DE MALASIA"
+  ],
+  "foto": "fotos/circuitos/sepang.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Sepang_tribune.jpg",
+   "licencia": "Public domain",
+   "autor": "Postmortem at Russian Wikipedia"
+  }
+ },
+ {
+  "id": "buriram",
+  "tipo": "circuito",
+  "nombre": "Chang International Circuit",
+  "pais": "th",
+  "alias": [
+   "CHANG INTERNATIONAL CIRCUIT",
+   "BURIRAM INTERNATIONAL CIRCUIT",
+   "CIRCUITO INTERNACIONAL CHANG",
+   "CIRCUITO DE BURIRAM",
+   "BURIRAM",
+   "CHANG",
+   "MOTOGP:GP DE TAILANDIA"
+  ],
+  "foto": "fotos/circuitos/buriram.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Isan,_Mueang_Buri_Ram_District,_Buri_Ram_31000,_Thailand_-_panoramio_(8).jpg",
+   "licencia": "CC BY-SA 3.0",
+   "autor": "::::=UT=::::"
+  }
+ },
+ {
+  "id": "goiania",
+  "tipo": "circuito",
+  "nombre": "Autódromo Internacional Ayrton Senna (Goiânia)",
+  "pais": "br",
+  "alias": [
+   "AUTODROMO INTERNACIONAL AYRTON SENNA",
+   "AUTDROMO INTERNACIONAL AYRTON SENNA",
+   "AUTODROMO INTERNACIONAL DE GOIANIA",
+   "AUTODROMO DE GOIANIA",
+   "CIRCUITO DE GOIANIA",
+   "GOIANIA",
+   "MOTOGP:GP DE BRASIL",
+   "MOTOGP:GP DE GOIANIA"
+  ],
+  "foto": "fotos/circuitos/goiania.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Moto_GP_2026-_Goi%C3%A2nia.jpg",
+   "licencia": "CC BY 4.0",
+   "autor": "Boaventuravinicius"
+  }
+ },
+ {
+  "id": "jerez",
+  "tipo": "circuito",
+  "nombre": "Circuito de Jerez - Ángel Nieto",
+  "pais": "es",
+  "alias": [
+   "CIRCUITO DE JEREZ ANGEL NIETO",
+   "CIRCUITO DE JEREZ",
+   "CIRCUITO PERMANENTE DE JEREZ",
+   "JEREZ ANGEL NIETO CIRCUIT",
+   "JEREZ",
+   "MOTOGP:GP DE ESPANA",
+   "MOTOGP:GP DE JEREZ"
+  ],
+  "foto": "fotos/circuitos/jerez.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Circuito_Jerez_-_20170528_140446.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "El Pantera"
+  }
+ },
+ {
+  "id": "le-mans-bugatti",
+  "tipo": "circuito",
+  "nombre": "Circuit Bugatti",
+  "pais": "fr",
+  "alias": [
+   "CIRCUIT BUGATTI",
+   "BUGATTI CIRCUIT",
+   "CIRCUITO BUGATTI",
+   "CIRCUITO DE LE MANS",
+   "LE MANS",
+   "LE MANS BUGATTI",
+   "MOTOGP:GP DE FRANCIA"
+  ],
+  "foto": "fotos/circuitos/le-mans-bugatti.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Circuit1.jpg",
+   "licencia": "CC BY-SA 2.0",
+   "autor": "duky.duke"
+  }
+ },
+ {
+  "id": "mugello",
+  "tipo": "circuito",
+  "nombre": "Autodromo Internazionale del Mugello",
+  "pais": "it",
+  "alias": [
+   "AUTODROMO INTERNAZIONALE DEL MUGELLO",
+   "MUGELLO CIRCUIT",
+   "CIRCUITO DE MUGELLO",
+   "AUTODROMO DE MUGELLO",
+   "MUGELLO",
+   "MOTOGP:GP DE ITALIA"
+  ],
+  "foto": "fotos/circuitos/mugello.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Ducati_ambience.jpg",
+   "licencia": "CC BY 3.0",
+   "autor": "Mugello circuit press office"
+  }
+ },
+ {
+  "id": "balaton-park",
+  "tipo": "circuito",
+  "nombre": "Balaton Park Circuit",
+  "pais": "hu",
+  "alias": [
+   "BALATON PARK CIRCUIT",
+   "CIRCUITO DE BALATON PARK",
+   "BALATON PARK",
+   "BALATON",
+   "MOTOGP:GP DE HUNGRIA"
+  ],
+  "foto": "fotos/circuitos/balaton-park.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Balaton_Park_Circuit_-_Pitlane.jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "Laszlo Szilagyi"
+  }
+ },
+ {
+  "id": "brno",
+  "tipo": "circuito",
+  "nombre": "Automotodrom Brno",
+  "pais": "cz",
+  "alias": [
+   "AUTOMOTODROM BRNO",
+   "MASARYK CIRCUIT",
+   "MASARYKUV OKRUH",
+   "CIRCUITO DE BRNO",
+   "BRNO CIRCUIT",
+   "BRNO",
+   "MOTOGP:GP DE LA REPUBLICA CHECA",
+   "MOTOGP:GP DE REPUBLICA CHECA",
+   "MOTOGP:GP DE CHEQUIA",
+   "MOTOGP:GP DE CZECHIA"
+  ],
+  "foto": "fotos/circuitos/brno.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Okruh_20180422_072410.jpg",
+   "licencia": "CC0",
+   "autor": "dendrofil"
+  }
+ },
+ {
+  "id": "assen",
+  "tipo": "circuito",
+  "nombre": "TT Circuit Assen",
+  "pais": "nl",
+  "alias": [
+   "TT CIRCUIT ASSEN",
+   "CIRCUITO DE ASSEN",
+   "ASSEN",
+   "MOTOGP:GP DE PAISES BAJOS",
+   "MOTOGP:GP DE LOS PAISES BAJOS",
+   "MOTOGP:GP DE HOLANDA"
+  ],
+  "foto": "fotos/circuitos/assen.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:TT-circuit-Assen0605.jpg",
+   "licencia": "CC BY-SA 3.0",
+   "autor": "Original uploader was Algont at nl.wikipedia"
+  }
+ },
+ {
+  "id": "sachsenring",
+  "tipo": "circuito",
+  "nombre": "Sachsenring",
+  "pais": "de",
+  "alias": [
+   "SACHSENRING",
+   "CIRCUITO DE SACHSENRING",
+   "HOHENSTEIN ERNSTTHAL",
+   "MOTOGP:GP DE ALEMANIA"
+  ],
+  "foto": "fotos/circuitos/sachsenring.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Sachsenring_(view_from_the_southwest).jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "Carsten Steger"
+  }
+ },
+ {
+  "id": "motorland-aragon",
+  "tipo": "circuito",
+  "nombre": "MotorLand Aragón",
+  "pais": "es",
+  "alias": [
+   "MOTORLAND ARAGON",
+   "CIRCUITO DE MOTORLAND ARAGON",
+   "CIUDAD DEL MOTOR DE ARAGON",
+   "MOTORLAND",
+   "ALCANIZ",
+   "MOTOGP:GP DE ARAGON"
+  ],
+  "foto": "fotos/circuitos/motorland-aragon.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Motorland_Arag%C3%B3n._Sacacorchos._2009_World_Series_by_Renault_3.5.jpg",
+   "licencia": "CC BY-SA 3.0",
+   "autor": "Willtron"
+  }
+ },
+ {
+  "id": "misano",
+  "tipo": "circuito",
+  "nombre": "Misano World Circuit Marco Simoncelli",
+  "pais": "sm",
+  "alias": [
+   "MISANO WORLD CIRCUIT MARCO SIMONCELLI",
+   "MISANO WORLD CIRCUIT",
+   "CIRCUITO DE MISANO",
+   "CIRCUITO DE MISANO MARCO SIMONCELLI",
+   "MISANO",
+   "MOTOGP:GP DE SAN MARINO",
+   "MOTOGP:GP DE SAN MARINO Y LA RIVIERA DE RIMINI",
+   "MOTOGP:GP DE SAN MARINO Y DE LA RIVIERA DE RIMINI",
+   "MOTOGP:GP DE SAN MARINO Y RIVIERA DE RIMINI"
+  ],
+  "foto": "fotos/circuitos/misano.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Misano_World_Circuit_Marco_Simoncelli.jpg",
+   "licencia": "CC BY-SA 3.0",
+   "autor": "Toni Pecoraro"
+  }
+ },
+ {
+  "id": "motegi",
+  "tipo": "circuito",
+  "nombre": "Mobility Resort Motegi",
+  "pais": "jp",
+  "alias": [
+   "MOBILITY RESORT MOTEGI",
+   "TWIN RING MOTEGI",
+   "CIRCUITO DE MOTEGI",
+   "MOTEGI",
+   "MOTOGP:GP DE JAPON"
+  ],
+  "foto": "fotos/circuitos/motegi.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Marc_M%C3%A1rquez,_Dani_Pedrosa_and_Michael_Laverty_2013_Motegi.jpeg",
+   "licencia": "CC BY 2.0",
+   "autor": "Box Repsol"
+  }
+ },
+ {
+  "id": "mandalika",
+  "tipo": "circuito",
+  "nombre": "Pertamina Mandalika International Street Circuit",
+  "pais": "id",
+  "alias": [
+   "PERTAMINA MANDALIKA INTERNATIONAL STREET CIRCUIT",
+   "MANDALIKA INTERNATIONAL STREET CIRCUIT",
+   "PERTAMINA MANDALIKA CIRCUIT",
+   "MANDALIKA INTERNATIONAL CIRCUIT",
+   "CIRCUITO DE MANDALIKA",
+   "MANDALIKA",
+   "MOTOGP:GP DE INDONESIA"
+  ],
+  "foto": "fotos/circuitos/mandalika.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:DJI_0677_-_Lombok_Mandalika.jpg",
+   "licencia": "CC0",
+   "autor": "IndoDroneMan"
+  }
+ },
+ {
+  "id": "phillip-island",
+  "tipo": "circuito",
+  "nombre": "Phillip Island Grand Prix Circuit",
+  "pais": "au",
+  "alias": [
+   "PHILLIP ISLAND GRAND PRIX CIRCUIT",
+   "PHILLIP ISLAND CIRCUIT",
+   "CIRCUITO DE PHILLIP ISLAND",
+   "PHILLIP ISLAND",
+   "MOTOGP:GP DE AUSTRALIA"
+  ],
+  "foto": "fotos/circuitos/phillip-island.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:DSC8310_(15588068451).jpg",
+   "licencia": "CC BY 2.0",
+   "autor": "Tom Reynolds from Melbourne, Australia"
+  }
+ },
+ {
+  "id": "portimao",
+  "tipo": "circuito",
+  "nombre": "Autódromo Internacional do Algarve",
+  "pais": "pt",
+  "alias": [
+   "AUTODROMO INTERNACIONAL DO ALGARVE",
+   "ALGARVE INTERNATIONAL CIRCUIT",
+   "CIRCUITO INTERNACIONAL DEL ALGARVE",
+   "CIRCUITO DE PORTIMAO",
+   "PORTIMAO",
+   "ALGARVE",
+   "MOTOGP:GP DE PORTUGAL",
+   "MOTOGP:GP DE ALGARVE"
+  ],
+  "foto": "fotos/circuitos/portimao.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_Internacional_do_Algarve_(2012-09-23),_by_Klugschnacker_in_Wikipedia_(25).JPG",
+   "licencia": "CC BY-SA 3.0",
+   "autor": "Klugschnacker"
+  }
+ },
+ {
+  "id": "ricardo-tormo",
+  "tipo": "circuito",
+  "nombre": "Circuit Ricardo Tormo",
+  "pais": "es",
+  "alias": [
+   "CIRCUIT RICARDO TORMO",
+   "CIRCUIT DE LA COMUNITAT VALENCIANA RICARDO TORMO",
+   "CIRCUIT DE VALENCIA RICARDO TORMO",
+   "CIRCUITO RICARDO TORMO",
+   "CIRCUITO DE LA COMUNIDAD VALENCIANA RICARDO TORMO",
+   "RICARDO TORMO",
+   "CHESTE",
+   "MOTOGP:GP DE LA COMUNITAT VALENCIANA",
+   "MOTOGP:GP DE LA COMUNIDAD VALENCIANA",
+   "MOTOGP:GP DE COMUNITAT VALENCIANA",
+   "MOTOGP:GP DE COMUNIDAD VALENCIANA",
+   "MOTOGP:GP DE VALENCIA"
+  ],
+  "foto": "fotos/circuitos/ricardo-tormo.jpg",
+  "encuadre": [
+   0.5,
+   0.5
+  ],
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:FIM_CEV_Repsol_(9).jpg",
+   "licencia": "CC BY-SA 4.0",
+   "autor": "Sandrasaez"
   }
  }
 ]

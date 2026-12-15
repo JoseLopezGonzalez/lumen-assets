@@ -45,7 +45,11 @@ TYPES = {
     "competicion": {"dir": "competiciones", "canvas": (384, 384), "pad": 0.06, "k": 290, "a": 0.5},
     # Banderas redondas: todas el lienzo entero, y sólo en color (en blanco serían un disco).
     "bandera": {"dir": "banderas", "canvas": (384, 384), "pad": 0.0, "k": 10000, "a": 0.5, "mono": False},
+    # Circuitos: sólo una foto (`foto.jpg`, 16:9), de fondo en las miniaturas de motor. Su país
+    # (`pais`, código ISO) da la bandera.
+    "circuito": {"dir": "circuitos", "canvas": (960, 540), "pad": 0.0, "k": 0, "a": 0.5, "mono": False, "photo_only": True},
 }
+PHOTO = (960, 540)     # foto.jpg; foto-p.jpg a la mitad
 SMALL = 0.5           # la versión pequeña, a la mitad
 WORK = 2400           # lado largo del logo recortado al trabajar la máscara
 INK = {"blanco": (255, 255, 255), "negro": (0, 0, 0)}
@@ -314,9 +318,32 @@ def mono_image(mask: np.ndarray, color) -> Image.Image:
     return out
 
 
+def build_photo(entry: dict, folder: Path):
+    """Una foto de fondo (un circuito, o la genérica de una competición de motor): recortada a
+    16:9 alrededor de `encuadre` ([x, y], de 0 a 1; de serie el centro), en JPEG."""
+    img = Image.open(SRC / entry["foto"]).convert("RGB")
+    fx, fy = entry.get("encuadre", [0.5, 0.5])
+    w, h = img.size
+    ratio = PHOTO[0] / PHOTO[1]
+    cw, ch = (w, round(w / ratio)) if w / h < ratio else (round(h * ratio), h)
+    x0 = min(max(0, round(fx * w - cw / 2)), w - cw)
+    y0 = min(max(0, round(fy * h - ch / 2)), h - ch)
+    img = img.crop((x0, y0, x0 + cw, y0 + ch))
+    folder.mkdir(parents=True, exist_ok=True)
+    img.resize(PHOTO, Image.LANCZOS).save(folder / "foto.jpg", quality=82, optimize=True, progressive=True)
+    img.resize((PHOTO[0] // 2, PHOTO[1] // 2), Image.LANCZOS).save(folder / "foto-p.jpg", quality=80, optimize=True, progressive=True)
+
+
 def build(entry: dict) -> dict:
     t = TYPES[entry["tipo"]]
     folder = DIST / t["dir"] / entry["id"]
+    if t.get("photo_only"):
+        build_photo(entry, folder)
+        out = {k: v for k, v in entry.items() if k in KEEP}
+        out["estilos"] = ["foto"]
+        out["lienzo"] = list(PHOTO)
+        out["_mono"] = None
+        return out
     scale = entry.get("escala", 1.0)
     color = render(SRC / entry["color"], WORK)
     color_img = Image.fromarray(color)
@@ -348,6 +375,9 @@ def build(entry: dict) -> dict:
         out["_mono"] = None
         return out
 
+    if entry.get("foto"):
+        build_photo(entry, folder)
+
     mono_src = color
     if entry.get("mono_desde"):
         mono_src = render(SRC / entry["mono_desde"], WORK)
@@ -357,6 +387,8 @@ def build(entry: dict) -> dict:
         save(placed, folder, style)
         styles.append(style)
 
+    if entry.get("foto"):
+        styles.append("foto")
     out = {k: v for k, v in entry.items() if k in KEEP}
     out["estilos"] = styles
     out["lienzo"] = list(t["canvas"])

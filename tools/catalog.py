@@ -10,11 +10,15 @@ def main():
         t = TYPES[e["tipo"]]
         folder = DIST / t["dir"] / e["id"]
         styles = [s for s in ("color", "negativo", "blanco", "negro") if (folder / f"{s}.png").exists()]
-        if "color" not in styles:
+        if (folder / "foto.jpg").exists():
+            styles.append("foto")
+        if "color" not in styles and not t.get("photo_only"):
             raise SystemExit(f"falta generar {e['id']}")
         out = {k: v for k, v in e.items() if k in KEEP}
         out["estilos"] = styles
         out["lienzo"] = list(t["canvas"])
+        if t.get("photo_only") and "foto" not in styles:
+            raise SystemExit(f"falta generar {e['id']}")
         entries.append(out)
     catalog = {"formato": 1, "base": old["base"],
                "tipos": {k: {"carpeta": v["dir"], "lienzo": list(v["canvas"])} for k, v in TYPES.items()},

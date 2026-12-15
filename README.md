@@ -9,16 +9,21 @@ por jsDelivr:
 ## Qué hay en `dist/`
 
 - 298 canales (`canales/`): 252 de España y 46 internacionales (`pais: int`: CNN, Euronews, BBC, Fox Sports…).
-- 197 escudos (`escudos/`): LaLiga, Segunda, Premier, Serie A, Bundesliga, Ligue 1, las tres
-  competiciones europeas, Liga F y la Champions femenina. Con el id de su escudo en ESPN
-  (`espn`), para casarlos con el calendario, y en `espn_mas` los equipos femeninos que llevan
-  el mismo escudo (los que tienen uno propio son entradas aparte).
-- 41 competiciones (`competiciones/`): fútbol (también Supercopa, Primera Federación, Liga F,
-  Copa de la Reina y la FIFA para los amistosos), F1, MotoGP, baloncesto, tenis, golf,
-  ciclismo, UFC y las ligas de EE. UU.
+- 343 escudos (`escudos/`): LaLiga, Segunda, Primera y Segunda Federación, Premier, Serie A,
+  Bundesliga, Ligue 1, las tres competiciones europeas, Liga F y la Champions femenina. Con el
+  id de su escudo en ESPN (`espn`), para casarlos con el calendario, y en `espn_mas` los equipos
+  femeninos que llevan el mismo escudo (los que tienen uno propio son entradas aparte).
+- 90 competiciones (`competiciones/`): fútbol (también Supercopa, Primera Federación, Liga F,
+  Copa de la Reina y la FIFA para los amistosos), motor (F1, MotoGP, Superbikes, Dakar,
+  WRC, Le Mans…), baloncesto, balonmano, tenis, golf, ciclismo, atletismo, combate (UFC,
+  WWE), snooker, dardos, Juegos Olímpicos y las ligas de EE. UU. 13 de motor llevan además
+  una foto genérica (`foto`, 960×540) para el fondo de su miniatura.
 - 263 banderas (`banderas/`): redondas, de [circle-flags](https://github.com/HatScripts/circle-flags)
   (MIT). Id = código ISO (`gb-eng` para Inglaterra), con `espn` (id de la selección) y
   `espn_codigo` (el nombre de su bandera en ESPN). Sólo estilo `color`, lienzo 384×384.
+- 41 circuitos (`circuitos/`) de F1 y MotoGP: sólo `foto` (960×540, de Wikimedia Commons con
+  su licencia en `fuentes/entradas.json`), con el país (`pais`, para la bandera) y en `alias`
+  los nombres con que lo dan los calendarios y `SERIE:GP DE …` (`F1:GP DE MALASIA`).
 
 `catalogo.json` lista cada entrada (id, tipo, nombre oficial, alias con los que sale en las
 listas, país y estilos que tiene). Cada imagen está en `dist/<carpeta del tipo>/<id>/`:
@@ -29,6 +34,7 @@ listas, país y estilos que tiene). Cada imagen está en `dist/<carpeta del tipo
 | `negativo` | la versión de la marca para fondo oscuro | si la hay |
 | `blanco` | un solo color, con huecos (cada zona es tinta o hueco, nunca media opacidad) | siempre (salvo banderas) |
 | `negro` | lo mismo en negro, de la misma máscara | siempre (salvo banderas) |
+| `foto` | una foto de fondo, `foto.jpg` (circuitos y algunas competiciones de motor) | si la hay |
 
 `<estilo>.png` es el grande y `<estilo>-p.png` el pequeño (la mitad). Todos los de un tipo
 tienen el mismo lienzo (canales 512×256, escudos, competiciones y banderas 384×384) y los cuatro
