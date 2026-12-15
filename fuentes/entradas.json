@@ -3638,7 +3638,8 @@
    "AT. MADRID",
    "ATLÉTICO",
    "ATLÉTICO MADRID",
-   "ATL"
+   "ATL",
+   "ATLETICO MADRILENO"
   ],
   "color": "svg/atletico-madrid.svg",
   "origen": {
@@ -3658,7 +3659,9 @@
   "alias": [
    "GETAFE",
    "GETAFE CF",
-   "GET"
+   "GET",
+   "GETAFE B",
+   "GETAFE CF B"
   ],
   "color": "svg/getafe.svg",
   "origen": {
@@ -3690,7 +3693,8 @@
   "nombre": "Alavés",
   "pais": "es",
   "alias": [
-   "ALAVÉS"
+   "ALAVÉS",
+   "DEPORTIVO ALAVES"
   ],
   "espn": "96",
   "color": "png/escudos/alaves.png",
@@ -3710,7 +3714,8 @@
   "alias": [
    "ATHLETIC CLUB",
    "ATHLETIC",
-   "ATH"
+   "ATH",
+   "ATHLETIC BILBAO"
   ],
   "espn": "93",
   "color": "png/escudos/athletic-club.png",
@@ -3747,7 +3752,9 @@
   "alias": [
    "DEPORTIVO LA CORUÑA",
    "DEPORTIVO",
-   "DEP"
+   "DEP",
+   "DEPORTIVO A CORUNA",
+   "DEPORTIVO DE A CORUNA"
   ],
   "espn": "90",
   "color": "png/escudos/deportivo.png",
@@ -3766,7 +3773,8 @@
   "pais": "es",
   "alias": [
    "ELCHE",
-   "ELC"
+   "ELC",
+   "ELCHE CF"
   ],
   "espn": "3751",
   "color": "png/escudos/elche.png",
@@ -3782,7 +3790,10 @@
   "pais": "es",
   "alias": [
    "ESPANYOL",
-   "ESP"
+   "ESP",
+   "ESPANYOL B",
+   "RCD ESPANYOL B",
+   "RCD ESPANYOL"
   ],
   "espn": "88",
   "color": "png/escudos/espanyol.png",
@@ -3801,7 +3812,8 @@
   "pais": "es",
   "alias": [
    "LEVANTE",
-   "LEV"
+   "LEV",
+   "LEVANTE UD"
   ],
   "espn": "1538",
   "color": "png/escudos/levante.png",
@@ -3818,7 +3830,8 @@
   "pais": "es",
   "alias": [
    "MÁLAGA",
-   "MGA"
+   "MGA",
+   "MALAGA CF"
   ],
   "espn": "99",
   "color": "png/escudos/malaga.png",
@@ -3834,7 +3847,10 @@
   "pais": "es",
   "alias": [
    "OSASUNA",
-   "OSA"
+   "OSA",
+   "OSASUNA B",
+   "CA OSASUNA B",
+   "CA OSASUNA"
   ],
   "espn": "97",
   "color": "png/escudos/osasuna.png",
@@ -3852,7 +3868,8 @@
   "alias": [
    "RACING SANTANDER",
    "RACING",
-   "RAC"
+   "RAC",
+   "RACING DE SANTANDER"
   ],
   "espn": "87",
   "color": "png/escudos/racing-santander.png",
@@ -3942,7 +3959,8 @@
   "pais": "es",
   "alias": [
    "VALENCIA",
-   "VAL"
+   "VAL",
+   "VALENCIA CF"
   ],
   "espn": "94",
   "color": "png/escudos/valencia.png",
@@ -3962,7 +3980,10 @@
   "pais": "es",
   "alias": [
    "VILLARREAL",
-   "VLR"
+   "VLR",
+   "VILLARREAL B",
+   "VILLARREAL CF B",
+   "VILLARREAL CF"
   ],
   "espn": "102",
   "color": "png/escudos/villarreal.png",
@@ -3977,7 +3998,8 @@
   "nombre": "Albacete",
   "pais": "es",
   "alias": [
-   "ALBACETE"
+   "ALBACETE",
+   "ALBACETE BALOMPIE"
   ],
   "espn": "2737",
   "color": "png/escudos/albacete.png",
@@ -3993,7 +4015,8 @@
   "pais": "es",
   "alias": [
    "ALMERÍA",
-   "ALM"
+   "ALM",
+   "UD ALMERIA"
   ],
   "espn": "6832",
   "color": "png/escudos/almeria.png",
@@ -4009,7 +4032,8 @@
   "pais": "es",
   "alias": [
    "BURGOS",
-   "BUR"
+   "BUR",
+   "BURGOS CF"
   ],
   "espn": "12597",
   "color": "png/escudos/burgos.png",
@@ -4024,7 +4048,10 @@
   "nombre": "CD Sabadell",
   "pais": "es",
   "alias": [
-   "CD SABADELL"
+   "CD SABADELL",
+   "SABADELL",
+   "CE SABADELL FC",
+   "CE SABADELL"
   ],
   "espn": "11487",
   "color": "png/escudos/sabadell.png",
@@ -4040,7 +4067,10 @@
   "pais": "es",
   "alias": [
    "CASTELLÓN",
-   "CAS"
+   "CAS",
+   "CASTELLON B",
+   "CD CASTELLON B",
+   "CD CASTELLON"
   ],
   "espn": "4438",
   "color": "png/escudos/castellon.png",
@@ -4056,7 +4086,8 @@
   "pais": "es",
   "alias": [
    "CEUTA",
-   "CEU"
+   "CEU",
+   "AD CEUTA FC"
   ],
   "espn": "5404",
   "color": "png/escudos/ceuta.png",
@@ -4072,7 +4103,8 @@
   "pais": "es",
   "alias": [
    "CÁDIZ",
-   "CAD"
+   "CAD",
+   "CADIZ CF"
   ],
   "espn": "3842",
   "color": "png/escudos/cadiz.png",
@@ -4088,7 +4120,8 @@
   "pais": "es",
   "alias": [
    "CÓRDOBA",
-   "COR"
+   "COR",
+   "CORDOBA CF"
   ],
   "espn": "8447",
   "color": "png/escudos/cordoba.png",
@@ -4104,7 +4137,10 @@
   "pais": "es",
   "alias": [
    "EIBAR",
-   "EIB"
+   "EIB",
+   "EIBAR B",
+   "SD EIBAR B",
+   "SD EIBAR"
   ],
   "espn": "3752",
   "color": "png/escudos/eibar.png",
@@ -4123,7 +4159,8 @@
   "pais": "es",
   "alias": [
    "ELDENSE",
-   "ELD"
+   "ELD",
+   "CD ELDENSE"
   ],
   "espn": "7320",
   "color": "png/escudos/eldense.png",
@@ -4155,7 +4192,10 @@
   "pais": "es",
   "alias": [
    "GIRONA",
-   "GIR"
+   "GIR",
+   "GIRONA B",
+   "GIRONA FC B",
+   "GIRONA FC"
   ],
   "espn": "9812",
   "color": "png/escudos/girona.png",
@@ -4171,7 +4211,8 @@
   "pais": "es",
   "alias": [
    "GRANADA",
-   "GRN"
+   "GRN",
+   "GRANADA CF"
   ],
   "espn": "3747",
   "color": "png/escudos/granada.png",
@@ -4190,7 +4231,8 @@
   "pais": "es",
   "alias": [
    "LAS PALMAS",
-   "PAL"
+   "PAL",
+   "UD LAS PALMAS"
   ],
   "espn": "98",
   "color": "png/escudos/las-palmas.png",
@@ -4206,7 +4248,8 @@
   "pais": "es",
   "alias": [
    "MALLORCA",
-   "MLA"
+   "MLA",
+   "RCD MALLORCA"
   ],
   "espn": "84",
   "color": "png/escudos/mallorca.png",
@@ -4240,7 +4283,8 @@
   "pais": "es",
   "alias": [
    "REAL OVIEDO",
-   "OVI"
+   "OVI",
+   "OVIEDO"
   ],
   "espn": "92",
   "color": "png/escudos/real-oviedo.png",
@@ -4291,7 +4335,8 @@
    "SPORTING GIJÓN",
    "SPORTING",
    "GIJÓN",
-   "GIJ"
+   "GIJ",
+   "SPORTING DE GIJON"
   ],
   "espn": "3788",
   "color": "png/escudos/sporting-gijon.png",
@@ -4307,7 +4352,10 @@
   "pais": "es",
   "alias": [
    "TENERIFE",
-   "TEN"
+   "TEN",
+   "TENERIFE B",
+   "CD TENERIFE B",
+   "CD TENERIFE"
   ],
   "espn": "245",
   "color": "png/escudos/tenerife.png",
@@ -4906,6 +4954,9 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:UEFA_Conference_League_full_logo_(2024_version).svg",
    "licencia": "Public domain"
+  },
+  "mono": {
+   "modo": "silueta"
   }
  },
  {
@@ -12349,5 +12400,2316 @@
    "licencia": "Public domain"
   },
   "pais": "es"
+ },
+ {
+  "id": "arenas-club",
+  "tipo": "escudo",
+  "nombre": "Arenas Club",
+  "pais": "es",
+  "alias": [
+   "ARENAS CLUB",
+   "ARENAS",
+   "ARENAS CLUB DE GETXO",
+   "ARENAS GETXO"
+  ],
+  "color": "png/escudos/arenas-club.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/1uvr7x1579897294.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "real-aviles-industrial",
+  "tipo": "escudo",
+  "nombre": "Real Avilés Industrial",
+  "pais": "es",
+  "alias": [
+   "REAL AVILES INDUSTRIAL",
+   "AVILES INDUSTRIAL",
+   "REAL AVILES INDUSTRIAL CF",
+   "REAL AVILES INDUSTRIAL CLUB DE FUTBOL"
+  ],
+  "color": "png/escudos/real-aviles-industrial.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/1gcrxj1690066003.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "barakaldo",
+  "tipo": "escudo",
+  "nombre": "Barakaldo",
+  "pais": "es",
+  "alias": [
+   "BARAKALDO",
+   "BARAKALDO CF"
+  ],
+  "color": "png/escudos/barakaldo.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/v6ugnf1578747360.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "athletic-bilbao-b",
+  "tipo": "escudo",
+  "nombre": "Athletic Bilbao B",
+  "pais": "es",
+  "alias": [
+   "ATHLETIC BILBAO B",
+   "BILBAO ATHLETIC"
+  ],
+  "color": "png/escudos/athletic-bilbao-b.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/cnx27v1639482370.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "cacereno",
+  "tipo": "escudo",
+  "nombre": "Cacereño",
+  "pais": "es",
+  "alias": [
+   "CACERENO",
+   "CP CACERENO"
+  ],
+  "color": "png/escudos/cacereno.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/n5s7sy1578745609.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "cd-coria",
+  "tipo": "escudo",
+  "nombre": "CD Coria",
+  "pais": "es",
+  "alias": [
+   "CD CORIA",
+   "CORIA"
+  ],
+  "color": "png/escudos/cd-coria.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/oycfpo1677473267.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "deportivo-fabril",
+  "tipo": "escudo",
+  "nombre": "Deportivo Fabril",
+  "pais": "es",
+  "alias": [
+   "DEPORTIVO FABRIL",
+   "DEPORTIVO B",
+   "DEPORTIVO LA CORUNA II",
+   "DEPORTIVO LA CORUNA B"
+  ],
+  "color": "png/escudos/deportivo-fabril.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/js3j841783013173.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "extremadura",
+  "tipo": "escudo",
+  "nombre": "Extremadura",
+  "pais": "es",
+  "alias": [
+   "EXTREMADURA",
+   "CD EXTREMADURA",
+   "CLUB DEPORTIVO EXTREMADURA"
+  ],
+  "color": "png/escudos/extremadura.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/ye7j261736043777.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "ud-logrones",
+  "tipo": "escudo",
+  "nombre": "UD Logroñés",
+  "pais": "es",
+  "alias": [
+   "UD LOGRONES"
+  ],
+  "color": "png/escudos/ud-logrones.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/pj3z291751177699.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "lugo",
+  "tipo": "escudo",
+  "nombre": "Lugo",
+  "pais": "es",
+  "alias": [
+   "LUGO",
+   "CD LUGO",
+   "DEPORTIVO LUGO"
+  ],
+  "color": "png/escudos/lugo.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/iwnbbw1616444140.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "merida",
+  "tipo": "escudo",
+  "nombre": "Mérida",
+  "pais": "es",
+  "alias": [
+   "MERIDA",
+   "MERIDA AD",
+   "ASOCIACION DEPORTIVA MERIDA"
+  ],
+  "color": "png/escudos/merida.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/x2o62u1718211663.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "mirandes",
+  "tipo": "escudo",
+  "nombre": "Mirandés",
+  "pais": "es",
+  "alias": [
+   "MIRANDES",
+   "CD MIRANDES",
+   "CLUB DEPORTIVO MIRANDES"
+  ],
+  "color": "png/escudos/mirandes.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/xjeaa21625677345.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "ud-ourense",
+  "tipo": "escudo",
+  "nombre": "UD Ourense",
+  "pais": "es",
+  "alias": [
+   "UD OURENSE",
+   "UNION DEPORTIVA OURENSE"
+  ],
+  "color": "png/escudos/ud-ourense.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/q1c9cv1734456934.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "ponferradina",
+  "tipo": "escudo",
+  "nombre": "Ponferradina",
+  "pais": "es",
+  "alias": [
+   "PONFERRADINA",
+   "SD PONFERRADINA",
+   "SOCIEDAD DEPORTIVA PONFERRADINA"
+  ],
+  "color": "png/escudos/ponferradina.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/lnq4821626202014.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "pontevedra",
+  "tipo": "escudo",
+  "nombre": "Pontevedra",
+  "pais": "es",
+  "alias": [
+   "PONTEVEDRA",
+   "PONTEVEDRA CF"
+  ],
+  "color": "png/escudos/pontevedra.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/sndafh1578852533.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "racing-club-de-ferrol",
+  "tipo": "escudo",
+  "nombre": "Racing Club de Ferrol",
+  "pais": "es",
+  "alias": [
+   "RACING CLUB DE FERROL",
+   "RACING FERROL",
+   "RACING DE FERROL"
+  ],
+  "color": "png/escudos/racing-club-de-ferrol.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/m1sv6g1687262203.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "real-union",
+  "tipo": "escudo",
+  "nombre": "Real Unión",
+  "pais": "es",
+  "alias": [
+   "REAL UNION",
+   "REAL UNION DE IRUN"
+  ],
+  "color": "png/escudos/real-union.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/45alur1786122180.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "unionistas-de-salamanca",
+  "tipo": "escudo",
+  "nombre": "Unionistas de Salamanca",
+  "pais": "es",
+  "alias": [
+   "UNIONISTAS DE SALAMANCA",
+   "UNIONISTAS",
+   "UNIONISTAS DE SALAMANCA CF",
+   "UNIONISTAS CF"
+  ],
+  "color": "png/escudos/unionistas-de-salamanca.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/gq2sls1578745068.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "zamora",
+  "tipo": "escudo",
+  "nombre": "Zamora",
+  "pais": "es",
+  "alias": [
+   "ZAMORA",
+   "ZAMORA CF"
+  ],
+  "color": "png/escudos/zamora.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/61dbsg1578737886.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "aguilas",
+  "tipo": "escudo",
+  "nombre": "Águilas",
+  "pais": "es",
+  "alias": [
+   "AGUILAS",
+   "AGUILAS FC",
+   "AGUILAS FUTBOL CLUB"
+  ],
+  "color": "png/escudos/aguilas.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/h70lhf1677639069.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "alcorcon",
+  "tipo": "escudo",
+  "nombre": "Alcorcón",
+  "pais": "es",
+  "alias": [
+   "ALCORCON",
+   "AD ALCORCON",
+   "AGRUPACION DEPORTIVA ALCORCON SAD"
+  ],
+  "color": "png/escudos/alcorcon.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/bu9ngq1537723817.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "algeciras",
+  "tipo": "escudo",
+  "nombre": "Algeciras",
+  "pais": "es",
+  "alias": [
+   "ALGECIRAS",
+   "ALGECIRAS CF",
+   "ALGECIRAS CLUB DE FUTBOL"
+  ],
+  "color": "png/escudos/algeciras.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/xfayh61579989400.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "antequera",
+  "tipo": "escudo",
+  "nombre": "Antequera",
+  "pais": "es",
+  "alias": [
+   "ANTEQUERA",
+   "ANTEQUERA CF"
+  ],
+  "color": "png/escudos/antequera.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/f7brqy1721094011.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "cartagena",
+  "tipo": "escudo",
+  "nombre": "Cartagena",
+  "pais": "es",
+  "alias": [
+   "CARTAGENA",
+   "FC CARTAGENA",
+   "FUTBOL CLUB CARTAGENA"
+  ],
+  "color": "png/escudos/cartagena.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/xzrxd71677472112.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "ce-europa",
+  "tipo": "escudo",
+  "nombre": "CE Europa",
+  "pais": "es",
+  "alias": [
+   "CE EUROPA",
+   "EUROPA"
+  ],
+  "color": "png/escudos/ce-europa.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/xdfie41784675774.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "gimnastic",
+  "tipo": "escudo",
+  "nombre": "Gimnàstic",
+  "pais": "es",
+  "alias": [
+   "GIMNASTIC",
+   "GIMNASTIC DE TARRAGONA",
+   "CLUB GIMNASTIC DE TARRAGONA"
+  ],
+  "color": "png/escudos/gimnastic.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/tpytry1447591259.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "hercules",
+  "tipo": "escudo",
+  "nombre": "Hércules",
+  "pais": "es",
+  "alias": [
+   "HERCULES",
+   "HERCULES CF",
+   "HERCULES DE ALICANTE CLUB DE FUTBOL"
+  ],
+  "color": "png/escudos/hercules.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/3evl161711252098.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "huesca",
+  "tipo": "escudo",
+  "nombre": "Huesca",
+  "pais": "es",
+  "alias": [
+   "HUESCA",
+   "SD HUESCA",
+   "SOCIEDAD DEPORTIVA HUESCA"
+  ],
+  "color": "png/escudos/huesca.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/tuxusx1447590509.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "ibiza",
+  "tipo": "escudo",
+  "nombre": "Ibiza",
+  "pais": "es",
+  "alias": [
+   "IBIZA",
+   "UD IBIZA",
+   "UNION DEPORTIVA IBIZA"
+  ],
+  "color": "png/escudos/ibiza.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/vtxbel1784094189.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "real-jaen",
+  "tipo": "escudo",
+  "nombre": "Real Jaén",
+  "pais": "es",
+  "alias": [
+   "REAL JAEN",
+   "JAEN",
+   "REAL JAEN CLUB DE FUTBOL"
+  ],
+  "color": "png/escudos/real-jaen.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/may3aj1735056799.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "juventud-torremolinos",
+  "tipo": "escudo",
+  "nombre": "Juventud Torremolinos",
+  "pais": "es",
+  "alias": [
+   "JUVENTUD TORREMOLINOS",
+   "JUVENTUD DE TORREMOLINOS CF",
+   "JUVENTUD DE TORREMOLINOS CLUB DE FUTBOL"
+  ],
+  "color": "png/escudos/juventud-torremolinos.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/4bh1zt1660660153.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "real-murcia",
+  "tipo": "escudo",
+  "nombre": "Real Murcia",
+  "pais": "es",
+  "alias": [
+   "REAL MURCIA",
+   "MURCIA"
+  ],
+  "color": "png/escudos/real-murcia.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/zoo96h1747995489.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "rayo-majadahonda",
+  "tipo": "escudo",
+  "nombre": "Rayo Majadahonda",
+  "pais": "es",
+  "alias": [
+   "RAYO MAJADAHONDA",
+   "CF RAYO MAJADAHONDA",
+   "CLUB DE FUTBOL RAYO MAJADAHONDA"
+  ],
+  "color": "png/escudos/rayo-majadahonda.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/86pqf21788195081.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "real-madrid-castilla",
+  "tipo": "escudo",
+  "nombre": "Real Madrid Castilla",
+  "pais": "es",
+  "alias": [
+   "REAL MADRID CASTILLA",
+   "REAL MADRID B"
+  ],
+  "color": "png/escudos/real-madrid-castilla.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/djtemm1639480207.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "sant-andreu",
+  "tipo": "escudo",
+  "nombre": "Sant Andreu",
+  "pais": "es",
+  "alias": [
+   "SANT ANDREU",
+   "UE SANT ANDREU",
+   "UNIO ESPORTIVA SANT ANDREU"
+  ],
+  "color": "png/escudos/sant-andreu.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/rbs1t11790546825.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "teruel",
+  "tipo": "escudo",
+  "nombre": "Teruel",
+  "pais": "es",
+  "alias": [
+   "TERUEL",
+   "CD TERUEL",
+   "CLUB DEPORTIVO TERUEL"
+  ],
+  "color": "png/escudos/teruel.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/d8mm071678162748.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "real-zaragoza",
+  "tipo": "escudo",
+  "nombre": "Real Zaragoza",
+  "pais": "es",
+  "alias": [
+   "REAL ZARAGOZA",
+   "ZARAGOZA"
+  ],
+  "color": "png/escudos/real-zaragoza.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/sxpwxs1473503702.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "deportivo-alaves-b",
+  "tipo": "escudo",
+  "nombre": "Deportivo Alavés B",
+  "pais": "es",
+  "alias": [
+   "DEPORTIVO ALAVES B",
+   "ALAVES B"
+  ],
+  "color": "png/escudos/deportivo-alaves-b.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/cjj0sr1734673840.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "amorebieta",
+  "tipo": "escudo",
+  "nombre": "Amorebieta",
+  "pais": "es",
+  "alias": [
+   "AMOREBIETA",
+   "SD AMOREBIETA",
+   "SOCIEDAD DEPORTIVA AMOREBIETA"
+  ],
+  "color": "png/escudos/amorebieta.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/y79nku1579633073.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "arosa",
+  "tipo": "escudo",
+  "nombre": "Arosa",
+  "pais": "es",
+  "alias": [
+   "AROSA",
+   "AROSA SC",
+   "AROSA SOCIEDAD CULTURAL"
+  ],
+  "color": "png/escudos/arosa.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/8uq1771697090245.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "atletico-astorga",
+  "tipo": "escudo",
+  "nombre": "Atlético Astorga",
+  "pais": "es",
+  "alias": [
+   "ATLETICO ASTORGA",
+   "ATLETICO ASTORGA FC",
+   "ATLETICO ASTORGA FUTBOL CLUB"
+  ],
+  "color": "png/escudos/atletico-astorga.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/dfws231735013847.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "basconia",
+  "tipo": "escudo",
+  "nombre": "Basconia",
+  "pais": "es",
+  "alias": [
+   "BASCONIA",
+   "CD BASCONIA",
+   "CLUB DEPORTIVO BASCONIA"
+  ],
+  "color": "png/escudos/basconia.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/zpmsfv1677639584.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "bergantinos",
+  "tipo": "escudo",
+  "nombre": "Bergantiños",
+  "pais": "es",
+  "alias": [
+   "BERGANTINOS",
+   "BERGANTINOS FC"
+  ],
+  "color": "png/escudos/bergantinos.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/fevspc1794068862.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "compostela",
+  "tipo": "escudo",
+  "nombre": "Compostela",
+  "pais": "es",
+  "alias": [
+   "COMPOSTELA",
+   "SD COMPOSTELA",
+   "SOCIEDADE DEPORTIVA COMPOSTELA"
+  ],
+  "color": "png/escudos/compostela.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/yo58ie1690065450.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "coruxo",
+  "tipo": "escudo",
+  "nombre": "Coruxo",
+  "pais": "es",
+  "alias": [
+   "CORUXO",
+   "CORUXO FC"
+  ],
+  "color": "png/escudos/coruxo.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/2nm2911690066521.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "gernika",
+  "tipo": "escudo",
+  "nombre": "Gernika",
+  "pais": "es",
+  "alias": [
+   "GERNIKA",
+   "GERNIKA CLUB"
+  ],
+  "color": "png/escudos/gernika.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/lcj8mv1690067033.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "gimnastica-de-torrelavega",
+  "tipo": "escudo",
+  "nombre": "Gimnástica de Torrelavega",
+  "pais": "es",
+  "alias": [
+   "GIMNASTICA DE TORRELAVEGA",
+   "GIMNASTICA TORRELAVEGA"
+  ],
+  "color": "png/escudos/gimnastica-de-torrelavega.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/k69u391792255341.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "llanera",
+  "tipo": "escudo",
+  "nombre": "Llanera",
+  "pais": "es",
+  "alias": [
+   "LLANERA",
+   "UD LLANERA",
+   "UNION DEPORTIVA LLANERA"
+  ],
+  "color": "png/escudos/llanera.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/mvbklq1794068934.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "marino-de-luanco",
+  "tipo": "escudo",
+  "nombre": "Marino de Luanco",
+  "pais": "es",
+  "alias": [
+   "MARINO DE LUANCO",
+   "MARINO LUANCO",
+   "MARINO"
+  ],
+  "color": "png/escudos/marino-de-luanco.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/dg7gxz1578831712.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "ourense-cf",
+  "tipo": "escudo",
+  "nombre": "Ourense CF",
+  "pais": "es",
+  "alias": [
+   "OURENSE CF",
+   "OURENSE CLUB DE FUTBOL"
+  ],
+  "color": "png/escudos/ourense-cf.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/lpn1bl1721094125.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "real-oviedo-vetusta",
+  "tipo": "escudo",
+  "nombre": "Real Oviedo Vetusta",
+  "pais": "es",
+  "alias": [
+   "REAL OVIEDO VETUSTA",
+   "OVIEDO VETUSTA",
+   "REAL OVIEDO B"
+  ],
+  "color": "png/escudos/real-oviedo-vetusta.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/1elqnw1578857257.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "portugalete",
+  "tipo": "escudo",
+  "nombre": "Portugalete",
+  "pais": "es",
+  "alias": [
+   "PORTUGALETE",
+   "CLUB PORTUGALETE"
+  ],
+  "color": "png/escudos/portugalete.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/g8utq11734747233.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "rayo-cantabria",
+  "tipo": "escudo",
+  "nombre": "Rayo Cantabria",
+  "pais": "es",
+  "alias": [
+   "RAYO CANTABRIA",
+   "RACING B"
+  ],
+  "color": "png/escudos/rayo-cantabria.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/8aih2b1637628085.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "sestao-river",
+  "tipo": "escudo",
+  "nombre": "Sestao River",
+  "pais": "es",
+  "alias": [
+   "SESTAO RIVER",
+   "SESTAO RIVER CLUB",
+   "SESTAO"
+  ],
+  "color": "png/escudos/sestao-river.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/h1lcyw1578743379.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "arnedo",
+  "tipo": "escudo",
+  "nombre": "Arnedo",
+  "pais": "es",
+  "alias": [
+   "ARNEDO",
+   "CD ARNEDO",
+   "CLUB DEPORTIVO ARNEDO"
+  ],
+  "color": "png/escudos/arnedo.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/arntx41784093889.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "barbastro",
+  "tipo": "escudo",
+  "nombre": "Barbastro",
+  "pais": "es",
+  "alias": [
+   "BARBASTRO",
+   "UD BARBASTRO",
+   "UNION DEPORTIVA BARBASTRO"
+  ],
+  "color": "png/escudos/barbastro.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/lrx0111690053569.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "barcelona-atletic",
+  "tipo": "escudo",
+  "nombre": "Barcelona Atlètic",
+  "pais": "es",
+  "alias": [
+   "BARCELONA ATLETIC",
+   "FC BARCELONA ATLETIC",
+   "BARCELONA B"
+  ],
+  "color": "png/escudos/barcelona-atletic.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/28p13b1639480297.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "calamocha",
+  "tipo": "escudo",
+  "nombre": "Calamocha",
+  "pais": "es",
+  "alias": [
+   "CALAMOCHA",
+   "CF CALAMOCHA",
+   "CLUB DE FUTBOL CALAMOCHA"
+  ],
+  "color": "png/escudos/calamocha.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/jwsjcm1735191139.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "ebro",
+  "tipo": "escudo",
+  "nombre": "Ebro",
+  "pais": "es",
+  "alias": [
+   "EBRO",
+   "CD EBRO"
+  ],
+  "color": "png/escudos/ebro.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/yakdg91578738563.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "sd-logrones",
+  "tipo": "escudo",
+  "nombre": "SD Logroñés",
+  "pais": "es",
+  "alias": [
+   "SD LOGRONES"
+  ],
+  "color": "png/escudos/sd-logrones.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/k64thp1732833216.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "ud-logrones-b",
+  "tipo": "escudo",
+  "nombre": "UD Logroñés B",
+  "pais": "es",
+  "alias": [
+   "UD LOGRONES B",
+   "UNION DEPORTIVA LOGRONES B",
+   "LOGRONES PROMESAS"
+  ],
+  "color": "png/escudos/ud-logrones-b.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/u8gmyu1751177701.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "manresa",
+  "tipo": "escudo",
+  "nombre": "Manresa",
+  "pais": "es",
+  "alias": [
+   "MANRESA",
+   "CE MANRESA",
+   "CENTRE D"
+  ],
+  "color": "png/escudos/manresa.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/fbkssg1784093954.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "naxara",
+  "tipo": "escudo",
+  "nombre": "Náxara",
+  "pais": "es",
+  "alias": [
+   "NAXARA",
+   "NAXARA CD",
+   "NAXARA CLUB DEPORTIVO"
+  ],
+  "color": "png/escudos/naxara.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/jx701u1710993218.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "olot",
+  "tipo": "escudo",
+  "nombre": "Olot",
+  "pais": "es",
+  "alias": [
+   "OLOT",
+   "UE OLOT",
+   "UNIO ESPORTIVA OLOT"
+  ],
+  "color": "png/escudos/olot.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/nve2po1579958931.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "pena-sport",
+  "tipo": "escudo",
+  "nombre": "Peña Sport",
+  "pais": "es",
+  "alias": [
+   "PENA SPORT",
+   "PENA SPORT FC",
+   "PENA SPORT FUTBOL CLUB"
+  ],
+  "color": "png/escudos/pena-sport.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/lhc4b41784093899.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "reus-fc-reddis",
+  "tipo": "escudo",
+  "nombre": "Reus FC Reddis",
+  "pais": "es",
+  "alias": [
+   "REUS FC REDDIS",
+   "REUS FCR",
+   "REUS FUTBOL CLUB REDDIS"
+  ],
+  "color": "png/escudos/reus-fc-reddis.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/ieqtyv1734390600.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "terrassa",
+  "tipo": "escudo",
+  "nombre": "Terrassa",
+  "pais": "es",
+  "alias": [
+   "TERRASSA",
+   "TERRASSA FC",
+   "TERRASSA FUTBOL CLUB"
+  ],
+  "color": "png/escudos/terrassa.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/dl7yyw1626277014.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "tudelano",
+  "tipo": "escudo",
+  "nombre": "Tudelano",
+  "pais": "es",
+  "alias": [
+   "TUDELANO",
+   "CD TUDELANO"
+  ],
+  "color": "png/escudos/tudelano.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/bpdo7z1579896260.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "utebo",
+  "tipo": "escudo",
+  "nombre": "Utebo",
+  "pais": "es",
+  "alias": [
+   "UTEBO",
+   "UTEBO FC",
+   "UTEBO FUTBOL CLUB"
+  ],
+  "color": "png/escudos/utebo.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/k19kig1660660164.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "alcoyano",
+  "tipo": "escudo",
+  "nombre": "Alcoyano",
+  "pais": "es",
+  "alias": [
+   "ALCOYANO",
+   "CD ALCOYANO"
+  ],
+  "color": "png/escudos/alcoyano.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/4f60su1639481382.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "atletico-baleares",
+  "tipo": "escudo",
+  "nombre": "Atlético Baleares",
+  "pais": "es",
+  "alias": [
+   "ATLETICO BALEARES",
+   "CD ATLETICO BALEARES",
+   "ATL BALEARES"
+  ],
+  "color": "png/escudos/atletico-baleares.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/fnquz91680936023.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "castellonense",
+  "tipo": "escudo",
+  "nombre": "Castellonense",
+  "pais": "es",
+  "alias": [
+   "CASTELLONENSE",
+   "UD CASTELLONENSE",
+   "UNION DEPORTIVA CASTELLONENSE"
+  ],
+  "color": "png/escudos/castellonense.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/dgx47w1784764586.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "cieza",
+  "tipo": "escudo",
+  "nombre": "Cieza",
+  "pais": "es",
+  "alias": [
+   "CIEZA",
+   "CD CIEZA",
+   "CLUB DEPORTIVO CIEZA"
+  ],
+  "color": "png/escudos/cieza.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/fn3p6l1735147881.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "elche-ilicitano",
+  "tipo": "escudo",
+  "nombre": "Elche Ilicitano",
+  "pais": "es",
+  "alias": [
+   "ELCHE ILICITANO",
+   "ELCHE CF ILICITANO",
+   "ELCHE ILICITANO CLUB DE FUTBOL",
+   "ELCHE B"
+  ],
+  "color": "png/escudos/elche-ilicitano.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/vgil6t1642851119.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "intercity",
+  "tipo": "escudo",
+  "nombre": "Intercity",
+  "pais": "es",
+  "alias": [
+   "INTERCITY",
+   "CF INTERCITY",
+   "CLUB DE FUTBOL INTERCITY"
+  ],
+  "color": "png/escudos/intercity.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/plo1hz1784764806.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "la-nucia",
+  "tipo": "escudo",
+  "nombre": "La Nucía",
+  "pais": "es",
+  "alias": [
+   "LA NUCIA",
+   "CF LA NUCIA",
+   "CLUB DE FUTBOL LA NUCIA"
+  ],
+  "color": "png/escudos/la-nucia.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/6lw6tn1579959668.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "lorca-deportiva",
+  "tipo": "escudo",
+  "nombre": "Lorca Deportiva",
+  "pais": "es",
+  "alias": [
+   "LORCA DEPORTIVA",
+   "CF LORCA DEPORTIVA",
+   "CLUB DE FUTBOL LORCA DEPORTIVA"
+  ],
+  "color": "png/escudos/lorca-deportiva.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/wo066g1690093216.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "mallorca-b",
+  "tipo": "escudo",
+  "nombre": "Mallorca B",
+  "pais": "es",
+  "alias": [
+   "MALLORCA B",
+   "RCD MALLORCA B",
+   "RCD MALLORCA B S A D",
+   "REAL CLUB DEPORTIVO MALLORCA B S A D"
+  ],
+  "color": "png/escudos/mallorca-b.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/76hte31660660155.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "real-murcia-imperial",
+  "tipo": "escudo",
+  "nombre": "Real Murcia Imperial",
+  "pais": "es",
+  "alias": [
+   "REAL MURCIA IMPERIAL",
+   "MURCIA IMPERIAL",
+   "REAL MURCIA CLUB DE FUTBOL B"
+  ],
+  "color": "png/escudos/real-murcia-imperial.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/kmpn3o1734714358.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "orihuela",
+  "tipo": "escudo",
+  "nombre": "Orihuela",
+  "pais": "es",
+  "alias": [
+   "ORIHUELA",
+   "ORIHUELA CF",
+   "ORIHUELA CLUB DE FUTBOL"
+  ],
+  "color": "png/escudos/orihuela.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/gnw9w31789487210.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "pena-deportiva",
+  "tipo": "escudo",
+  "nombre": "Peña Deportiva",
+  "pais": "es",
+  "alias": [
+   "PENA DEPORTIVA",
+   "SCR PENA DEPORTIVA",
+   "SOCIEDAD CULTURAL RECREATIVA PENA DEPORTIVA"
+  ],
+  "color": "png/escudos/pena-deportiva.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/x966qo1792254650.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "poblense",
+  "tipo": "escudo",
+  "nombre": "Poblense",
+  "pais": "es",
+  "alias": [
+   "POBLENSE",
+   "UD POBLENSE"
+  ],
+  "color": "png/escudos/poblense.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/10uu6b1782369400.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "ucam-murcia",
+  "tipo": "escudo",
+  "nombre": "UCAM Murcia",
+  "pais": "es",
+  "alias": [
+   "UCAM MURCIA",
+   "UCAM MURCIA CF",
+   "UNIVERSIDAD CATOLICA DE MURCIA CLUB DE FUTBOL"
+  ],
+  "color": "png/escudos/ucam-murcia.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/vuuwwp1471878623.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "valencia-mestalla",
+  "tipo": "escudo",
+  "nombre": "Valencia Mestalla",
+  "pais": "es",
+  "alias": [
+   "VALENCIA MESTALLA",
+   "VALENCIA CF MESTALLA",
+   "VALENCIA B",
+   "VALENCIA CLUB DE FUTBOL B",
+   "VALENCIA II"
+  ],
+  "color": "png/escudos/valencia-mestalla.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/skp8s81661511088.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "yeclano-deportivo",
+  "tipo": "escudo",
+  "nombre": "Yeclano Deportivo",
+  "pais": "es",
+  "alias": [
+   "YECLANO DEPORTIVO",
+   "YECLANO"
+  ],
+  "color": "png/escudos/yeclano-deportivo.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/rr94fa1578739211.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "atletico-antoniano",
+  "tipo": "escudo",
+  "nombre": "Atlético Antoniano",
+  "pais": "es",
+  "alias": [
+   "ATLETICO ANTONIANO",
+   "CA ANTONIANO"
+  ],
+  "color": "png/escudos/atletico-antoniano.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/88mn8s1711252710.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "atletico-central",
+  "tipo": "escudo",
+  "nombre": "Atlético Central",
+  "pais": "es",
+  "alias": [
+   "ATLETICO CENTRAL",
+   "CA CENTRAL",
+   "CLUB ATLETICO CENTRAL"
+  ],
+  "color": "png/escudos/atletico-central.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/uodonk1735081128.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "atletico-sanluqueno",
+  "tipo": "escudo",
+  "nombre": "Atlético Sanluqueño",
+  "pais": "es",
+  "alias": [
+   "ATLETICO SANLUQUENO",
+   "ATLETICO SANLUQUENO CF",
+   "ATLETICO SANLUQUENO CLUB DE FUTBOL",
+   "SANLUQUENO"
+  ],
+  "color": "png/escudos/atletico-sanluqueno.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/dxqc621718212224.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "badajoz",
+  "tipo": "escudo",
+  "nombre": "Badajoz",
+  "pais": "es",
+  "alias": [
+   "BADAJOZ",
+   "CD BADAJOZ",
+   "CLUB DEPORTIVO BADAJOZ"
+  ],
+  "color": "png/escudos/badajoz.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/2heu6p1690613064.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "betis-deportivo",
+  "tipo": "escudo",
+  "nombre": "Betis Deportivo",
+  "pais": "es",
+  "alias": [
+   "BETIS DEPORTIVO",
+   "BETIS DEPORTIVO BALOMPIE",
+   "BETIS B"
+  ],
+  "color": "png/escudos/betis-deportivo.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/fyl0o61663329966.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "ciudad-de-lucena",
+  "tipo": "escudo",
+  "nombre": "Ciudad de Lucena",
+  "pais": "es",
+  "alias": [
+   "CIUDAD DE LUCENA",
+   "CD CIUDAD DE LUCENA",
+   "CLUB DEPORTIVO CIUDAD DE LUCENA"
+  ],
+  "color": "png/escudos/ciudad-de-lucena.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/pnbi0v1726852115.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "don-benito",
+  "tipo": "escudo",
+  "nombre": "Don Benito",
+  "pais": "es",
+  "alias": [
+   "DON BENITO",
+   "CD DON BENITO",
+   "CLUB DEPORTIVO DON BENITO"
+  ],
+  "color": "png/escudos/don-benito.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/zs6ils1579988738.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "estepona",
+  "tipo": "escudo",
+  "nombre": "Estepona",
+  "pais": "es",
+  "alias": [
+   "ESTEPONA",
+   "CD ESTEPONA FS"
+  ],
+  "color": "png/escudos/estepona.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/xiqdjg1782369239.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "las-palmas-atletico",
+  "tipo": "escudo",
+  "nombre": "Las Palmas Atlético",
+  "pais": "es",
+  "alias": [
+   "LAS PALMAS ATLETICO",
+   "UD LAS PALMAS ATLETICO",
+   "LAS PALMAS II",
+   "UNION DEPORTIVA LAS PALMAS ATLETICO"
+  ],
+  "color": "png/escudos/las-palmas-atletico.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/tki2tu1739407348.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "linares-deportivo",
+  "tipo": "escudo",
+  "nombre": "Linares Deportivo",
+  "pais": "es",
+  "alias": [
+   "LINARES DEPORTIVO",
+   "LINARES",
+   "LINARES DEP"
+  ],
+  "color": "png/escudos/linares-deportivo.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/d0r5pf1609532341.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "marbella",
+  "tipo": "escudo",
+  "nombre": "Marbella",
+  "pais": "es",
+  "alias": [
+   "MARBELLA",
+   "MARBELLA FC",
+   "MARBELLA FUTBOL CLUB"
+  ],
+  "color": "png/escudos/marbella.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/9ef43k1690954396.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "puente-genil",
+  "tipo": "escudo",
+  "nombre": "Puente Genil",
+  "pais": "es",
+  "alias": [
+   "PUENTE GENIL",
+   "PUENTE GENIL FC",
+   "SALERM COSMETICS PUENTE GENIL FUTBOL CLUB"
+  ],
+  "color": "png/escudos/puente-genil.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/18cwog1735080556.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "recreativo-de-huelva",
+  "tipo": "escudo",
+  "nombre": "Recreativo de Huelva",
+  "pais": "es",
+  "alias": [
+   "RECREATIVO DE HUELVA",
+   "RECREATIVO",
+   "REAL CLUB RECREATIVO DE HUELVA"
+  ],
+  "color": "png/escudos/recreativo-de-huelva.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/s2pii11626207918.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "sevilla-atletico",
+  "tipo": "escudo",
+  "nombre": "Sevilla Atlético",
+  "pais": "es",
+  "alias": [
+   "SEVILLA ATLETICO",
+   "SEVILLA ATLETICO CLUB",
+   "SEVILLA B"
+  ],
+  "color": "png/escudos/sevilla-atletico.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/wttwpu1472741490.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "tamaraceite",
+  "tipo": "escudo",
+  "nombre": "Tamaraceite",
+  "pais": "es",
+  "alias": [
+   "TAMARACEITE",
+   "UD TAMARACEITE",
+   "UNION DEPORTIVA TAMARACEITE"
+  ],
+  "color": "png/escudos/tamaraceite.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/smjg7n1735143968.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "xerez",
+  "tipo": "escudo",
+  "nombre": "Xerez",
+  "pais": "es",
+  "alias": [
+   "XEREZ",
+   "XEREZ CD"
+  ],
+  "color": "png/escudos/xerez.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/cxpzkp1511516976.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "alcala",
+  "tipo": "escudo",
+  "nombre": "Alcalá",
+  "pais": "es",
+  "alias": [
+   "ALCALA",
+   "RSD ALCALA",
+   "REAL SOCIEDAD DEPORTIVA ALCALA"
+  ],
+  "color": "png/escudos/alcala.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/of99241734924655.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "atletico-albacete",
+  "tipo": "escudo",
+  "nombre": "Atlético Albacete",
+  "pais": "es",
+  "alias": [
+   "ATLETICO ALBACETE",
+   "CLUB ATLETICO ALBACETE",
+   "ALBACETE B"
+  ],
+  "color": "png/escudos/atletico-albacete.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/aohznq1732655243.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "atletico-madrid-c",
+  "tipo": "escudo",
+  "nombre": "Atlético Madrid C",
+  "pais": "es",
+  "alias": [
+   "ATLETICO MADRID C",
+   "CLUB ATLETICO DE MADRID C"
+  ],
+  "color": "png/escudos/atletico-madrid-c.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/1xsorq1757560685.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "atletico-paso",
+  "tipo": "escudo",
+  "nombre": "Atlético Paso",
+  "pais": "es",
+  "alias": [
+   "ATLETICO PASO",
+   "CD ATLETICO PASO",
+   "CLUB DEPORTIVO ATLETICO PASO"
+  ],
+  "color": "png/escudos/atletico-paso.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/a9zyjq1678163315.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "atletico-tordesillas",
+  "tipo": "escudo",
+  "nombre": "Atlético Tordesillas",
+  "pais": "es",
+  "alias": [
+   "ATLETICO TORDESILLAS",
+   "CLUB DEPORTIVO ATLETICO TORDESILLAS"
+  ],
+  "color": "png/escudos/atletico-tordesillas.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/1bq3yt1735014628.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "real-avila",
+  "tipo": "escudo",
+  "nombre": "Real Ávila",
+  "pais": "es",
+  "alias": [
+   "REAL AVILA",
+   "AVILA",
+   "REAL AVILA CF",
+   "REAL AVILA CLUB DE FUTBOL"
+  ],
+  "color": "png/escudos/real-avila.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/ymdv3f1730648785.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "calvo-sotelo-puertollano",
+  "tipo": "escudo",
+  "nombre": "Calvo Sotelo Puertollano",
+  "pais": "es",
+  "alias": [
+   "CALVO SOTELO PUERTOLLANO",
+   "CALVO SOTELO",
+   "CALVO SOTELO PUERTOLLANO CF",
+   "CALVO SOTELO DE PUERTOLLANO CLUB DE FUTBOL"
+  ],
+  "color": "png/escudos/calvo-sotelo-puertollano.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/krh52y1735230576.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "conquense",
+  "tipo": "escudo",
+  "nombre": "Conquense",
+  "pais": "es",
+  "alias": [
+   "CONQUENSE",
+   "UB CONQUENSE",
+   "UNION BALOMPEDICA CONQUENSE"
+  ],
+  "color": "png/escudos/conquense.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/qpuqau1642851385.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "gimnastica-segoviana",
+  "tipo": "escudo",
+  "nombre": "Gimnástica Segoviana",
+  "pais": "es",
+  "alias": [
+   "GIMNASTICA SEGOVIANA",
+   "GIMNASTICA SEGOVIANA CF",
+   "GIMNASTICA SEGOVIANA CLUB DE FUTBOL"
+  ],
+  "color": "png/escudos/gimnastica-segoviana.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/utgefq1678163451.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "navalcarnero",
+  "tipo": "escudo",
+  "nombre": "Navalcarnero",
+  "pais": "es",
+  "alias": [
+   "NAVALCARNERO",
+   "CDA NAVALCARNERO"
+  ],
+  "color": "png/escudos/navalcarnero.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/yarvoe1703175702.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "numancia",
+  "tipo": "escudo",
+  "nombre": "Numancia",
+  "pais": "es",
+  "alias": [
+   "NUMANCIA",
+   "CD NUMANCIA",
+   "CLUB DEPORTIVO NUMANCIA DE SORIA"
+  ],
+  "color": "png/escudos/numancia.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/csil0b1535206624.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "real-madrid-c",
+  "tipo": "escudo",
+  "nombre": "Real Madrid C",
+  "pais": "es",
+  "alias": [
+   "REAL MADRID C",
+   "REAL MADRID CLUB DE FUTBOL C"
+  ],
+  "color": "png/escudos/real-madrid-c.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/p12t7l1730650945.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "salamanca-uds",
+  "tipo": "escudo",
+  "nombre": "Salamanca UDS",
+  "pais": "es",
+  "alias": [
+   "SALAMANCA UDS",
+   "SALAMANCA",
+   "SALAMANCA CF UDS",
+   "SALAMANCA CLUB DE FUTBOL UDS"
+  ],
+  "color": "png/escudos/salamanca-uds.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/ea70171579897018.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "san-sebastian-de-los-reyes",
+  "tipo": "escudo",
+  "nombre": "San Sebastián de los Reyes",
+  "pais": "es",
+  "alias": [
+   "SAN SEBASTIAN DE LOS REYES",
+   "UD SAN SEBASTIAN DE LOS REYES",
+   "SS REYES",
+   "UNION DEPORTIVA SAN SEBASTIAN DE LOS REYES",
+   "SANSE"
+  ],
+  "color": "png/escudos/san-sebastian-de-los-reyes.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/g3n61q1677554949.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "talavera-de-la-reina",
+  "tipo": "escudo",
+  "nombre": "Talavera de la Reina",
+  "pais": "es",
+  "alias": [
+   "TALAVERA DE LA REINA",
+   "CF TALAVERA DE LA REINA",
+   "CF TALAVERA",
+   "TALAVERA"
+  ],
+  "color": "png/escudos/talavera-de-la-reina.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/bqvskt1690612476.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "real-valladolid-promesas",
+  "tipo": "escudo",
+  "nombre": "Real Valladolid Promesas",
+  "pais": "es",
+  "alias": [
+   "REAL VALLADOLID PROMESAS",
+   "VALLADOLID PROMESAS",
+   "VALLADOLID B"
+  ],
+  "color": "png/escudos/real-valladolid-promesas.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/ljne9i1719983744.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "covadonga",
+  "tipo": "escudo",
+  "nombre": "Covadonga",
+  "pais": "es",
+  "alias": [
+   "COVADONGA",
+   "CD COVADONGA"
+  ],
+  "color": "png/escudos/covadonga.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/iibarx1689794009.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "cuarte",
+  "tipo": "escudo",
+  "nombre": "Cuarte",
+  "pais": "es",
+  "alias": [
+   "CUARTE",
+   "CD CUARTE"
+  ],
+  "color": "png/escudos/cuarte.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/v2p2zk1730693630.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "guijuelo",
+  "tipo": "escudo",
+  "nombre": "Guijuelo",
+  "pais": "es",
+  "alias": [
+   "GUIJUELO",
+   "CD GUIJUELO",
+   "CLUB DEPORTIVO GUIJUELO"
+  ],
+  "color": "png/escudos/guijuelo.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/v4pkwd1796617809.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "laredo",
+  "tipo": "escudo",
+  "nombre": "Laredo",
+  "pais": "es",
+  "alias": [
+   "LAREDO",
+   "CD LAREDO"
+  ],
+  "color": "png/escudos/laredo.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/uhwa9p1791179505.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "manacor",
+  "tipo": "escudo",
+  "nombre": "Manacor",
+  "pais": "es",
+  "alias": [
+   "MANACOR",
+   "CE MANACOR",
+   "CLUB ESPORTIU MANACOR"
+  ],
+  "color": "png/escudos/manacor.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/fkrmst1735100950.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "pamplona",
+  "tipo": "escudo",
+  "nombre": "Pamplona",
+  "pais": "es",
+  "alias": [
+   "PAMPLONA",
+   "CD PAMPLONA",
+   "CLUB DEPORTIVO PAMPLONA"
+  ],
+  "color": "png/escudos/pamplona.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/yrwhj31735183909.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "trival-valderas",
+  "tipo": "escudo",
+  "nombre": "Trival Valderas",
+  "pais": "es",
+  "alias": [
+   "TRIVAL VALDERAS",
+   "CF TRIVAL VALDERAS",
+   "CLUB DE FUTBOL TRIVAL VALDERAS ALCORCON"
+  ],
+  "color": "png/escudos/trival-valderas.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/iajqel1734926818.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "tarancon",
+  "tipo": "escudo",
+  "nombre": "Tarancón",
+  "pais": "es",
+  "alias": [
+   "TARANCON",
+   "CD TARANCON",
+   "CLUB DEPORTIVO TARANCON"
+  ],
+  "color": "png/escudos/tarancon.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/f4et441735231180.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "varea",
+  "tipo": "escudo",
+  "nombre": "Varea",
+  "pais": "es",
+  "alias": [
+   "VAREA",
+   "CD VAREA",
+   "CLUB DEPORTIVO VAREA"
+  ],
+  "color": "png/escudos/varea.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/vlhpfz1697091159.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "anaitasuna",
+  "tipo": "escudo",
+  "nombre": "Anaitasuna",
+  "pais": "es",
+  "alias": [
+   "ANAITASUNA",
+   "CD ANAITASUNA",
+   "CLUB DEPORTIVO ANAITASUNA"
+  ],
+  "color": "png/escudos/anaitasuna.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/um09uy1726501356.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "atletico-calatayud",
+  "tipo": "escudo",
+  "nombre": "Atlético Calatayud",
+  "pais": "es",
+  "alias": [
+   "ATLETICO CALATAYUD"
+  ],
+  "color": "png/escudos/atletico-calatayud.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/swagpw1759033603.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "atletico-melilla",
+  "tipo": "escudo",
+  "nombre": "Atlético Melilla",
+  "pais": "es",
+  "alias": [
+   "ATLETICO MELILLA",
+   "ATLETICO MELILLA CF",
+   "ATLETICO MELILLA CLUB DE FUTBOL"
+  ],
+  "color": "png/escudos/atletico-melilla.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/w46lam1759033912.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "atletico-union-guimar",
+  "tipo": "escudo",
+  "nombre": "Atlético Unión Güímar",
+  "pais": "es",
+  "alias": [
+   "ATLETICO UNION GUIMAR",
+   "EMF ATLETICO UNION GUIMAR",
+   "ESCUELA MUNICIPAL DE FUTBOL ATLETICO UNION GUIMAR"
+  ],
+  "color": "png/escudos/atletico-union-guimar.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/yazhtq1789162862.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "auriense",
+  "tipo": "escudo",
+  "nombre": "Auriense",
+  "pais": "es",
+  "alias": [
+   "AURIENSE",
+   "AURIENSE CA",
+   "AURIENSE CENTED ACADEMY"
+  ],
+  "color": "png/escudos/auriense.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/cviku81789163117.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "baztan",
+  "tipo": "escudo",
+  "nombre": "Baztán",
+  "pais": "es",
+  "alias": [
+   "BAZTAN",
+   "CD BAZTAN",
+   "CLUB DEPORTIVO BAZTAN KIROL ELKARTEA"
+  ],
+  "color": "png/escudos/baztan.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/e1slce1730696354.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "ceuta-6-de-junio",
+  "tipo": "escudo",
+  "nombre": "Ceuta 6 de Junio",
+  "pais": "es",
+  "alias": [
+   "CEUTA 6 DE JUNIO",
+   "CD CEUTA 6 DE JUNIO"
+  ],
+  "color": "png/escudos/ceuta-6-de-junio.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/3677k91730697441.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "lebrijana",
+  "tipo": "escudo",
+  "nombre": "Lebrijana",
+  "pais": "es",
+  "alias": [
+   "LEBRIJANA",
+   "UB LEBRIJANA",
+   "UNION BALOMPEDICA LEBRIJANA"
+  ],
+  "color": "png/escudos/lebrijana.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/1btvny1789163333.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "maracena",
+  "tipo": "escudo",
+  "nombre": "Maracena",
+  "pais": "es",
+  "alias": [
+   "MARACENA",
+   "UD MARACENA",
+   "UNION DEPORTIVA MARACENA"
+  ],
+  "color": "png/escudos/maracena.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/orafsh1758951972.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "noja",
+  "tipo": "escudo",
+  "nombre": "Noja",
+  "pais": "es",
+  "alias": [
+   "NOJA",
+   "SD NOJA",
+   "SOCIEDAD DEPORTIVA NOJA"
+  ],
+  "color": "png/escudos/noja.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/wuj6jp1750022764.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "pinatar",
+  "tipo": "escudo",
+  "nombre": "Pinatar",
+  "pais": "es",
+  "alias": [
+   "PINATAR",
+   "UD PINATAR",
+   "UNION DEPORTIVA PINATAR",
+   "ATLETICO PINATARENSE"
+  ],
+  "color": "png/escudos/pinatar.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/2dtjpt1789163704.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "prat",
+  "tipo": "escudo",
+  "nombre": "Prat",
+  "pais": "es",
+  "alias": [
+   "PRAT",
+   "AE PRAT",
+   "ASSOCIACIO ESPORTIVA PRAT"
+  ],
+  "color": "png/escudos/prat.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/azzje41677474953.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "ribadesella",
+  "tipo": "escudo",
+  "nombre": "Ribadesella",
+  "pais": "es",
+  "alias": [
+   "RIBADESELLA",
+   "RIBADESELLA CF",
+   "RIBADESELLA CLUB DE FUTBOL"
+  ],
+  "color": "png/escudos/ribadesella.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/5fmhti1789164054.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "sant-rafel",
+  "tipo": "escudo",
+  "nombre": "Sant Rafel",
+  "pais": "es",
+  "alias": [
+   "SANT RAFEL",
+   "CF SANT RAFEL",
+   "CLUB DE FUTBOL SANT RAFEL",
+   "SAN RAFAEL"
+  ],
+  "color": "png/escudos/sant-rafel.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/nmef6u1789164281.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "sporting-de-alcazar",
+  "tipo": "escudo",
+  "nombre": "Sporting de Alcázar",
+  "pais": "es",
+  "alias": [
+   "SPORTING DE ALCAZAR",
+   "SPORTING DE ALCAZAR CF",
+   "SPORTING DE ALCAZAR CLUB DE FUTBOL"
+  ],
+  "color": "png/escudos/sporting-de-alcazar.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/f7yr6k1789164395.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "sporting-de-hortaleza",
+  "tipo": "escudo",
+  "nombre": "Sporting de Hortaleza",
+  "pais": "es",
+  "alias": [
+   "SPORTING DE HORTALEZA",
+   "SPORTING HORTALEZA",
+   "AD SPORTING HORTALEZA",
+   "ASOCIACION DEPORTIVA SPORTING DE HORTALEZA"
+  ],
+  "color": "png/escudos/sporting-de-hortaleza.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/i9a5zo1789164604.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "talayuela",
+  "tipo": "escudo",
+  "nombre": "Talayuela",
+  "pais": "es",
+  "alias": [
+   "TALAYUELA",
+   "CP TALAYUELA",
+   "CLUB POLIDEPORTIVO TALAYUELA"
+  ],
+  "color": "png/escudos/talayuela.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/v7p0211789164986.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "tavernes-de-la-valldigna",
+  "tipo": "escudo",
+  "nombre": "Tavernes de la Valldigna",
+  "pais": "es",
+  "alias": [
+   "TAVERNES DE LA VALLDIGNA",
+   "CF UE TAVERNES DE LA VALLDIGNA",
+   "CLUB DE FUTBOL UNIO ESPORTIVA TAVERNES DE LA VALLDIGNA"
+  ],
+  "color": "png/escudos/tavernes-de-la-valldigna.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/mzldoy1789165250.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "tedeon",
+  "tipo": "escudo",
+  "nombre": "Tedeón",
+  "pais": "es",
+  "alias": [
+   "TEDEON",
+   "CD TEDEON",
+   "CLUB DEPORTIVO TEDEON"
+  ],
+  "color": "png/escudos/tedeon.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/ut6ya01735189726.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "cultural-leonesa",
+  "tipo": "escudo",
+  "nombre": "Cultural Leonesa",
+  "pais": "es",
+  "alias": [
+   "CULTURAL LEONESA",
+   "CULTURAL Y DEPORTIVA LEONESA"
+  ],
+  "color": "png/escudos/cultural-leonesa.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/yk28a51677472494.png",
+   "licencia": "TheSportsDB"
+  }
  }
 ]

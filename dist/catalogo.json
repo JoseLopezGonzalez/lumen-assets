@@ -1,7 +1,7 @@
 {
  "formato": 1,
- "version": 6,
- "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v6/dist/",
+ "version": 7,
+ "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v7/dist/",
  "tipos": {
   "canal": {
    "carpeta": "canales",
@@ -4597,7 +4597,8 @@
     "AT. MADRID",
     "ATLÉTICO",
     "ATLÉTICO MADRID",
-    "ATL"
+    "ATL",
+    "ATLETICO MADRILENO"
    ],
    "espn": "1068",
    "espn_mas": [
@@ -4621,7 +4622,9 @@
    "alias": [
     "GETAFE",
     "GETAFE CF",
-    "GET"
+    "GET",
+    "GETAFE B",
+    "GETAFE CF B"
    ],
    "espn": "2922",
    "estilos": [
@@ -4661,7 +4664,8 @@
    "nombre": "Alavés",
    "pais": "es",
    "alias": [
-    "ALAVÉS"
+    "ALAVÉS",
+    "DEPORTIVO ALAVES"
    ],
    "espn": "96",
    "espn_mas": [
@@ -4685,7 +4689,8 @@
    "alias": [
     "ATHLETIC CLUB",
     "ATHLETIC",
-    "ATH"
+    "ATH",
+    "ATHLETIC BILBAO"
    ],
    "espn": "93",
    "espn_mas": [
@@ -4730,7 +4735,9 @@
    "alias": [
     "DEPORTIVO LA CORUÑA",
     "DEPORTIVO",
-    "DEP"
+    "DEP",
+    "DEPORTIVO A CORUNA",
+    "DEPORTIVO DE A CORUNA"
    ],
    "espn": "90",
    "espn_mas": [
@@ -4753,7 +4760,8 @@
    "pais": "es",
    "alias": [
     "ELCHE",
-    "ELC"
+    "ELC",
+    "ELCHE CF"
    ],
    "espn": "3751",
    "estilos": [
@@ -4773,7 +4781,10 @@
    "pais": "es",
    "alias": [
     "ESPANYOL",
-    "ESP"
+    "ESP",
+    "ESPANYOL B",
+    "RCD ESPANYOL B",
+    "RCD ESPANYOL"
    ],
    "espn": "88",
    "espn_mas": [
@@ -4796,7 +4807,8 @@
    "pais": "es",
    "alias": [
     "LEVANTE",
-    "LEV"
+    "LEV",
+    "LEVANTE UD"
    ],
    "espn": "1538",
    "estilos": [
@@ -4817,7 +4829,8 @@
    "pais": "es",
    "alias": [
     "MÁLAGA",
-    "MGA"
+    "MGA",
+    "MALAGA CF"
    ],
    "espn": "99",
    "estilos": [
@@ -4837,7 +4850,10 @@
    "pais": "es",
    "alias": [
     "OSASUNA",
-    "OSA"
+    "OSA",
+    "OSASUNA B",
+    "CA OSASUNA B",
+    "CA OSASUNA"
    ],
    "espn": "97",
    "estilos": [
@@ -4859,7 +4875,8 @@
    "alias": [
     "RACING SANTANDER",
     "RACING",
-    "RAC"
+    "RAC",
+    "RACING DE SANTANDER"
    ],
    "espn": "87",
    "estilos": [
@@ -4969,7 +4986,8 @@
    "pais": "es",
    "alias": [
     "VALENCIA",
-    "VAL"
+    "VAL",
+    "VALENCIA CF"
    ],
    "espn": "94",
    "espn_mas": [
@@ -4993,7 +5011,10 @@
    "pais": "es",
    "alias": [
     "VILLARREAL",
-    "VLR"
+    "VLR",
+    "VILLARREAL B",
+    "VILLARREAL CF B",
+    "VILLARREAL CF"
    ],
    "espn": "102",
    "estilos": [
@@ -5012,7 +5033,8 @@
    "nombre": "Albacete",
    "pais": "es",
    "alias": [
-    "ALBACETE"
+    "ALBACETE",
+    "ALBACETE BALOMPIE"
    ],
    "espn": "2737",
    "estilos": [
@@ -5032,7 +5054,8 @@
    "pais": "es",
    "alias": [
     "ALMERÍA",
-    "ALM"
+    "ALM",
+    "UD ALMERIA"
    ],
    "espn": "6832",
    "estilos": [
@@ -5052,7 +5075,8 @@
    "pais": "es",
    "alias": [
     "BURGOS",
-    "BUR"
+    "BUR",
+    "BURGOS CF"
    ],
    "espn": "12597",
    "estilos": [
@@ -5071,7 +5095,10 @@
    "nombre": "CD Sabadell",
    "pais": "es",
    "alias": [
-    "CD SABADELL"
+    "CD SABADELL",
+    "SABADELL",
+    "CE SABADELL FC",
+    "CE SABADELL"
    ],
    "espn": "11487",
    "estilos": [
@@ -5091,7 +5118,10 @@
    "pais": "es",
    "alias": [
     "CASTELLÓN",
-    "CAS"
+    "CAS",
+    "CASTELLON B",
+    "CD CASTELLON B",
+    "CD CASTELLON"
    ],
    "espn": "4438",
    "estilos": [
@@ -5111,7 +5141,8 @@
    "pais": "es",
    "alias": [
     "CEUTA",
-    "CEU"
+    "CEU",
+    "AD CEUTA FC"
    ],
    "espn": "5404",
    "estilos": [
@@ -5131,7 +5162,8 @@
    "pais": "es",
    "alias": [
     "CÁDIZ",
-    "CAD"
+    "CAD",
+    "CADIZ CF"
    ],
    "espn": "3842",
    "estilos": [
@@ -5151,7 +5183,8 @@
    "pais": "es",
    "alias": [
     "CÓRDOBA",
-    "COR"
+    "COR",
+    "CORDOBA CF"
    ],
    "espn": "8447",
    "estilos": [
@@ -5171,7 +5204,10 @@
    "pais": "es",
    "alias": [
     "EIBAR",
-    "EIB"
+    "EIB",
+    "EIBAR B",
+    "SD EIBAR B",
+    "SD EIBAR"
    ],
    "espn": "3752",
    "espn_mas": [
@@ -5194,7 +5230,8 @@
    "pais": "es",
    "alias": [
     "ELDENSE",
-    "ELD"
+    "ELD",
+    "CD ELDENSE"
    ],
    "espn": "7320",
    "estilos": [
@@ -5234,7 +5271,10 @@
    "pais": "es",
    "alias": [
     "GIRONA",
-    "GIR"
+    "GIR",
+    "GIRONA B",
+    "GIRONA FC B",
+    "GIRONA FC"
    ],
    "espn": "9812",
    "estilos": [
@@ -5254,7 +5294,8 @@
    "pais": "es",
    "alias": [
     "GRANADA",
-    "GRN"
+    "GRN",
+    "GRANADA CF"
    ],
    "espn": "3747",
    "espn_mas": [
@@ -5277,7 +5318,8 @@
    "pais": "es",
    "alias": [
     "LAS PALMAS",
-    "PAL"
+    "PAL",
+    "UD LAS PALMAS"
    ],
    "espn": "98",
    "estilos": [
@@ -5297,7 +5339,8 @@
    "pais": "es",
    "alias": [
     "MALLORCA",
-    "MLA"
+    "MLA",
+    "RCD MALLORCA"
    ],
    "espn": "84",
    "estilos": [
@@ -5339,7 +5382,8 @@
    "pais": "es",
    "alias": [
     "REAL OVIEDO",
-    "OVI"
+    "OVI",
+    "OVIEDO"
    ],
    "espn": "92",
    "estilos": [
@@ -5402,7 +5446,8 @@
     "SPORTING GIJÓN",
     "SPORTING",
     "GIJÓN",
-    "GIJ"
+    "GIJ",
+    "SPORTING DE GIJON"
    ],
    "espn": "3788",
    "estilos": [
@@ -5422,7 +5467,10 @@
    "pais": "es",
    "alias": [
     "TENERIFE",
-    "TEN"
+    "TEN",
+    "TENERIFE B",
+    "CD TENERIFE B",
+    "CD TENERIFE"
    ],
    "espn": "245",
    "espn_mas": [
@@ -14962,6 +15010,2901 @@
     "COPA DE LA REINA"
    ],
    "pais": "es",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "arenas-club",
+   "tipo": "escudo",
+   "nombre": "Arenas Club",
+   "pais": "es",
+   "alias": [
+    "ARENAS CLUB",
+    "ARENAS",
+    "ARENAS CLUB DE GETXO",
+    "ARENAS GETXO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "real-aviles-industrial",
+   "tipo": "escudo",
+   "nombre": "Real Avilés Industrial",
+   "pais": "es",
+   "alias": [
+    "REAL AVILES INDUSTRIAL",
+    "AVILES INDUSTRIAL",
+    "REAL AVILES INDUSTRIAL CF",
+    "REAL AVILES INDUSTRIAL CLUB DE FUTBOL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "barakaldo",
+   "tipo": "escudo",
+   "nombre": "Barakaldo",
+   "pais": "es",
+   "alias": [
+    "BARAKALDO",
+    "BARAKALDO CF"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "athletic-bilbao-b",
+   "tipo": "escudo",
+   "nombre": "Athletic Bilbao B",
+   "pais": "es",
+   "alias": [
+    "ATHLETIC BILBAO B",
+    "BILBAO ATHLETIC"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cacereno",
+   "tipo": "escudo",
+   "nombre": "Cacereño",
+   "pais": "es",
+   "alias": [
+    "CACERENO",
+    "CP CACERENO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cd-coria",
+   "tipo": "escudo",
+   "nombre": "CD Coria",
+   "pais": "es",
+   "alias": [
+    "CD CORIA",
+    "CORIA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "deportivo-fabril",
+   "tipo": "escudo",
+   "nombre": "Deportivo Fabril",
+   "pais": "es",
+   "alias": [
+    "DEPORTIVO FABRIL",
+    "DEPORTIVO B",
+    "DEPORTIVO LA CORUNA II",
+    "DEPORTIVO LA CORUNA B"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "extremadura",
+   "tipo": "escudo",
+   "nombre": "Extremadura",
+   "pais": "es",
+   "alias": [
+    "EXTREMADURA",
+    "CD EXTREMADURA",
+    "CLUB DEPORTIVO EXTREMADURA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ud-logrones",
+   "tipo": "escudo",
+   "nombre": "UD Logroñés",
+   "pais": "es",
+   "alias": [
+    "UD LOGRONES"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "lugo",
+   "tipo": "escudo",
+   "nombre": "Lugo",
+   "pais": "es",
+   "alias": [
+    "LUGO",
+    "CD LUGO",
+    "DEPORTIVO LUGO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "merida",
+   "tipo": "escudo",
+   "nombre": "Mérida",
+   "pais": "es",
+   "alias": [
+    "MERIDA",
+    "MERIDA AD",
+    "ASOCIACION DEPORTIVA MERIDA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mirandes",
+   "tipo": "escudo",
+   "nombre": "Mirandés",
+   "pais": "es",
+   "alias": [
+    "MIRANDES",
+    "CD MIRANDES",
+    "CLUB DEPORTIVO MIRANDES"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ud-ourense",
+   "tipo": "escudo",
+   "nombre": "UD Ourense",
+   "pais": "es",
+   "alias": [
+    "UD OURENSE",
+    "UNION DEPORTIVA OURENSE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ponferradina",
+   "tipo": "escudo",
+   "nombre": "Ponferradina",
+   "pais": "es",
+   "alias": [
+    "PONFERRADINA",
+    "SD PONFERRADINA",
+    "SOCIEDAD DEPORTIVA PONFERRADINA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "pontevedra",
+   "tipo": "escudo",
+   "nombre": "Pontevedra",
+   "pais": "es",
+   "alias": [
+    "PONTEVEDRA",
+    "PONTEVEDRA CF"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "racing-club-de-ferrol",
+   "tipo": "escudo",
+   "nombre": "Racing Club de Ferrol",
+   "pais": "es",
+   "alias": [
+    "RACING CLUB DE FERROL",
+    "RACING FERROL",
+    "RACING DE FERROL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "real-union",
+   "tipo": "escudo",
+   "nombre": "Real Unión",
+   "pais": "es",
+   "alias": [
+    "REAL UNION",
+    "REAL UNION DE IRUN"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "unionistas-de-salamanca",
+   "tipo": "escudo",
+   "nombre": "Unionistas de Salamanca",
+   "pais": "es",
+   "alias": [
+    "UNIONISTAS DE SALAMANCA",
+    "UNIONISTAS",
+    "UNIONISTAS DE SALAMANCA CF",
+    "UNIONISTAS CF"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "zamora",
+   "tipo": "escudo",
+   "nombre": "Zamora",
+   "pais": "es",
+   "alias": [
+    "ZAMORA",
+    "ZAMORA CF"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "aguilas",
+   "tipo": "escudo",
+   "nombre": "Águilas",
+   "pais": "es",
+   "alias": [
+    "AGUILAS",
+    "AGUILAS FC",
+    "AGUILAS FUTBOL CLUB"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "alcorcon",
+   "tipo": "escudo",
+   "nombre": "Alcorcón",
+   "pais": "es",
+   "alias": [
+    "ALCORCON",
+    "AD ALCORCON",
+    "AGRUPACION DEPORTIVA ALCORCON SAD"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "algeciras",
+   "tipo": "escudo",
+   "nombre": "Algeciras",
+   "pais": "es",
+   "alias": [
+    "ALGECIRAS",
+    "ALGECIRAS CF",
+    "ALGECIRAS CLUB DE FUTBOL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "antequera",
+   "tipo": "escudo",
+   "nombre": "Antequera",
+   "pais": "es",
+   "alias": [
+    "ANTEQUERA",
+    "ANTEQUERA CF"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cartagena",
+   "tipo": "escudo",
+   "nombre": "Cartagena",
+   "pais": "es",
+   "alias": [
+    "CARTAGENA",
+    "FC CARTAGENA",
+    "FUTBOL CLUB CARTAGENA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ce-europa",
+   "tipo": "escudo",
+   "nombre": "CE Europa",
+   "pais": "es",
+   "alias": [
+    "CE EUROPA",
+    "EUROPA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gimnastic",
+   "tipo": "escudo",
+   "nombre": "Gimnàstic",
+   "pais": "es",
+   "alias": [
+    "GIMNASTIC",
+    "GIMNASTIC DE TARRAGONA",
+    "CLUB GIMNASTIC DE TARRAGONA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "hercules",
+   "tipo": "escudo",
+   "nombre": "Hércules",
+   "pais": "es",
+   "alias": [
+    "HERCULES",
+    "HERCULES CF",
+    "HERCULES DE ALICANTE CLUB DE FUTBOL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "huesca",
+   "tipo": "escudo",
+   "nombre": "Huesca",
+   "pais": "es",
+   "alias": [
+    "HUESCA",
+    "SD HUESCA",
+    "SOCIEDAD DEPORTIVA HUESCA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ibiza",
+   "tipo": "escudo",
+   "nombre": "Ibiza",
+   "pais": "es",
+   "alias": [
+    "IBIZA",
+    "UD IBIZA",
+    "UNION DEPORTIVA IBIZA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "real-jaen",
+   "tipo": "escudo",
+   "nombre": "Real Jaén",
+   "pais": "es",
+   "alias": [
+    "REAL JAEN",
+    "JAEN",
+    "REAL JAEN CLUB DE FUTBOL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "juventud-torremolinos",
+   "tipo": "escudo",
+   "nombre": "Juventud Torremolinos",
+   "pais": "es",
+   "alias": [
+    "JUVENTUD TORREMOLINOS",
+    "JUVENTUD DE TORREMOLINOS CF",
+    "JUVENTUD DE TORREMOLINOS CLUB DE FUTBOL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "real-murcia",
+   "tipo": "escudo",
+   "nombre": "Real Murcia",
+   "pais": "es",
+   "alias": [
+    "REAL MURCIA",
+    "MURCIA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "rayo-majadahonda",
+   "tipo": "escudo",
+   "nombre": "Rayo Majadahonda",
+   "pais": "es",
+   "alias": [
+    "RAYO MAJADAHONDA",
+    "CF RAYO MAJADAHONDA",
+    "CLUB DE FUTBOL RAYO MAJADAHONDA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "real-madrid-castilla",
+   "tipo": "escudo",
+   "nombre": "Real Madrid Castilla",
+   "pais": "es",
+   "alias": [
+    "REAL MADRID CASTILLA",
+    "REAL MADRID B"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sant-andreu",
+   "tipo": "escudo",
+   "nombre": "Sant Andreu",
+   "pais": "es",
+   "alias": [
+    "SANT ANDREU",
+    "UE SANT ANDREU",
+    "UNIO ESPORTIVA SANT ANDREU"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "teruel",
+   "tipo": "escudo",
+   "nombre": "Teruel",
+   "pais": "es",
+   "alias": [
+    "TERUEL",
+    "CD TERUEL",
+    "CLUB DEPORTIVO TERUEL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "real-zaragoza",
+   "tipo": "escudo",
+   "nombre": "Real Zaragoza",
+   "pais": "es",
+   "alias": [
+    "REAL ZARAGOZA",
+    "ZARAGOZA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "deportivo-alaves-b",
+   "tipo": "escudo",
+   "nombre": "Deportivo Alavés B",
+   "pais": "es",
+   "alias": [
+    "DEPORTIVO ALAVES B",
+    "ALAVES B"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "amorebieta",
+   "tipo": "escudo",
+   "nombre": "Amorebieta",
+   "pais": "es",
+   "alias": [
+    "AMOREBIETA",
+    "SD AMOREBIETA",
+    "SOCIEDAD DEPORTIVA AMOREBIETA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "arosa",
+   "tipo": "escudo",
+   "nombre": "Arosa",
+   "pais": "es",
+   "alias": [
+    "AROSA",
+    "AROSA SC",
+    "AROSA SOCIEDAD CULTURAL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "atletico-astorga",
+   "tipo": "escudo",
+   "nombre": "Atlético Astorga",
+   "pais": "es",
+   "alias": [
+    "ATLETICO ASTORGA",
+    "ATLETICO ASTORGA FC",
+    "ATLETICO ASTORGA FUTBOL CLUB"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "basconia",
+   "tipo": "escudo",
+   "nombre": "Basconia",
+   "pais": "es",
+   "alias": [
+    "BASCONIA",
+    "CD BASCONIA",
+    "CLUB DEPORTIVO BASCONIA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "bergantinos",
+   "tipo": "escudo",
+   "nombre": "Bergantiños",
+   "pais": "es",
+   "alias": [
+    "BERGANTINOS",
+    "BERGANTINOS FC"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "compostela",
+   "tipo": "escudo",
+   "nombre": "Compostela",
+   "pais": "es",
+   "alias": [
+    "COMPOSTELA",
+    "SD COMPOSTELA",
+    "SOCIEDADE DEPORTIVA COMPOSTELA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "coruxo",
+   "tipo": "escudo",
+   "nombre": "Coruxo",
+   "pais": "es",
+   "alias": [
+    "CORUXO",
+    "CORUXO FC"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gernika",
+   "tipo": "escudo",
+   "nombre": "Gernika",
+   "pais": "es",
+   "alias": [
+    "GERNIKA",
+    "GERNIKA CLUB"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gimnastica-de-torrelavega",
+   "tipo": "escudo",
+   "nombre": "Gimnástica de Torrelavega",
+   "pais": "es",
+   "alias": [
+    "GIMNASTICA DE TORRELAVEGA",
+    "GIMNASTICA TORRELAVEGA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "llanera",
+   "tipo": "escudo",
+   "nombre": "Llanera",
+   "pais": "es",
+   "alias": [
+    "LLANERA",
+    "UD LLANERA",
+    "UNION DEPORTIVA LLANERA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "marino-de-luanco",
+   "tipo": "escudo",
+   "nombre": "Marino de Luanco",
+   "pais": "es",
+   "alias": [
+    "MARINO DE LUANCO",
+    "MARINO LUANCO",
+    "MARINO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ourense-cf",
+   "tipo": "escudo",
+   "nombre": "Ourense CF",
+   "pais": "es",
+   "alias": [
+    "OURENSE CF",
+    "OURENSE CLUB DE FUTBOL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "real-oviedo-vetusta",
+   "tipo": "escudo",
+   "nombre": "Real Oviedo Vetusta",
+   "pais": "es",
+   "alias": [
+    "REAL OVIEDO VETUSTA",
+    "OVIEDO VETUSTA",
+    "REAL OVIEDO B"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "portugalete",
+   "tipo": "escudo",
+   "nombre": "Portugalete",
+   "pais": "es",
+   "alias": [
+    "PORTUGALETE",
+    "CLUB PORTUGALETE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "rayo-cantabria",
+   "tipo": "escudo",
+   "nombre": "Rayo Cantabria",
+   "pais": "es",
+   "alias": [
+    "RAYO CANTABRIA",
+    "RACING B"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sestao-river",
+   "tipo": "escudo",
+   "nombre": "Sestao River",
+   "pais": "es",
+   "alias": [
+    "SESTAO RIVER",
+    "SESTAO RIVER CLUB",
+    "SESTAO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "arnedo",
+   "tipo": "escudo",
+   "nombre": "Arnedo",
+   "pais": "es",
+   "alias": [
+    "ARNEDO",
+    "CD ARNEDO",
+    "CLUB DEPORTIVO ARNEDO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "barbastro",
+   "tipo": "escudo",
+   "nombre": "Barbastro",
+   "pais": "es",
+   "alias": [
+    "BARBASTRO",
+    "UD BARBASTRO",
+    "UNION DEPORTIVA BARBASTRO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "barcelona-atletic",
+   "tipo": "escudo",
+   "nombre": "Barcelona Atlètic",
+   "pais": "es",
+   "alias": [
+    "BARCELONA ATLETIC",
+    "FC BARCELONA ATLETIC",
+    "BARCELONA B"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "calamocha",
+   "tipo": "escudo",
+   "nombre": "Calamocha",
+   "pais": "es",
+   "alias": [
+    "CALAMOCHA",
+    "CF CALAMOCHA",
+    "CLUB DE FUTBOL CALAMOCHA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ebro",
+   "tipo": "escudo",
+   "nombre": "Ebro",
+   "pais": "es",
+   "alias": [
+    "EBRO",
+    "CD EBRO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sd-logrones",
+   "tipo": "escudo",
+   "nombre": "SD Logroñés",
+   "pais": "es",
+   "alias": [
+    "SD LOGRONES"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ud-logrones-b",
+   "tipo": "escudo",
+   "nombre": "UD Logroñés B",
+   "pais": "es",
+   "alias": [
+    "UD LOGRONES B",
+    "UNION DEPORTIVA LOGRONES B",
+    "LOGRONES PROMESAS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "manresa",
+   "tipo": "escudo",
+   "nombre": "Manresa",
+   "pais": "es",
+   "alias": [
+    "MANRESA",
+    "CE MANRESA",
+    "CENTRE D"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "naxara",
+   "tipo": "escudo",
+   "nombre": "Náxara",
+   "pais": "es",
+   "alias": [
+    "NAXARA",
+    "NAXARA CD",
+    "NAXARA CLUB DEPORTIVO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "olot",
+   "tipo": "escudo",
+   "nombre": "Olot",
+   "pais": "es",
+   "alias": [
+    "OLOT",
+    "UE OLOT",
+    "UNIO ESPORTIVA OLOT"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "pena-sport",
+   "tipo": "escudo",
+   "nombre": "Peña Sport",
+   "pais": "es",
+   "alias": [
+    "PENA SPORT",
+    "PENA SPORT FC",
+    "PENA SPORT FUTBOL CLUB"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "reus-fc-reddis",
+   "tipo": "escudo",
+   "nombre": "Reus FC Reddis",
+   "pais": "es",
+   "alias": [
+    "REUS FC REDDIS",
+    "REUS FCR",
+    "REUS FUTBOL CLUB REDDIS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "terrassa",
+   "tipo": "escudo",
+   "nombre": "Terrassa",
+   "pais": "es",
+   "alias": [
+    "TERRASSA",
+    "TERRASSA FC",
+    "TERRASSA FUTBOL CLUB"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tudelano",
+   "tipo": "escudo",
+   "nombre": "Tudelano",
+   "pais": "es",
+   "alias": [
+    "TUDELANO",
+    "CD TUDELANO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "utebo",
+   "tipo": "escudo",
+   "nombre": "Utebo",
+   "pais": "es",
+   "alias": [
+    "UTEBO",
+    "UTEBO FC",
+    "UTEBO FUTBOL CLUB"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "alcoyano",
+   "tipo": "escudo",
+   "nombre": "Alcoyano",
+   "pais": "es",
+   "alias": [
+    "ALCOYANO",
+    "CD ALCOYANO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "atletico-baleares",
+   "tipo": "escudo",
+   "nombre": "Atlético Baleares",
+   "pais": "es",
+   "alias": [
+    "ATLETICO BALEARES",
+    "CD ATLETICO BALEARES",
+    "ATL BALEARES"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "castellonense",
+   "tipo": "escudo",
+   "nombre": "Castellonense",
+   "pais": "es",
+   "alias": [
+    "CASTELLONENSE",
+    "UD CASTELLONENSE",
+    "UNION DEPORTIVA CASTELLONENSE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cieza",
+   "tipo": "escudo",
+   "nombre": "Cieza",
+   "pais": "es",
+   "alias": [
+    "CIEZA",
+    "CD CIEZA",
+    "CLUB DEPORTIVO CIEZA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "elche-ilicitano",
+   "tipo": "escudo",
+   "nombre": "Elche Ilicitano",
+   "pais": "es",
+   "alias": [
+    "ELCHE ILICITANO",
+    "ELCHE CF ILICITANO",
+    "ELCHE ILICITANO CLUB DE FUTBOL",
+    "ELCHE B"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "intercity",
+   "tipo": "escudo",
+   "nombre": "Intercity",
+   "pais": "es",
+   "alias": [
+    "INTERCITY",
+    "CF INTERCITY",
+    "CLUB DE FUTBOL INTERCITY"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "la-nucia",
+   "tipo": "escudo",
+   "nombre": "La Nucía",
+   "pais": "es",
+   "alias": [
+    "LA NUCIA",
+    "CF LA NUCIA",
+    "CLUB DE FUTBOL LA NUCIA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "lorca-deportiva",
+   "tipo": "escudo",
+   "nombre": "Lorca Deportiva",
+   "pais": "es",
+   "alias": [
+    "LORCA DEPORTIVA",
+    "CF LORCA DEPORTIVA",
+    "CLUB DE FUTBOL LORCA DEPORTIVA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mallorca-b",
+   "tipo": "escudo",
+   "nombre": "Mallorca B",
+   "pais": "es",
+   "alias": [
+    "MALLORCA B",
+    "RCD MALLORCA B",
+    "RCD MALLORCA B S A D",
+    "REAL CLUB DEPORTIVO MALLORCA B S A D"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "real-murcia-imperial",
+   "tipo": "escudo",
+   "nombre": "Real Murcia Imperial",
+   "pais": "es",
+   "alias": [
+    "REAL MURCIA IMPERIAL",
+    "MURCIA IMPERIAL",
+    "REAL MURCIA CLUB DE FUTBOL B"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "orihuela",
+   "tipo": "escudo",
+   "nombre": "Orihuela",
+   "pais": "es",
+   "alias": [
+    "ORIHUELA",
+    "ORIHUELA CF",
+    "ORIHUELA CLUB DE FUTBOL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "pena-deportiva",
+   "tipo": "escudo",
+   "nombre": "Peña Deportiva",
+   "pais": "es",
+   "alias": [
+    "PENA DEPORTIVA",
+    "SCR PENA DEPORTIVA",
+    "SOCIEDAD CULTURAL RECREATIVA PENA DEPORTIVA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "poblense",
+   "tipo": "escudo",
+   "nombre": "Poblense",
+   "pais": "es",
+   "alias": [
+    "POBLENSE",
+    "UD POBLENSE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ucam-murcia",
+   "tipo": "escudo",
+   "nombre": "UCAM Murcia",
+   "pais": "es",
+   "alias": [
+    "UCAM MURCIA",
+    "UCAM MURCIA CF",
+    "UNIVERSIDAD CATOLICA DE MURCIA CLUB DE FUTBOL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "valencia-mestalla",
+   "tipo": "escudo",
+   "nombre": "Valencia Mestalla",
+   "pais": "es",
+   "alias": [
+    "VALENCIA MESTALLA",
+    "VALENCIA CF MESTALLA",
+    "VALENCIA B",
+    "VALENCIA CLUB DE FUTBOL B",
+    "VALENCIA II"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "yeclano-deportivo",
+   "tipo": "escudo",
+   "nombre": "Yeclano Deportivo",
+   "pais": "es",
+   "alias": [
+    "YECLANO DEPORTIVO",
+    "YECLANO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "atletico-antoniano",
+   "tipo": "escudo",
+   "nombre": "Atlético Antoniano",
+   "pais": "es",
+   "alias": [
+    "ATLETICO ANTONIANO",
+    "CA ANTONIANO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "atletico-central",
+   "tipo": "escudo",
+   "nombre": "Atlético Central",
+   "pais": "es",
+   "alias": [
+    "ATLETICO CENTRAL",
+    "CA CENTRAL",
+    "CLUB ATLETICO CENTRAL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "atletico-sanluqueno",
+   "tipo": "escudo",
+   "nombre": "Atlético Sanluqueño",
+   "pais": "es",
+   "alias": [
+    "ATLETICO SANLUQUENO",
+    "ATLETICO SANLUQUENO CF",
+    "ATLETICO SANLUQUENO CLUB DE FUTBOL",
+    "SANLUQUENO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "badajoz",
+   "tipo": "escudo",
+   "nombre": "Badajoz",
+   "pais": "es",
+   "alias": [
+    "BADAJOZ",
+    "CD BADAJOZ",
+    "CLUB DEPORTIVO BADAJOZ"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "betis-deportivo",
+   "tipo": "escudo",
+   "nombre": "Betis Deportivo",
+   "pais": "es",
+   "alias": [
+    "BETIS DEPORTIVO",
+    "BETIS DEPORTIVO BALOMPIE",
+    "BETIS B"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ciudad-de-lucena",
+   "tipo": "escudo",
+   "nombre": "Ciudad de Lucena",
+   "pais": "es",
+   "alias": [
+    "CIUDAD DE LUCENA",
+    "CD CIUDAD DE LUCENA",
+    "CLUB DEPORTIVO CIUDAD DE LUCENA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "don-benito",
+   "tipo": "escudo",
+   "nombre": "Don Benito",
+   "pais": "es",
+   "alias": [
+    "DON BENITO",
+    "CD DON BENITO",
+    "CLUB DEPORTIVO DON BENITO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "estepona",
+   "tipo": "escudo",
+   "nombre": "Estepona",
+   "pais": "es",
+   "alias": [
+    "ESTEPONA",
+    "CD ESTEPONA FS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "las-palmas-atletico",
+   "tipo": "escudo",
+   "nombre": "Las Palmas Atlético",
+   "pais": "es",
+   "alias": [
+    "LAS PALMAS ATLETICO",
+    "UD LAS PALMAS ATLETICO",
+    "LAS PALMAS II",
+    "UNION DEPORTIVA LAS PALMAS ATLETICO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "linares-deportivo",
+   "tipo": "escudo",
+   "nombre": "Linares Deportivo",
+   "pais": "es",
+   "alias": [
+    "LINARES DEPORTIVO",
+    "LINARES",
+    "LINARES DEP"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "marbella",
+   "tipo": "escudo",
+   "nombre": "Marbella",
+   "pais": "es",
+   "alias": [
+    "MARBELLA",
+    "MARBELLA FC",
+    "MARBELLA FUTBOL CLUB"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "puente-genil",
+   "tipo": "escudo",
+   "nombre": "Puente Genil",
+   "pais": "es",
+   "alias": [
+    "PUENTE GENIL",
+    "PUENTE GENIL FC",
+    "SALERM COSMETICS PUENTE GENIL FUTBOL CLUB"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "recreativo-de-huelva",
+   "tipo": "escudo",
+   "nombre": "Recreativo de Huelva",
+   "pais": "es",
+   "alias": [
+    "RECREATIVO DE HUELVA",
+    "RECREATIVO",
+    "REAL CLUB RECREATIVO DE HUELVA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sevilla-atletico",
+   "tipo": "escudo",
+   "nombre": "Sevilla Atlético",
+   "pais": "es",
+   "alias": [
+    "SEVILLA ATLETICO",
+    "SEVILLA ATLETICO CLUB",
+    "SEVILLA B"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tamaraceite",
+   "tipo": "escudo",
+   "nombre": "Tamaraceite",
+   "pais": "es",
+   "alias": [
+    "TAMARACEITE",
+    "UD TAMARACEITE",
+    "UNION DEPORTIVA TAMARACEITE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "xerez",
+   "tipo": "escudo",
+   "nombre": "Xerez",
+   "pais": "es",
+   "alias": [
+    "XEREZ",
+    "XEREZ CD"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "alcala",
+   "tipo": "escudo",
+   "nombre": "Alcalá",
+   "pais": "es",
+   "alias": [
+    "ALCALA",
+    "RSD ALCALA",
+    "REAL SOCIEDAD DEPORTIVA ALCALA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "atletico-albacete",
+   "tipo": "escudo",
+   "nombre": "Atlético Albacete",
+   "pais": "es",
+   "alias": [
+    "ATLETICO ALBACETE",
+    "CLUB ATLETICO ALBACETE",
+    "ALBACETE B"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "atletico-madrid-c",
+   "tipo": "escudo",
+   "nombre": "Atlético Madrid C",
+   "pais": "es",
+   "alias": [
+    "ATLETICO MADRID C",
+    "CLUB ATLETICO DE MADRID C"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "atletico-paso",
+   "tipo": "escudo",
+   "nombre": "Atlético Paso",
+   "pais": "es",
+   "alias": [
+    "ATLETICO PASO",
+    "CD ATLETICO PASO",
+    "CLUB DEPORTIVO ATLETICO PASO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "atletico-tordesillas",
+   "tipo": "escudo",
+   "nombre": "Atlético Tordesillas",
+   "pais": "es",
+   "alias": [
+    "ATLETICO TORDESILLAS",
+    "CLUB DEPORTIVO ATLETICO TORDESILLAS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "real-avila",
+   "tipo": "escudo",
+   "nombre": "Real Ávila",
+   "pais": "es",
+   "alias": [
+    "REAL AVILA",
+    "AVILA",
+    "REAL AVILA CF",
+    "REAL AVILA CLUB DE FUTBOL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "calvo-sotelo-puertollano",
+   "tipo": "escudo",
+   "nombre": "Calvo Sotelo Puertollano",
+   "pais": "es",
+   "alias": [
+    "CALVO SOTELO PUERTOLLANO",
+    "CALVO SOTELO",
+    "CALVO SOTELO PUERTOLLANO CF",
+    "CALVO SOTELO DE PUERTOLLANO CLUB DE FUTBOL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "conquense",
+   "tipo": "escudo",
+   "nombre": "Conquense",
+   "pais": "es",
+   "alias": [
+    "CONQUENSE",
+    "UB CONQUENSE",
+    "UNION BALOMPEDICA CONQUENSE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "gimnastica-segoviana",
+   "tipo": "escudo",
+   "nombre": "Gimnástica Segoviana",
+   "pais": "es",
+   "alias": [
+    "GIMNASTICA SEGOVIANA",
+    "GIMNASTICA SEGOVIANA CF",
+    "GIMNASTICA SEGOVIANA CLUB DE FUTBOL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "navalcarnero",
+   "tipo": "escudo",
+   "nombre": "Navalcarnero",
+   "pais": "es",
+   "alias": [
+    "NAVALCARNERO",
+    "CDA NAVALCARNERO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "numancia",
+   "tipo": "escudo",
+   "nombre": "Numancia",
+   "pais": "es",
+   "alias": [
+    "NUMANCIA",
+    "CD NUMANCIA",
+    "CLUB DEPORTIVO NUMANCIA DE SORIA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "real-madrid-c",
+   "tipo": "escudo",
+   "nombre": "Real Madrid C",
+   "pais": "es",
+   "alias": [
+    "REAL MADRID C",
+    "REAL MADRID CLUB DE FUTBOL C"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "salamanca-uds",
+   "tipo": "escudo",
+   "nombre": "Salamanca UDS",
+   "pais": "es",
+   "alias": [
+    "SALAMANCA UDS",
+    "SALAMANCA",
+    "SALAMANCA CF UDS",
+    "SALAMANCA CLUB DE FUTBOL UDS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "san-sebastian-de-los-reyes",
+   "tipo": "escudo",
+   "nombre": "San Sebastián de los Reyes",
+   "pais": "es",
+   "alias": [
+    "SAN SEBASTIAN DE LOS REYES",
+    "UD SAN SEBASTIAN DE LOS REYES",
+    "SS REYES",
+    "UNION DEPORTIVA SAN SEBASTIAN DE LOS REYES",
+    "SANSE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "talavera-de-la-reina",
+   "tipo": "escudo",
+   "nombre": "Talavera de la Reina",
+   "pais": "es",
+   "alias": [
+    "TALAVERA DE LA REINA",
+    "CF TALAVERA DE LA REINA",
+    "CF TALAVERA",
+    "TALAVERA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "real-valladolid-promesas",
+   "tipo": "escudo",
+   "nombre": "Real Valladolid Promesas",
+   "pais": "es",
+   "alias": [
+    "REAL VALLADOLID PROMESAS",
+    "VALLADOLID PROMESAS",
+    "VALLADOLID B"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "covadonga",
+   "tipo": "escudo",
+   "nombre": "Covadonga",
+   "pais": "es",
+   "alias": [
+    "COVADONGA",
+    "CD COVADONGA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cuarte",
+   "tipo": "escudo",
+   "nombre": "Cuarte",
+   "pais": "es",
+   "alias": [
+    "CUARTE",
+    "CD CUARTE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "guijuelo",
+   "tipo": "escudo",
+   "nombre": "Guijuelo",
+   "pais": "es",
+   "alias": [
+    "GUIJUELO",
+    "CD GUIJUELO",
+    "CLUB DEPORTIVO GUIJUELO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "laredo",
+   "tipo": "escudo",
+   "nombre": "Laredo",
+   "pais": "es",
+   "alias": [
+    "LAREDO",
+    "CD LAREDO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "manacor",
+   "tipo": "escudo",
+   "nombre": "Manacor",
+   "pais": "es",
+   "alias": [
+    "MANACOR",
+    "CE MANACOR",
+    "CLUB ESPORTIU MANACOR"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "pamplona",
+   "tipo": "escudo",
+   "nombre": "Pamplona",
+   "pais": "es",
+   "alias": [
+    "PAMPLONA",
+    "CD PAMPLONA",
+    "CLUB DEPORTIVO PAMPLONA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "trival-valderas",
+   "tipo": "escudo",
+   "nombre": "Trival Valderas",
+   "pais": "es",
+   "alias": [
+    "TRIVAL VALDERAS",
+    "CF TRIVAL VALDERAS",
+    "CLUB DE FUTBOL TRIVAL VALDERAS ALCORCON"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tarancon",
+   "tipo": "escudo",
+   "nombre": "Tarancón",
+   "pais": "es",
+   "alias": [
+    "TARANCON",
+    "CD TARANCON",
+    "CLUB DEPORTIVO TARANCON"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "varea",
+   "tipo": "escudo",
+   "nombre": "Varea",
+   "pais": "es",
+   "alias": [
+    "VAREA",
+    "CD VAREA",
+    "CLUB DEPORTIVO VAREA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "anaitasuna",
+   "tipo": "escudo",
+   "nombre": "Anaitasuna",
+   "pais": "es",
+   "alias": [
+    "ANAITASUNA",
+    "CD ANAITASUNA",
+    "CLUB DEPORTIVO ANAITASUNA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "atletico-calatayud",
+   "tipo": "escudo",
+   "nombre": "Atlético Calatayud",
+   "pais": "es",
+   "alias": [
+    "ATLETICO CALATAYUD"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "atletico-melilla",
+   "tipo": "escudo",
+   "nombre": "Atlético Melilla",
+   "pais": "es",
+   "alias": [
+    "ATLETICO MELILLA",
+    "ATLETICO MELILLA CF",
+    "ATLETICO MELILLA CLUB DE FUTBOL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "atletico-union-guimar",
+   "tipo": "escudo",
+   "nombre": "Atlético Unión Güímar",
+   "pais": "es",
+   "alias": [
+    "ATLETICO UNION GUIMAR",
+    "EMF ATLETICO UNION GUIMAR",
+    "ESCUELA MUNICIPAL DE FUTBOL ATLETICO UNION GUIMAR"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "auriense",
+   "tipo": "escudo",
+   "nombre": "Auriense",
+   "pais": "es",
+   "alias": [
+    "AURIENSE",
+    "AURIENSE CA",
+    "AURIENSE CENTED ACADEMY"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "baztan",
+   "tipo": "escudo",
+   "nombre": "Baztán",
+   "pais": "es",
+   "alias": [
+    "BAZTAN",
+    "CD BAZTAN",
+    "CLUB DEPORTIVO BAZTAN KIROL ELKARTEA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ceuta-6-de-junio",
+   "tipo": "escudo",
+   "nombre": "Ceuta 6 de Junio",
+   "pais": "es",
+   "alias": [
+    "CEUTA 6 DE JUNIO",
+    "CD CEUTA 6 DE JUNIO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "lebrijana",
+   "tipo": "escudo",
+   "nombre": "Lebrijana",
+   "pais": "es",
+   "alias": [
+    "LEBRIJANA",
+    "UB LEBRIJANA",
+    "UNION BALOMPEDICA LEBRIJANA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "maracena",
+   "tipo": "escudo",
+   "nombre": "Maracena",
+   "pais": "es",
+   "alias": [
+    "MARACENA",
+    "UD MARACENA",
+    "UNION DEPORTIVA MARACENA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "noja",
+   "tipo": "escudo",
+   "nombre": "Noja",
+   "pais": "es",
+   "alias": [
+    "NOJA",
+    "SD NOJA",
+    "SOCIEDAD DEPORTIVA NOJA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "pinatar",
+   "tipo": "escudo",
+   "nombre": "Pinatar",
+   "pais": "es",
+   "alias": [
+    "PINATAR",
+    "UD PINATAR",
+    "UNION DEPORTIVA PINATAR",
+    "ATLETICO PINATARENSE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "prat",
+   "tipo": "escudo",
+   "nombre": "Prat",
+   "pais": "es",
+   "alias": [
+    "PRAT",
+    "AE PRAT",
+    "ASSOCIACIO ESPORTIVA PRAT"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ribadesella",
+   "tipo": "escudo",
+   "nombre": "Ribadesella",
+   "pais": "es",
+   "alias": [
+    "RIBADESELLA",
+    "RIBADESELLA CF",
+    "RIBADESELLA CLUB DE FUTBOL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sant-rafel",
+   "tipo": "escudo",
+   "nombre": "Sant Rafel",
+   "pais": "es",
+   "alias": [
+    "SANT RAFEL",
+    "CF SANT RAFEL",
+    "CLUB DE FUTBOL SANT RAFEL",
+    "SAN RAFAEL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sporting-de-alcazar",
+   "tipo": "escudo",
+   "nombre": "Sporting de Alcázar",
+   "pais": "es",
+   "alias": [
+    "SPORTING DE ALCAZAR",
+    "SPORTING DE ALCAZAR CF",
+    "SPORTING DE ALCAZAR CLUB DE FUTBOL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sporting-de-hortaleza",
+   "tipo": "escudo",
+   "nombre": "Sporting de Hortaleza",
+   "pais": "es",
+   "alias": [
+    "SPORTING DE HORTALEZA",
+    "SPORTING HORTALEZA",
+    "AD SPORTING HORTALEZA",
+    "ASOCIACION DEPORTIVA SPORTING DE HORTALEZA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "talayuela",
+   "tipo": "escudo",
+   "nombre": "Talayuela",
+   "pais": "es",
+   "alias": [
+    "TALAYUELA",
+    "CP TALAYUELA",
+    "CLUB POLIDEPORTIVO TALAYUELA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tavernes-de-la-valldigna",
+   "tipo": "escudo",
+   "nombre": "Tavernes de la Valldigna",
+   "pais": "es",
+   "alias": [
+    "TAVERNES DE LA VALLDIGNA",
+    "CF UE TAVERNES DE LA VALLDIGNA",
+    "CLUB DE FUTBOL UNIO ESPORTIVA TAVERNES DE LA VALLDIGNA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "tedeon",
+   "tipo": "escudo",
+   "nombre": "Tedeón",
+   "pais": "es",
+   "alias": [
+    "TEDEON",
+    "CD TEDEON",
+    "CLUB DEPORTIVO TEDEON"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cultural-leonesa",
+   "tipo": "escudo",
+   "nombre": "Cultural Leonesa",
+   "pais": "es",
+   "alias": [
+    "CULTURAL LEONESA",
+    "CULTURAL Y DEPORTIVA LEONESA"
+   ],
    "estilos": [
     "color",
     "blanco",
