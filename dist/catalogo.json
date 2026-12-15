@@ -1,7 +1,7 @@
 {
  "formato": 1,
- "version": 9,
- "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v9/dist/",
+ "version": 10,
+ "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v10/dist/",
  "tipos": {
   "canal": {
    "carpeta": "canales",
@@ -20640,6 +20640,77 @@
     "TOTALENERGIES CAF AFRICA CUP OF NATIONS",
     "COUPE D'AFRIQUE DES NATIONS"
    ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "taca-de-portugal",
+   "tipo": "competicion",
+   "nombre": "Taça de Portugal",
+   "alias": [
+    "TACA DE PORTUGAL",
+    "TAÇA DE PORTUGAL",
+    "COPA DE PORTUGAL",
+    "TACA DE PORTUGAL GENERALI TRANQUILIDADE",
+    "TAÇA DE PORTUGAL GENERALI TRANQUILIDADE",
+    "PORTUGUESE CUP",
+    "PORTUGAL CUP"
+   ],
+   "pais": "pt",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "taca-da-liga",
+   "tipo": "competicion",
+   "nombre": "Allianz Cup (Taça da Liga)",
+   "alias": [
+    "TACA DA LIGA",
+    "TAÇA DA LIGA",
+    "ALLIANZ CUP",
+    "COPA DE LA LIGA DE PORTUGAL",
+    "PORTUGUESE LEAGUE CUP",
+    "TACA DA LIGA ALLIANZ CUP"
+   ],
+   "pais": "pt",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "supertaca",
+   "tipo": "competicion",
+   "nombre": "Supertaça Cândido de Oliveira",
+   "alias": [
+    "SUPERTACA",
+    "SUPERTAÇA",
+    "SUPERTACA CANDIDO DE OLIVEIRA",
+    "SUPERTAÇA CANDIDO DE OLIVEIRA",
+    "SUPERTAÇA CÂNDIDO DE OLIVEIRA",
+    "SUPERCOPA DE PORTUGAL",
+    "PORTUGUESE SUPER CUP"
+   ],
+   "pais": "pt",
    "estilos": [
     "color",
     "blanco",

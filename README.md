@@ -13,7 +13,7 @@ por jsDelivr:
   Bundesliga, Ligue 1, las tres competiciones europeas, Liga F y la Champions femenina. Con el
   id de su escudo en ESPN (`espn`), para casarlos con el calendario, y en `espn_mas` los equipos
   femeninos que llevan el mismo escudo (los que tienen uno propio son entradas aparte).
-- 120 competiciones (`competiciones/`): fútbol (también Supercopa, Primera Federación, Liga F,
+- 123 competiciones (`competiciones/`): fútbol (también Supercopa, Primera Federación, Liga F,
   Copa de la Reina y la FIFA para los amistosos; copas, supercopas y segundas de Italia,
   Francia, Inglaterra, Escocia, Alemania y Portugal; Liga Saudí, Eredivisie, Süper Lig, Liga MX,
   Brasileirão, Argentina, Libertadores, Sudamericana, Copa América, Eurocopa, Supercopa de

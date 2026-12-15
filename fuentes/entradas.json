@@ -17401,10 +17401,14 @@
    "LIGA DE BELGICA",
    "BELGIUM PRO LEAGUE"
   ],
-  "color": "svg/jupiler-pro-league.svg",
+  "color": "svg/jupiler-pro-league-toro.svg",
   "origen": {
    "url": "https://fr.wikipedia.org/wiki/Fichier:Logo_Jupiler_Pro_League_2026.svg",
-   "licencia": "Fair use"
+   "licencia": "Fair use",
+   "nota": "Sólo el emblema (escudo y toro), recortado del SVG original; el rótulo no se lee a 64 px"
+  },
+  "mono": {
+   "modo": "silueta"
   }
  },
  {
@@ -17705,5 +17709,86 @@
     "#018bcf"
    ]
   }
+ },
+ {
+  "id": "taca-de-portugal",
+  "tipo": "competicion",
+  "nombre": "Taça de Portugal",
+  "alias": [
+   "TACA DE PORTUGAL",
+   "TAÇA DE PORTUGAL",
+   "COPA DE PORTUGAL",
+   "TACA DE PORTUGAL GENERALI TRANQUILIDADE",
+   "TAÇA DE PORTUGAL GENERALI TRANQUILIDADE",
+   "PORTUGUESE CUP",
+   "PORTUGAL CUP"
+  ],
+  "color": "png/competiciones/taca-de-portugal.png",
+  "origen": {
+   "url": "https://fr.wikipedia.org/wiki/Fichier:Ta%C3%A7a_de_Portugal_Generali_Tranquilidade_logo.png",
+   "licencia": "Fair use",
+   "nota": "PNG (no hay SVG); fondo blanco quitado. Blanco: silueta con una línea hueca entre la mitad verde y la roja"
+  },
+  "pais": "pt",
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#000000"
+   ],
+   "tolerancia": 200
+  },
+  "mono_desde": "png/competiciones/taca-de-portugal-blanco.png"
+ },
+ {
+  "id": "taca-da-liga",
+  "tipo": "competicion",
+  "nombre": "Allianz Cup (Taça da Liga)",
+  "alias": [
+   "TACA DA LIGA",
+   "TAÇA DA LIGA",
+   "ALLIANZ CUP",
+   "COPA DE LA LIGA DE PORTUGAL",
+   "PORTUGUESE LEAGUE CUP",
+   "TACA DA LIGA ALLIANZ CUP"
+  ],
+  "color": "png/competiciones/taca-da-liga.png",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:S%C3%ADmbolo_da_Allianz_Cup.png",
+   "licencia": "CC BY-SA 4.0",
+   "nota": "PNG (no hay SVG). Símbolo de la Allianz Cup; Commons lo fecha 2018-2022, es el que usan hoy pt/en/es.wikipedia y Wikidata (P154)"
+  },
+  "pais": "pt",
+  "mono": {
+   "modo": "silueta"
+  }
+ },
+ {
+  "id": "supertaca",
+  "tipo": "competicion",
+  "nombre": "Supertaça Cândido de Oliveira",
+  "alias": [
+   "SUPERTACA",
+   "SUPERTAÇA",
+   "SUPERTACA CANDIDO DE OLIVEIRA",
+   "SUPERTAÇA CANDIDO DE OLIVEIRA",
+   "SUPERTAÇA CÂNDIDO DE OLIVEIRA",
+   "SUPERCOPA DE PORTUGAL",
+   "PORTUGUESE SUPER CUP"
+  ],
+  "color": "png/competiciones/supertaca.png",
+  "origen": {
+   "url": "https://fr.wikipedia.org/wiki/Fichier:Superta%C3%A7a_C%C3%A2ndido_de_Oliveira_logo.png",
+   "licencia": "Fair use",
+   "nota": "PNG (no hay SVG). Blanco a mano: aro, trofeo, figuras y letras en tinta; disco verde-rojo, copa verde y cruz, huecos"
+  },
+  "pais": "pt",
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#000000"
+   ],
+   "tolerancia": 200
+  },
+  "mono_desde": "png/competiciones/supertaca-blanco.png"
  }
 ]
