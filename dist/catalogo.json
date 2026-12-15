@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v4/dist/",
+ "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v5/dist/",
  "tipos": {
   "canal": {
    "carpeta": "canales",
@@ -51,7 +51,9 @@
    "nombre": "3/24",
    "pais": "es",
    "alias": [
-    "3/24"
+    "3/24",
+    "324 CATALUÑA",
+    "3/24 CATALUÑA"
    ],
    "estilos": [
     "color",
@@ -914,7 +916,8 @@
     "COMEDIA POR M+",
     "M+ COMEDIA",
     "MOVISTAR COMEDIA",
-    "MOVISTAR+ COMEDIA"
+    "MOVISTAR+ COMEDIA",
+    "COMEDIA"
    ],
    "estilos": [
     "color",
@@ -1553,7 +1556,8 @@
    "nombre": "DreamWorks",
    "pais": "es",
    "alias": [
-    "DREAMWORKS"
+    "DREAMWORKS",
+    "DREAM WORK"
    ],
    "estilos": [
     "color",
@@ -1632,7 +1636,8 @@
    "nombre": "Energy",
    "pais": "es",
    "alias": [
-    "ENERGY"
+    "ENERGY",
+    "E.ENERGY"
    ],
    "estilos": [
     "color",
@@ -1688,7 +1693,9 @@
    "alias": [
     "ETB BASQUE",
     "EITB BASQUE",
-    "EITB"
+    "EITB",
+    "EITB P.VASCO",
+    "EITB PAIS VASCO"
    ],
    "estilos": [
     "color",
@@ -1706,7 +1713,8 @@
    "nombre": "ETB 1",
    "pais": "es",
    "alias": [
-    "ETB 1"
+    "ETB 1",
+    "ETB 1 ON"
    ],
    "estilos": [
     "color",
@@ -1724,7 +1732,8 @@
    "nombre": "ETB 2",
    "pais": "es",
    "alias": [
-    "ETB 2"
+    "ETB 2",
+    "ETB 2 ON"
    ],
    "estilos": [
     "color",
@@ -1871,7 +1880,8 @@
    "pais": "es",
    "alias": [
     "FDF",
-    "FACTORÍA DE FICCIÓN"
+    "FACTORÍA DE FICCIÓN",
+    "FACTOR A DE FICCIN"
    ],
    "estilos": [
     "color",
@@ -1943,7 +1953,8 @@
    "nombre": "Fight Sports",
    "pais": "es",
    "alias": [
-    "FIGHT SPORTS"
+    "FIGHT SPORTS",
+    "FIGHT SPORT"
    ],
    "estilos": [
     "color",
@@ -2021,7 +2032,11 @@
     "TVG GALICIA",
     "TVG TV GALICIA",
     "TVG -TV GALICIA",
-    "TVGA"
+    "TVGA",
+    "TVG EUROPA",
+    "TELEVISIÓN DE GALICIA EUROPA",
+    "TELEVISIÓN DE GALICIA AMÉRICA",
+    "TVG AMERICA"
    ],
    "estilos": [
     "color",
@@ -2075,7 +2090,8 @@
    "nombre": "GOL",
    "pais": "es",
    "alias": [
-    "GOL"
+    "GOL",
+    "GOL MUNDIAL"
    ],
    "estilos": [
     "color",
@@ -2319,7 +2335,9 @@
     "LALIGA TV 2 POR M+",
     "M+ LALIGA TV 2",
     "MOVISTAR LALIGA TV 2",
-    "MOVISTAR+ LALIGA TV 2"
+    "MOVISTAR+ LALIGA TV 2",
+    "LALIGATVMULTI2",
+    "LALIGA TV MULTI 2"
    ],
    "estilos": [
     "color",
@@ -2341,7 +2359,9 @@
     "LALIGA TV 3 POR M+",
     "M+ LALIGA TV 3",
     "MOVISTAR LALIGA TV 3",
-    "MOVISTAR+ LALIGA TV 3"
+    "MOVISTAR+ LALIGA TV 3",
+    "LALIGATVMULTI3",
+    "LALIGA TV MULTI 3"
    ],
    "estilos": [
     "color",
@@ -2363,7 +2383,9 @@
     "LALIGA TV 4 POR M+",
     "M+ LALIGA TV 4",
     "MOVISTAR LALIGA TV 4",
-    "MOVISTAR+ LALIGA TV 4"
+    "MOVISTAR+ LALIGA TV 4",
+    "LALIGATVMULTI4",
+    "LALIGA TV MULTI 4"
    ],
    "estilos": [
     "color",
@@ -2519,7 +2541,10 @@
    "nombre": "LaLiga TV Hypermotion",
    "pais": "es",
    "alias": [
-    "LALIGA TV HYPERMOTION"
+    "LALIGA TV HYPERMOTION",
+    "LIGA SMARTBANK",
+    "LALIGA SMARTBANK",
+    "LALIGA SMARTBANK TV"
    ],
    "estilos": [
     "color",
@@ -2546,7 +2571,9 @@
     "MOVISTAR+ LALIGA TV",
     "LALIGATV",
     "LA LIGA",
-    "LALIGA TV"
+    "LALIGA TV",
+    "LALIGA TV BAR",
+    "LALIGAPLUS"
    ],
    "estilos": [
     "color",
@@ -3620,7 +3647,13 @@
    "nombre": "Runtime",
    "pais": "es",
    "alias": [
-    "RUNTIME"
+    "RUNTIME",
+    "RUNTIME ACCIÓN",
+    "RUNTIME CRIMEN",
+    "RUNTIME COMEDIA",
+    "RUNTIME CLÁSICOS",
+    "RUNTIME ROMANCE",
+    "RUNTIME THRILLER + TERROR"
    ],
    "estilos": [
     "color",
@@ -4050,7 +4083,8 @@
    "nombre": "Televisión Melilla",
    "pais": "es",
    "alias": [
-    "TELEVISIÓN MELILLA"
+    "TELEVISIÓN MELILLA",
+    "TV MELILLA"
    ],
    "estilos": [
     "color",
@@ -7271,7 +7305,610 @@
     512,
     256
    ]
+  },
+  {
+   "id": "al-jazeera-english",
+   "tipo": "canal",
+   "nombre": "Al Jazeera English",
+   "pais": "int",
+   "alias": [
+    "AL JAZEERA ENGLISH",
+    "AL JAZEERA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "bloomberg",
+   "tipo": "canal",
+   "nombre": "Bloomberg",
+   "pais": "int",
+   "alias": [
+    "BLOOMBERG",
+    "BLOOMBERG TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "fox-sports",
+   "tipo": "canal",
+   "nombre": "Fox Sports",
+   "pais": "int",
+   "alias": [
+    "FOX SPORT",
+    "FOX SPORTS",
+    "FOX SPORT 1",
+    "FOX SPORTS 1"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "fox-sports-2",
+   "tipo": "canal",
+   "nombre": "Fox Sports 2",
+   "pais": "int",
+   "alias": [
+    "FOX SPORT 2",
+    "FOX SPORTS 2"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "fox-sports-3",
+   "tipo": "canal",
+   "nombre": "Fox Sports 3",
+   "pais": "int",
+   "alias": [
+    "FOX SPORT 3",
+    "FOX SPORTS 3"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "fox-sports-premium",
+   "tipo": "canal",
+   "nombre": "Fox Sports Premium",
+   "pais": "int",
+   "alias": [
+    "FOX SPORT PREMIUM",
+    "FOX SPORTS PREMIUM"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "discovery-home-and-health",
+   "tipo": "canal",
+   "nombre": "Discovery Home & Health",
+   "pais": "int",
+   "alias": [
+    "DISCOVERY H&H",
+    "DISCOVERY HOME & HEALTH"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "oan",
+   "tipo": "canal",
+   "nombre": "One America News",
+   "pais": "int",
+   "alias": [
+    "ONE AMERICA NEWS PLUS (OAN)",
+    "OAN",
+    "ONE AMERICA NEWS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "awe",
+   "tipo": "canal",
+   "nombre": "AWE",
+   "pais": "int",
+   "alias": [
+    "A WEALTH OF ENTERTAINMENT PLUS (AWE PLUS)",
+    "AWE",
+    "AWE PLUS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "bein-sports-xtra-espanol",
+   "tipo": "canal",
+   "nombre": "beIN Sports Xtra Español",
+   "pais": "int",
+   "alias": [
+    "BEIN SPORTS XTRA N",
+    "BEIN SPORTS XTRA Ñ",
+    "BEIN SPORTS XTRA ESPAÑOL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "hbo-max",
+   "tipo": "canal",
+   "nombre": "HBO Max",
+   "pais": "int",
+   "alias": [
+    "HBO MAX",
+    "HBO MAX AVANCES",
+    "MAX AVANCES"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "cbn",
+   "tipo": "canal",
+   "nombre": "CBN",
+   "pais": "int",
+   "alias": [
+    "CBN",
+    "CBN ESPANOL",
+    "CBN ESPAÑOL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "la-septima",
+   "tipo": "canal",
+   "nombre": "La Séptima",
+   "pais": "es",
+   "alias": [
+    "LA SEPTIMA",
+    "LA SÉPTIMA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "diez-tv",
+   "tipo": "canal",
+   "nombre": "Diez TV",
+   "pais": "es",
+   "alias": [
+    "DIEZ TV",
+    "DIEZ TV UBEDA",
+    "DIEZ TV ÚBEDA",
+    "DIEZ TV ANDUJAR",
+    "DIEZ TV ANDÚJAR"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "bon-dia-tv",
+   "tipo": "canal",
+   "nombre": "Bon Dia TV",
+   "pais": "es",
+   "alias": [
+    "BON DIA TV",
+    "BONDIA TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "andorra-tv",
+   "tipo": "canal",
+   "nombre": "Andorra Televisió",
+   "pais": "int",
+   "alias": [
+    "ANDORRA TV",
+    "ANDORRA TELEVISIO",
+    "ANDORRA TELEVISIÓ",
+    "ATV ANDORRA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "sx3",
+   "tipo": "canal",
+   "nombre": "SX3",
+   "pais": "es",
+   "alias": [
+    "SX3"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "vintv",
+   "tipo": "canal",
+   "nombre": "VinTV",
+   "pais": "es",
+   "alias": [
+    "VINTV",
+    "VIN TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "buen-viaje",
+   "tipo": "canal",
+   "nombre": "¡Buen Viaje!",
+   "pais": "es",
+   "alias": [
+    "¡BUEN VIAJE!",
+    "BUEN VIAJE",
+    "�BUEN VIAJE!"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "squirrel",
+   "tipo": "canal",
+   "nombre": "Squirrel",
+   "pais": "es",
+   "alias": [
+    "SQUIRREL",
+    "SQUIRREL TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "cubavision-internacional",
+   "tipo": "canal",
+   "nombre": "Cubavisión Internacional",
+   "pais": "int",
+   "alias": [
+    "CUBAVISION",
+    "CUBAVISIÓN",
+    "CUBAVISION INTERNACIONAL",
+    "CUBAVISIÓN INTERNACIONAL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "tve",
+   "tipo": "canal",
+   "nombre": "TVE",
+   "pais": "es",
+   "alias": [
+    "TVE"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "az-corazon",
+   "tipo": "canal",
+   "nombre": "Azteca Corazón",
+   "pais": "int",
+   "alias": [
+    "AZ CORAZON",
+    "AZ CORAZÓN",
+    "AZTECA CORAZON",
+    "AZTECA CORAZÓN"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "amc-western",
+   "tipo": "canal",
+   "nombre": "AMC Western",
+   "pais": "es",
+   "alias": [
+    "AMC WESTERN"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "cadena-dial",
+   "tipo": "canal",
+   "nombre": "Cadena Dial",
+   "pais": "es",
+   "alias": [
+    "CADENA DIAL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "flaix-fm",
+   "tipo": "canal",
+   "nombre": "Flaix FM",
+   "pais": "es",
+   "alias": [
+    "FLAIX FM",
+    "FLAIXFM"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "ib3-radio",
+   "tipo": "canal",
+   "nombre": "IB3 Ràdio",
+   "pais": "es",
+   "alias": [
+    "IB3 RADIO",
+    "IB3 RÀDIO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "radio-olot",
+   "tipo": "canal",
+   "nombre": "Ràdio Olot",
+   "pais": "es",
+   "alias": [
+    "RADIO OLOT",
+    "RÀDIO OLOT"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "pocoyo",
+   "tipo": "canal",
+   "nombre": "Pocoyó",
+   "pais": "es",
+   "alias": [
+    "POCOYO",
+    "POCOYÓ",
+    "POCOYO TV",
+    "POCOYÓ TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "snapped",
+   "tipo": "canal",
+   "nombre": "Snapped",
+   "pais": "int",
+   "alias": [
+    "SNAPPED"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "el-club-de-la-comedia",
+   "tipo": "canal",
+   "nombre": "El club de la comedia",
+   "pais": "es",
+   "alias": [
+    "EL CLUB DE LA COMEDIA",
+    "CLUB DE LA COMEDIA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
   }
  ],
- "version": 4
+ "version": 5
 }

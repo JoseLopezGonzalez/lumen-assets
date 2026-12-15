@@ -8,7 +8,7 @@ por jsDelivr:
 
 ## Qué hay en `dist/`
 
-- 267 canales (`canales/`): 236 de España y 31 internacionales (`pais: int`: CNN, Euronews, BBC…).
+- 298 canales (`canales/`): 252 de España y 46 internacionales (`pais: int`: CNN, Euronews, BBC, Fox Sports…).
 - 73 escudos (`escudos/`): LaLiga, Segunda y los equipos de la Champions. Con el id de su
   escudo en ESPN (`espn`), para casarlos con el calendario.
 - 35 competiciones (`competiciones/`): fútbol, F1, MotoGP, baloncesto, tenis, golf, ciclismo,

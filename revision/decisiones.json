@@ -6179,5 +6179,388 @@
     "tinta": true
    }
   ]
+ },
+ "al-jazeera-english": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#d4a42c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "bloomberg": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#fc9c1c",
+    "tinta": false
+   },
+   {
+    "color": "#fcbc14",
+    "tinta": true
+   }
+  ]
+ },
+ "fox-sports": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "fox-sports-2": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "fox-sports-3": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "fox-sports-premium": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fc2404",
+    "tinta": false
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "discovery-home-and-health": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#f4bc2c",
+    "tinta": true
+   },
+   {
+    "color": "#9c9c9c",
+    "tinta": true
+   }
+  ]
+ },
+ "oan": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#cc0404",
+    "tinta": true
+   }
+  ]
+ },
+ "awe": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "bein-sports-xtra-espanol": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#5c2c8c",
+    "tinta": true
+   }
+  ]
+ },
+ "hbo-max": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   }
+  ]
+ },
+ "cbn": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#1c9cdc",
+    "tinta": true
+   }
+  ]
+ },
+ "la-septima": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fc4444",
+    "tinta": true
+   }
+  ]
+ },
+ "diez-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#245cac",
+    "tinta": true
+   },
+   {
+    "color": "#4c4c44",
+    "tinta": true
+   }
+  ]
+ },
+ "bon-dia-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#fc0404",
+    "tinta": true
+   },
+   {
+    "color": "#fc0464",
+    "tinta": true
+   },
+   {
+    "color": "#fc043c",
+    "tinta": false
+   }
+  ]
+ },
+ "andorra-tv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#1c5484",
+    "tinta": true
+   }
+  ]
+ },
+ "sx3": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#6414d4",
+    "tinta": true
+   },
+   {
+    "color": "#44d484",
+    "tinta": true
+   },
+   {
+    "color": "#fc4c64",
+    "tinta": true
+   }
+  ]
+ },
+ "vintv": {
+  "modo": "solo",
+  "tinta": [
+   "#ffffeb",
+   "#e8642a"
+  ]
+ },
+ "buen-viaje": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#0cc4f4",
+    "tinta": true
+   },
+   {
+    "color": "#fca404",
+    "tinta": true
+   }
+  ]
+ },
+ "squirrel": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#040404",
+    "tinta": true
+   }
+  ]
+ },
+ "cubavision-internacional": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#7c241c",
+    "tinta": false
+   },
+   {
+    "color": "#e4d4cc",
+    "tinta": false
+   },
+   {
+    "color": "#9c2c24",
+    "tinta": false
+   },
+   {
+    "color": "#5c1c14",
+    "tinta": false
+   }
+  ]
+ },
+ "tve": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#1c94e4",
+    "tinta": true
+   },
+   {
+    "color": "#2cb4f4",
+    "tinta": true
+   },
+   {
+    "color": "#0c5ccc",
+    "tinta": true
+   }
+  ]
+ },
+ "az-corazon": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#cc2434",
+    "tinta": true
+   }
+  ]
+ },
+ "amc-western": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#342404",
+    "tinta": true
+   }
+  ]
+ },
+ "cadena-dial": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#4ca414",
+    "tinta": true
+   },
+   {
+    "color": "#040c6c",
+    "tinta": true
+   }
+  ]
+ },
+ "flaix-fm": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#e4242c",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   }
+  ]
+ },
+ "ib3-radio": {
+  "modo": "silueta",
+  "hueco": [
+   "#ffffff"
+  ]
+ },
+ "radio-olot": {
+  "modo": "silueta",
+  "hueco": [
+   "#ffffff"
+  ]
+ },
+ "pocoyo": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#fcfcfc",
+    "tinta": true
+   },
+   {
+    "color": "#fc443c",
+    "tinta": false
+   },
+   {
+    "color": "#d42c44",
+    "tinta": false
+   },
+   {
+    "color": "#34bcfc",
+    "tinta": false
+   },
+   {
+    "color": "#a4cc14",
+    "tinta": false
+   },
+   {
+    "color": "#fcc41c",
+    "tinta": true
+   },
+   {
+    "color": "#6444f4",
+    "tinta": false
+   }
+  ]
+ },
+ "snapped": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#241c24",
+    "tinta": true
+   }
+  ]
+ },
+ "el-club-de-la-comedia": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#040404",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   }
+  ]
  }
 }

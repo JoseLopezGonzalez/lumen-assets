@@ -21,7 +21,9 @@
   "nombre": "3/24",
   "pais": "es",
   "alias": [
-   "3/24"
+   "3/24",
+   "324 CATALUÑA",
+   "3/24 CATALUÑA"
   ],
   "color": "png/3-24.png",
   "origen": {
@@ -700,7 +702,8 @@
    "COMEDIA POR M+",
    "M+ COMEDIA",
    "MOVISTAR COMEDIA",
-   "MOVISTAR+ COMEDIA"
+   "MOVISTAR+ COMEDIA",
+   "COMEDIA"
   ],
   "color": "png/comedia-por-movistar-plus.png",
   "origen": {
@@ -1207,7 +1210,8 @@
   "nombre": "DreamWorks",
   "pais": "es",
   "alias": [
-   "DREAMWORKS"
+   "DREAMWORKS",
+   "DREAM WORK"
   ],
   "color": "png/dreamworks-channel.png",
   "origen": {
@@ -1270,7 +1274,8 @@
   "nombre": "Energy",
   "pais": "es",
   "alias": [
-   "ENERGY"
+   "ENERGY",
+   "E.ENERGY"
   ],
   "color": "png/energy.png",
   "origen": {
@@ -1314,7 +1319,9 @@
   "alias": [
    "ETB BASQUE",
    "EITB BASQUE",
-   "EITB"
+   "EITB",
+   "EITB P.VASCO",
+   "EITB PAIS VASCO"
   ],
   "color": "png/etb-basque.png",
   "origen": {
@@ -1328,7 +1335,8 @@
   "nombre": "ETB 1",
   "pais": "es",
   "alias": [
-   "ETB 1"
+   "ETB 1",
+   "ETB 1 ON"
   ],
   "color": "png/etb1.png",
   "origen": {
@@ -1342,7 +1350,8 @@
   "nombre": "ETB 2",
   "pais": "es",
   "alias": [
-   "ETB 2"
+   "ETB 2",
+   "ETB 2 ON"
   ],
   "color": "png/etb2.png",
   "origen": {
@@ -1459,7 +1468,8 @@
   "pais": "es",
   "alias": [
    "FDF",
-   "FACTORÍA DE FICCIÓN"
+   "FACTORÍA DE FICCIÓN",
+   "FACTOR A DE FICCIN"
   ],
   "color": "png/fdf.png",
   "origen": {
@@ -1515,7 +1525,8 @@
   "nombre": "Fight Sports",
   "pais": "es",
   "alias": [
-   "FIGHT SPORTS"
+   "FIGHT SPORTS",
+   "FIGHT SPORT"
   ],
   "color": "png/fight-sports.png",
   "origen": {
@@ -1577,7 +1588,11 @@
    "TVG GALICIA",
    "TVG TV GALICIA",
    "TVG -TV GALICIA",
-   "TVGA"
+   "TVGA",
+   "TVG EUROPA",
+   "TELEVISIÓN DE GALICIA EUROPA",
+   "TELEVISIÓN DE GALICIA AMÉRICA",
+   "TVG AMERICA"
   ],
   "color": "png/galicia.png",
   "origen": {
@@ -1619,7 +1634,8 @@
   "nombre": "GOL",
   "pais": "es",
   "alias": [
-   "GOL"
+   "GOL",
+   "GOL MUNDIAL"
   ],
   "color": "png/gol.png",
   "origen": {
@@ -1815,7 +1831,9 @@
    "LALIGA TV 2 POR M+",
    "M+ LALIGA TV 2",
    "MOVISTAR LALIGA TV 2",
-   "MOVISTAR+ LALIGA TV 2"
+   "MOVISTAR+ LALIGA TV 2",
+   "LALIGATVMULTI2",
+   "LALIGA TV MULTI 2"
   ],
   "color": "png/laliga-tv-2-por-movistar-plus.png",
   "origen": {
@@ -1833,7 +1851,9 @@
    "LALIGA TV 3 POR M+",
    "M+ LALIGA TV 3",
    "MOVISTAR LALIGA TV 3",
-   "MOVISTAR+ LALIGA TV 3"
+   "MOVISTAR+ LALIGA TV 3",
+   "LALIGATVMULTI3",
+   "LALIGA TV MULTI 3"
   ],
   "color": "png/laliga-tv-3-por-movistar-plus.png",
   "origen": {
@@ -1851,7 +1871,9 @@
    "LALIGA TV 4 POR M+",
    "M+ LALIGA TV 4",
    "MOVISTAR LALIGA TV 4",
-   "MOVISTAR+ LALIGA TV 4"
+   "MOVISTAR+ LALIGA TV 4",
+   "LALIGATVMULTI4",
+   "LALIGA TV MULTI 4"
   ],
   "color": "png/laliga-tv-4-por-movistar-plus.png",
   "origen": {
@@ -1975,7 +1997,10 @@
   "nombre": "LaLiga TV Hypermotion",
   "pais": "es",
   "alias": [
-   "LALIGA TV HYPERMOTION"
+   "LALIGA TV HYPERMOTION",
+   "LIGA SMARTBANK",
+   "LALIGA SMARTBANK",
+   "LALIGA SMARTBANK TV"
   ],
   "color": "png/laliga-tv-hypermotion.png",
   "origen": {
@@ -1998,7 +2023,9 @@
    "MOVISTAR+ LALIGA TV",
    "LALIGATV",
    "LA LIGA",
-   "LALIGA TV"
+   "LALIGA TV",
+   "LALIGA TV BAR",
+   "LALIGAPLUS"
   ],
   "color": "svg/laliga-tv-por-movistar-plus.svg",
   "origen": {
@@ -2856,7 +2883,13 @@
   "nombre": "Runtime",
   "pais": "es",
   "alias": [
-   "RUNTIME"
+   "RUNTIME",
+   "RUNTIME ACCIÓN",
+   "RUNTIME CRIMEN",
+   "RUNTIME COMEDIA",
+   "RUNTIME CLÁSICOS",
+   "RUNTIME ROMANCE",
+   "RUNTIME THRILLER + TERROR"
   ],
   "color": "png/run-time.png",
   "origen": {
@@ -3195,7 +3228,8 @@
   "nombre": "Televisión Melilla",
   "pais": "es",
   "alias": [
-   "TELEVISIÓN MELILLA"
+   "TELEVISIÓN MELILLA",
+   "TV MELILLA"
   ],
   "color": "png/television-melilla.png",
   "origen": {
@@ -5785,6 +5819,507 @@
   "color": "svg/telesur.svg",
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:TeleSUR-Logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "al-jazeera-english",
+  "tipo": "canal",
+  "nombre": "Al Jazeera English",
+  "pais": "int",
+  "alias": [
+   "AL JAZEERA ENGLISH",
+   "AL JAZEERA"
+  ],
+  "color": "png/al-jazeera-english.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/aljazeera-uk.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "bloomberg",
+  "tipo": "canal",
+  "nombre": "Bloomberg",
+  "pais": "int",
+  "alias": [
+   "BLOOMBERG",
+   "BLOOMBERG TV"
+  ],
+  "color": "png/bloomberg.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/bloomberg-television-us.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "fox-sports",
+  "tipo": "canal",
+  "nombre": "Fox Sports",
+  "pais": "int",
+  "alias": [
+   "FOX SPORT",
+   "FOX SPORTS",
+   "FOX SPORT 1",
+   "FOX SPORTS 1"
+  ],
+  "color": "png/fox-sports.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/fox-sports-ar.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "fox-sports-2",
+  "tipo": "canal",
+  "nombre": "Fox Sports 2",
+  "pais": "int",
+  "alias": [
+   "FOX SPORT 2",
+   "FOX SPORTS 2"
+  ],
+  "color": "png/fox-sports-2.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/fox-sports-2-ar.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "fox-sports-3",
+  "tipo": "canal",
+  "nombre": "Fox Sports 3",
+  "pais": "int",
+  "alias": [
+   "FOX SPORT 3",
+   "FOX SPORTS 3"
+  ],
+  "color": "png/fox-sports-3.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/fox-sports-3-ar.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "fox-sports-premium",
+  "tipo": "canal",
+  "nombre": "Fox Sports Premium",
+  "pais": "int",
+  "alias": [
+   "FOX SPORT PREMIUM",
+   "FOX SPORTS PREMIUM"
+  ],
+  "color": "png/fox-sports-premium.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/fox-sports-premium-ar.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "discovery-home-and-health",
+  "tipo": "canal",
+  "nombre": "Discovery Home & Health",
+  "pais": "int",
+  "alias": [
+   "DISCOVERY H&H",
+   "DISCOVERY HOME & HEALTH"
+  ],
+  "color": "png/discovery-home-and-health.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/discovery-home-and-health-uk.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "oan",
+  "tipo": "canal",
+  "nombre": "One America News",
+  "pais": "int",
+  "alias": [
+   "ONE AMERICA NEWS PLUS (OAN)",
+   "OAN",
+   "ONE AMERICA NEWS"
+  ],
+  "color": "png/oan.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/one-america-news-network-us.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "awe",
+  "tipo": "canal",
+  "nombre": "AWE",
+  "pais": "int",
+  "alias": [
+   "A WEALTH OF ENTERTAINMENT PLUS (AWE PLUS)",
+   "AWE",
+   "AWE PLUS"
+  ],
+  "color": "png/awe.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/awe-us.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "bein-sports-xtra-espanol",
+  "tipo": "canal",
+  "nombre": "beIN Sports Xtra Español",
+  "pais": "int",
+  "alias": [
+   "BEIN SPORTS XTRA N",
+   "BEIN SPORTS XTRA Ñ",
+   "BEIN SPORTS XTRA ESPAÑOL"
+  ],
+  "color": "png/bein-sports-xtra-espanol.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/bein-sports-xtra-espanol-us.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "hbo-max",
+  "tipo": "canal",
+  "nombre": "HBO Max",
+  "pais": "int",
+  "alias": [
+   "HBO MAX",
+   "HBO MAX AVANCES",
+   "MAX AVANCES"
+  ],
+  "color": "png/hbo-max.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/hbo-max-us.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "cbn",
+  "tipo": "canal",
+  "nombre": "CBN",
+  "pais": "int",
+  "alias": [
+   "CBN",
+   "CBN ESPANOL",
+   "CBN ESPAÑOL"
+  ],
+  "color": "png/cbn.png",
+  "origen": {
+   "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/cbn-us.png",
+   "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "la-septima",
+  "tipo": "canal",
+  "nombre": "La Séptima",
+  "pais": "es",
+  "alias": [
+   "LA SEPTIMA",
+   "LA SÉPTIMA"
+  ],
+  "color": "svg/la-septima.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:La_Séptima.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "diez-tv",
+  "tipo": "canal",
+  "nombre": "Diez TV",
+  "pais": "es",
+  "alias": [
+   "DIEZ TV",
+   "DIEZ TV UBEDA",
+   "DIEZ TV ÚBEDA",
+   "DIEZ TV ANDUJAR",
+   "DIEZ TV ANDÚJAR"
+  ],
+  "color": "svg/diez-tv.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Diez_TV_(2021).svg",
+   "licencia": "CC0"
+  }
+ },
+ {
+  "id": "bon-dia-tv",
+  "tipo": "canal",
+  "nombre": "Bon Dia TV",
+  "pais": "es",
+  "alias": [
+   "BON DIA TV",
+   "BONDIA TV"
+  ],
+  "color": "png/bon-dia-tv.png",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Logo_Bon_Dia_TV.png",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "andorra-tv",
+  "tipo": "canal",
+  "nombre": "Andorra Televisió",
+  "pais": "int",
+  "alias": [
+   "ANDORRA TV",
+   "ANDORRA TELEVISIO",
+   "ANDORRA TELEVISIÓ",
+   "ATV ANDORRA"
+  ],
+  "color": "png/andorra-tv.png",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Logo_Andorra_Televisió.png",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "sx3",
+  "tipo": "canal",
+  "nombre": "SX3",
+  "pais": "es",
+  "alias": [
+   "SX3"
+  ],
+  "color": "svg/sx3.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:SX3_logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "vintv",
+  "tipo": "canal",
+  "nombre": "VinTV",
+  "pais": "es",
+  "alias": [
+   "VINTV",
+   "VIN TV"
+  ],
+  "color": "png/vintv.png",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Logo_de_VinTV.png",
+   "licencia": "Public domain"
+  },
+  "mono": {
+   "modo": "solo",
+   "tinta": [
+    "#ffffeb",
+    "#e8642a"
+   ],
+   "tolerancia": 60
+  }
+ },
+ {
+  "id": "buen-viaje",
+  "tipo": "canal",
+  "nombre": "¡Buen Viaje!",
+  "pais": "es",
+  "alias": [
+   "¡BUEN VIAJE!",
+   "BUEN VIAJE",
+   "�BUEN VIAJE!"
+  ],
+  "color": "png/buen-viaje.png",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Buen_Viaje_logo.png",
+   "licencia": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "squirrel",
+  "tipo": "canal",
+  "nombre": "Squirrel",
+  "pais": "es",
+  "alias": [
+   "SQUIRREL",
+   "SQUIRREL TV"
+  ],
+  "color": "svg/squirrel.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Squirrel_TV_logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "cubavision-internacional",
+  "tipo": "canal",
+  "nombre": "Cubavisión Internacional",
+  "pais": "int",
+  "alias": [
+   "CUBAVISION",
+   "CUBAVISIÓN",
+   "CUBAVISION INTERNACIONAL",
+   "CUBAVISIÓN INTERNACIONAL"
+  ],
+  "color": "png/cubavision-internacional.png",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Cvinternacional.png",
+   "licencia": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "tve",
+  "tipo": "canal",
+  "nombre": "TVE",
+  "pais": "es",
+  "alias": [
+   "TVE"
+  ],
+  "color": "svg/tve.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:TVE.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "az-corazon",
+  "tipo": "canal",
+  "nombre": "Azteca Corazón",
+  "pais": "int",
+  "alias": [
+   "AZ CORAZON",
+   "AZ CORAZÓN",
+   "AZTECA CORAZON",
+   "AZTECA CORAZÓN"
+  ],
+  "color": "svg/az-corazon.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:TV_Azteca_Corazón_logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "amc-western",
+  "tipo": "canal",
+  "nombre": "AMC Western",
+  "pais": "es",
+  "alias": [
+   "AMC WESTERN"
+  ],
+  "color": "png/amc-western.png",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:AMC_Western_%_282026-.n.v.%_29.webp",
+   "licencia": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "cadena-dial",
+  "tipo": "canal",
+  "nombre": "Cadena Dial",
+  "pais": "es",
+  "alias": [
+   "CADENA DIAL"
+  ],
+  "color": "svg/cadena-dial.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Cadena_Dial.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "flaix-fm",
+  "tipo": "canal",
+  "nombre": "Flaix FM",
+  "pais": "es",
+  "alias": [
+   "FLAIX FM",
+   "FLAIXFM"
+  ],
+  "color": "svg/flaix-fm.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Flaix_FM.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "ib3-radio",
+  "tipo": "canal",
+  "nombre": "IB3 Ràdio",
+  "pais": "es",
+  "alias": [
+   "IB3 RADIO",
+   "IB3 RÀDIO"
+  ],
+  "color": "png/ib3-radio.png",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:IB3_radio_logo.jpg",
+   "licencia": "CC0"
+  },
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#ffffff"
+   ],
+   "tolerancia": 90
+  }
+ },
+ {
+  "id": "radio-olot",
+  "tipo": "canal",
+  "nombre": "Ràdio Olot",
+  "pais": "es",
+  "alias": [
+   "RADIO OLOT",
+   "RÀDIO OLOT"
+  ],
+  "color": "png/radio-olot.png",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:LogoRàdioOlot.png",
+   "licencia": "Public domain"
+  },
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#ffffff"
+   ],
+   "tolerancia": 90
+  }
+ },
+ {
+  "id": "pocoyo",
+  "tipo": "canal",
+  "nombre": "Pocoyó",
+  "pais": "es",
+  "alias": [
+   "POCOYO",
+   "POCOYÓ",
+   "POCOYO TV",
+   "POCOYÓ TV"
+  ],
+  "color": "svg/pocoyo.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Pocoyo.svg",
+   "licencia": "Copyrighted free use"
+  }
+ },
+ {
+  "id": "snapped",
+  "tipo": "canal",
+  "nombre": "Snapped",
+  "pais": "int",
+  "alias": [
+   "SNAPPED"
+  ],
+  "color": "png/snapped.png",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Snapped_(Official_Logo).png",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "el-club-de-la-comedia",
+  "tipo": "canal",
+  "nombre": "El club de la comedia",
+  "pais": "es",
+  "alias": [
+   "EL CLUB DE LA COMEDIA",
+   "CLUB DE LA COMEDIA"
+  ],
+  "color": "svg/el-club-de-la-comedia.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:El_Club_de_la_Comedia.svg",
    "licencia": "Public domain"
   }
  }
