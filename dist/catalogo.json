@@ -1,7 +1,7 @@
 {
  "formato": 1,
- "version": 11,
- "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v11/dist/",
+ "version": 12,
+ "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v12/dist/",
  "tipos": {
   "canal": {
    "carpeta": "canales",
@@ -34,8 +34,8 @@
   "plataforma": {
    "carpeta": "plataformas",
    "lienzo": [
-    512,
-    256
+    384,
+    384
    ]
   },
   "circuito": {
@@ -20741,8 +20741,8 @@
     "negro"
    ],
    "lienzo": [
-    512,
-    256
+    384,
+    384
    ]
   },
   {
@@ -20758,8 +20758,8 @@
     "negro"
    ],
    "lienzo": [
-    512,
-    256
+    384,
+    384
    ]
   },
   {
@@ -20775,8 +20775,8 @@
     "negro"
    ],
    "lienzo": [
-    512,
-    256
+    384,
+    384
    ]
   },
   {
@@ -20792,8 +20792,8 @@
     "negro"
    ],
    "lienzo": [
-    512,
-    256
+    384,
+    384
    ]
   },
   {
@@ -20809,8 +20809,8 @@
     "negro"
    ],
    "lienzo": [
-    512,
-    256
+    384,
+    384
    ]
   },
   {
@@ -20826,8 +20826,8 @@
     "negro"
    ],
    "lienzo": [
-    512,
-    256
+    384,
+    384
    ]
   },
   {
@@ -20843,8 +20843,8 @@
     "negro"
    ],
    "lienzo": [
-    512,
-    256
+    384,
+    384
    ]
   },
   {
@@ -20860,8 +20860,8 @@
     "negro"
    ],
    "lienzo": [
-    512,
-    256
+    384,
+    384
    ]
   }
  ]

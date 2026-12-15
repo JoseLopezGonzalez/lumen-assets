@@ -22,8 +22,10 @@ por jsDelivr:
   WWE), snooker, dardos, Juegos Olímpicos y las ligas de EE. UU. 13 de motor llevan además
   una foto genérica (`foto`, 960×540) para el fondo de su miniatura.
 - 8 plataformas (`plataformas/`): Netflix, Prime Video, Disney+, HBO Max, Movistar Plus+, Apple TV,
-  SkyShowtime y Filmin, lienzo 512×256 como los canales. La app pinta su `blanco` sobre el
-  degradado de cada marca (en la tarjeta, al abrirla y en su menú).
+  SkyShowtime y Filmin, en la forma compacta de su icono (la «N», «prime video» en dos líneas,
+  «sky SHO»), lienzo 384×384. Las que no tienen ese vector en Wikimedia salen del icono de TMDB
+  sin su placa, vectorizado (potrace). La app pinta su `blanco` sobre el degradado de cada marca
+  (en la tarjeta, al abrirla y en su menú).
 - 263 banderas (`banderas/`): redondas, de [circle-flags](https://github.com/HatScripts/circle-flags)
   (MIT). Id = código ISO (`gb-eng` para Inglaterra), con `espn` (id de la selección) y
   `espn_codigo` (el nombre de su bandera en ESPN). Sólo estilo `color`, lienzo 384×384.

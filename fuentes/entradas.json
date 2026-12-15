@@ -17800,12 +17800,13 @@
   ],
   "color": "svg/plataforma-netflix.svg",
   "origen": {
-   "url": "https://commons.wikimedia.org/wiki/File:Netflix_2015_logo.svg",
-   "licencia": "Public domain"
+   "url": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png",
+   "licencia": "TMDB (icono del proveedor, sin su placa y vectorizado)"
   },
   "mono": {
    "modo": "silueta"
-  }
+  },
+  "escala": 0.74
  },
  {
   "id": "prime-video",
@@ -17816,8 +17817,8 @@
   ],
   "color": "svg/plataforma-prime-video.svg",
   "origen": {
-   "url": "https://commons.wikimedia.org/wiki/File:Prime_Video_logo_(2024).svg",
-   "licencia": "Public domain"
+   "url": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+   "licencia": "TMDB (icono del proveedor, sin su placa y vectorizado)"
   },
   "mono": {
    "modo": "silueta"
@@ -17853,7 +17854,8 @@
   },
   "mono": {
    "modo": "silueta"
-  }
+  },
+  "escala": 0.9
  },
  {
   "id": "movistar-plus",
@@ -17896,8 +17898,8 @@
   ],
   "color": "svg/plataforma-skyshowtime.svg",
   "origen": {
-   "url": "https://commons.wikimedia.org/wiki/File:SkyShowtime_Logo.svg",
-   "licencia": "Public domain"
+   "url": "https://image.tmdb.org/t/p/original/ube1pVpP3FklRkeyQjlDkkC3tL2.png",
+   "licencia": "TMDB (icono del proveedor, sin su placa y vectorizado)"
   },
   "mono": {
    "modo": "silueta"
@@ -17910,10 +17912,10 @@
   "alias": [
    "FILMIN"
   ],
-  "color": "png/plataforma-filmin.png",
+  "color": "svg/plataforma-filmin.svg",
   "origen": {
-   "url": "https://commons.wikimedia.org/wiki/File:Logotipo_Filmin_2023.png",
-   "licencia": "CC BY-SA 4.0"
+   "url": "https://image.tmdb.org/t/p/original/pQ3G3Ts5SWjy3Ds4Y6QZWoZFAKJ.png",
+   "licencia": "TMDB (icono del proveedor, sin su placa y vectorizado)"
   },
   "mono": {
    "modo": "silueta"
