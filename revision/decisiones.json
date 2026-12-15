@@ -5698,29 +5698,8 @@
   ]
  },
  "historia": {
-  "modo": "auto",
-  "colores": [
-   {
-    "color": "#fcfcfc",
-    "tinta": true
-   },
-   {
-    "color": "#d48c3c",
-    "tinta": false
-   },
-   {
-    "color": "#b45c2c",
-    "tinta": true
-   },
-   {
-    "color": "#f4bc4c",
-    "tinta": false
-   },
-   {
-    "color": "#ec3434",
-    "tinta": true
-   }
-  ]
+  "modo": "silueta",
+  "hueco": []
  },
  "skyshowtime": {
   "modo": "auto",
@@ -5968,15 +5947,15 @@
   "modo": "auto",
   "colores": [
    {
-    "color": "#d42434",
-    "tinta": true
-   },
-   {
     "color": "#fcfcfc",
     "tinta": true
    },
    {
-    "color": "#04448c",
+    "color": "#1c448c",
+    "tinta": false
+   },
+   {
+    "color": "#cc142c",
     "tinta": false
    }
   ]
@@ -6097,6 +6076,106 @@
   "colores": [
    {
     "color": "#ec144c",
+    "tinta": true
+   }
+  ]
+ },
+ "flooxer": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#6cbc3c",
+    "tinta": true
+   }
+  ]
+ },
+ "enfamilia": {
+  "modo": "silueta",
+  "hueco": []
+ },
+ "hispantv": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#343434",
+    "tinta": true
+   },
+   {
+    "color": "#fcfcfc",
+    "tinta": false
+   },
+   {
+    "color": "#fca41c",
+    "tinta": false
+   },
+   {
+    "color": "#bc141c",
+    "tinta": false
+   }
+  ]
+ },
+ "el-pais": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#242424",
+    "tinta": true
+   },
+   {
+    "color": "#046ca4",
+    "tinta": true
+   }
+  ]
+ },
+ "rt-espanol": {
+  "modo": "silueta",
+  "hueco": [
+   "#000000"
+  ]
+ },
+ "bbc-news": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#ec0404",
+    "tinta": true
+   }
+  ]
+ },
+ "star-tve": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#04c44c",
+    "tinta": true
+   }
+  ]
+ },
+ "telesur": {
+  "modo": "auto",
+  "colores": [
+   {
+    "color": "#ecb454",
+    "tinta": true
+   },
+   {
+    "color": "#747474",
+    "tinta": true
+   },
+   {
+    "color": "#04a45c",
+    "tinta": true
+   },
+   {
+    "color": "#646c9c",
+    "tinta": true
+   },
+   {
+    "color": "#c45454",
+    "tinta": true
+   },
+   {
+    "color": "#449cd4",
     "tinta": true
    }
   ]

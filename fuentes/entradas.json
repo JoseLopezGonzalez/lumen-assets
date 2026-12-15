@@ -827,7 +827,10 @@
   "nombre": "DAZN",
   "pais": "es",
   "alias": [
-   "DAZN"
+   "DAZN",
+   "DAZN BALONCESTO",
+   "DAZN MOTOGP",
+   "DAZN BAR"
   ],
   "color": "png/dazn.png",
   "origen": {
@@ -1708,7 +1711,15 @@
   "nombre": "Iberalia TV",
   "pais": "es",
   "alias": [
-   "IBERALIA TV"
+   "IBERALIA TV",
+   "IBERALIA",
+   "IBERALIA CAZA",
+   "IBERALIA PESCA",
+   "IBERALIA 100% CAZA",
+   "IBERALIA 100% PESCA",
+   "IBERALIA ORIGINAL",
+   "IBERALIACAZA",
+   "IBERALIAPESCA"
   ],
   "color": "png/iberalia-tv.png",
   "origen": {
@@ -5315,7 +5326,9 @@
   "pais": "int",
   "alias": [
    "FRANCE 24",
-   "FRANCE24"
+   "FRANCE24",
+   "FRANCE24 (FR)",
+   "FRANCE 24 ES"
   ],
   "color": "png/france-24.png",
   "origen": {
@@ -5641,6 +5654,138 @@
   "origen": {
    "url": "https://github.com/tv-logo/tv-logos/blob/main/countries/international/arirang-int.png",
    "licencia": "tv-logos"
+  }
+ },
+ {
+  "id": "flooxer",
+  "tipo": "canal",
+  "nombre": "Flooxer",
+  "pais": "es",
+  "alias": [
+   "FLOOXER"
+  ],
+  "color": "svg/flooxer.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Flooxer_logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "enfamilia",
+  "tipo": "canal",
+  "nombre": "Enfamilia",
+  "pais": "es",
+  "alias": [
+   "ENFAMILIA",
+   "EN FAMILIA"
+  ],
+  "color": "svg/enfamilia.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Enfamilia_(logotipo).svg",
+   "licencia": "CC0"
+  },
+  "mono": {
+   "modo": "silueta"
+  }
+ },
+ {
+  "id": "hispantv",
+  "tipo": "canal",
+  "nombre": "HispanTV",
+  "pais": "int",
+  "alias": [
+   "HISPAN TV",
+   "HISPANTV"
+  ],
+  "color": "svg/hispantv.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:HispanTv_logo.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "el-pais",
+  "tipo": "canal",
+  "nombre": "El País",
+  "pais": "es",
+  "alias": [
+   "EL PAIS",
+   "EL PAÍS",
+   "EL PAIS TV"
+  ],
+  "color": "svg/el-pais.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:El_Pais_logo_2007.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "rt-espanol",
+  "tipo": "canal",
+  "nombre": "RT en Español",
+  "pais": "int",
+  "alias": [
+   "RT ESPAÑOL",
+   "RT EN ESPAÑOL",
+   "RT"
+  ],
+  "color": "svg/rt-espanol.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Russia-today-logo.svg",
+   "licencia": "Public domain"
+  },
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#000000"
+   ],
+   "tolerancia": 90
+  }
+ },
+ {
+  "id": "bbc-news",
+  "tipo": "canal",
+  "nombre": "BBC News",
+  "pais": "int",
+  "alias": [
+   "BBC WORLD",
+   "BBC WORLD NEWS",
+   "BBC NEWS"
+  ],
+  "color": "svg/bbc-news.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:BBC_World_News_2022.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "star-tve",
+  "tipo": "canal",
+  "nombre": "Star TVE",
+  "pais": "es",
+  "alias": [
+   "STAR TVE",
+   "TVE INT",
+   "TVE INTERNACIONAL"
+  ],
+  "color": "svg/star-tve.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Star_TVE_2026.svg",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "id": "telesur",
+  "tipo": "canal",
+  "nombre": "teleSUR",
+  "pais": "int",
+  "alias": [
+   "TELESUR"
+  ],
+  "color": "svg/telesur.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:TeleSUR-Logo.svg",
+   "licencia": "Public domain"
   }
  }
 ]

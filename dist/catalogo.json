@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v3/dist/",
+ "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v4/dist/",
  "tipos": {
   "canal": {
    "carpeta": "canales",
@@ -1077,7 +1077,10 @@
    "nombre": "DAZN",
    "pais": "es",
    "alias": [
-    "DAZN"
+    "DAZN",
+    "DAZN BALONCESTO",
+    "DAZN MOTOGP",
+    "DAZN BAR"
    ],
    "estilos": [
     "color",
@@ -2188,7 +2191,15 @@
    "nombre": "Iberalia TV",
    "pais": "es",
    "alias": [
-    "IBERALIA TV"
+    "IBERALIA TV",
+    "IBERALIA",
+    "IBERALIA CAZA",
+    "IBERALIA PESCA",
+    "IBERALIA 100% CAZA",
+    "IBERALIA 100% PESCA",
+    "IBERALIA ORIGINAL",
+    "IBERALIACAZA",
+    "IBERALIAPESCA"
    ],
    "estilos": [
     "color",
@@ -6685,7 +6696,9 @@
    "pais": "int",
    "alias": [
     "FRANCE 24",
-    "FRANCE24"
+    "FRANCE24",
+    "FRANCE24 (FR)",
+    "FRANCE 24 ES"
    ],
    "estilos": [
     "color",
@@ -7104,7 +7117,161 @@
     512,
     256
    ]
+  },
+  {
+   "id": "flooxer",
+   "tipo": "canal",
+   "nombre": "Flooxer",
+   "pais": "es",
+   "alias": [
+    "FLOOXER"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "enfamilia",
+   "tipo": "canal",
+   "nombre": "Enfamilia",
+   "pais": "es",
+   "alias": [
+    "ENFAMILIA",
+    "EN FAMILIA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "hispantv",
+   "tipo": "canal",
+   "nombre": "HispanTV",
+   "pais": "int",
+   "alias": [
+    "HISPAN TV",
+    "HISPANTV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "el-pais",
+   "tipo": "canal",
+   "nombre": "El País",
+   "pais": "es",
+   "alias": [
+    "EL PAIS",
+    "EL PAÍS",
+    "EL PAIS TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "rt-espanol",
+   "tipo": "canal",
+   "nombre": "RT en Español",
+   "pais": "int",
+   "alias": [
+    "RT ESPAÑOL",
+    "RT EN ESPAÑOL",
+    "RT"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "bbc-news",
+   "tipo": "canal",
+   "nombre": "BBC News",
+   "pais": "int",
+   "alias": [
+    "BBC WORLD",
+    "BBC WORLD NEWS",
+    "BBC NEWS"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "star-tve",
+   "tipo": "canal",
+   "nombre": "Star TVE",
+   "pais": "es",
+   "alias": [
+    "STAR TVE",
+    "TVE INT",
+    "TVE INTERNACIONAL"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "telesur",
+   "tipo": "canal",
+   "nombre": "teleSUR",
+   "pais": "int",
+   "alias": [
+    "TELESUR"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
   }
  ],
- "version": 3
+ "version": 4
 }
