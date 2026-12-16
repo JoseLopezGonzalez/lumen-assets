@@ -6,6 +6,8 @@ cat = json.loads((ROOT / "dist/catalogo.json").read_text())
 src = {e["id"]: e for e in json.loads((ROOT / "fuentes/entradas.json").read_text())}
 items = []
 for e in cat["entradas"]:
+    if not e["estilos"]:  # una competición sin logo: sólo sirve para reconocerla
+        continue
     s = src[e["id"]]
     items.append({
         "id": e["id"], "nombre": e["nombre"], "tipo": e["tipo"],

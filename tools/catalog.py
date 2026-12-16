@@ -12,7 +12,8 @@ def main():
         styles = [s for s in ("color", "negativo", "blanco", "negro") if (folder / f"{s}.png").exists()]
         if (folder / "foto.jpg").exists():
             styles.append("foto")
-        if "color" not in styles and not t.get("photo_only"):
+        logo_less = e["tipo"] == "competicion" and not e.get("color")
+        if "color" not in styles and not t.get("photo_only") and not logo_less:
             raise SystemExit(f"falta generar {e['id']}")
         out = {k: v for k, v in e.items() if k in KEEP}
         out["estilos"] = styles

@@ -9,15 +9,18 @@ por jsDelivr:
 ## Qué hay en `dist/`
 
 - 298 canales (`canales/`): 252 de España y 46 internacionales (`pais: int`: CNN, Euronews, BBC, Fox Sports…).
-- 343 escudos (`escudos/`): LaLiga, Segunda, Primera y Segunda Federación, Premier, Serie A,
+- 361 escudos (`escudos/`): LaLiga, Segunda, Primera y Segunda Federación, Premier, Serie A,
   Bundesliga, Ligue 1, las tres competiciones europeas, Liga F y la Champions femenina. Con el
   id de su escudo en ESPN (`espn`), para casarlos con el calendario, y en `espn_mas` los equipos
   femeninos que llevan el mismo escudo (los que tienen uno propio son entradas aparte).
-- 123 competiciones (`competiciones/`): fútbol (también Supercopa, Primera Federación, Liga F,
+  También los 18 de la liga de Emiratos (de TheSportsDB y Wikipedia; sin id de ESPN, que no la
+  cubre: casan por nombre).
+- 170 competiciones (`competiciones/`), 136 con logo: fútbol (también Supercopa, Primera Federación, Liga F,
   Copa de la Reina y la FIFA para los amistosos; copas, supercopas y segundas de Italia,
   Francia, Inglaterra, Escocia, Alemania y Portugal; Liga Saudí, Eredivisie, Süper Lig, Liga MX,
   Brasileirão, Argentina, Libertadores, Sudamericana, Copa América, Eurocopa, Supercopa de
-  Europa y las continentales de Asia, África y la CONCACAF), motor (F1, MotoGP, Superbikes, Dakar,
+  Europa y las continentales de Asia, África y la CONCACAF; liga, copas y supercopa de Emiratos,
+  Qatar, Egipto, Champions de la CAF, J1, A-League, Grecia, Austria, Suiza y Dinamarca), motor (F1, MotoGP, Superbikes, Dakar,
   WRC, Le Mans…), baloncesto, balonmano, tenis, golf, ciclismo, atletismo, combate (UFC,
   WWE), snooker, dardos, Juegos Olímpicos y las ligas de EE. UU. 13 de motor llevan además
   una foto genérica (`foto`, 960×540) para el fondo de su miniatura.
@@ -34,6 +37,26 @@ por jsDelivr:
 - 41 circuitos (`circuitos/`) de F1 y MotoGP: sólo `foto` (960×540, de Wikimedia Commons con
   su licencia en `fuentes/entradas.json`), con el país (`pais`, para la bandera) y en `alias`
   los nombres con que lo dan los calendarios y `SERIE:GP DE …` (`F1:GP DE MALASIA`).
+
+**Cómo se reconoce cada competición** (desde la v14; antes era una tabla dentro de la app). Cada
+competición lleva:
+
+- `textos`: con qué aparece en la guía o el calendario. Expresiones regulares (casi siempre
+  frases tal cual) sobre el texto de la competición y el nombre del evento, en minúsculas y sin
+  tildes, enteras por palabras. **Gana la coincidencia más larga**: «supercopa de italia» antes
+  que «supercopa», «afc champions league» antes que «champions league»; a igual largo, la que
+  tiene `deporte`. `alias` sigue siendo informativo (lleva siglas como «CAN» o «RSL» que, buscadas
+  dentro de un texto, darían falsos aciertos).
+- `deporte`: en qué deporte vale («futbol», «baloncesto», «tenis», «f1», «motos», o la pista que se
+  deduce del texto: «voleibol», «golf»…). Sin él, en cualquiera.
+- `categoria`: «femenina» o «sub21». Si el texto dice que es femenino o sub-21 (en fútbol
+  «femenina», «women», «sub-21», «u21», «juvenil»…; en baloncesto «femenina», «women»), sólo valen
+  las que la tienen: una «Premier League femenina» no lleva el logo de la Premier.
+- `fondo`: el color de la miniatura («#0A1A5C»), oscuro para que el blanco se lea encima.
+
+Una competición sin `color` en `fuentes/entradas.json` sale en el catálogo con `estilos` vacío:
+no tiene logo, pero reconocerla evita darle el de otra (la «Supercopa de Arabia Saudí» no es la
+de España, las ATP Finals no son el logo genérico de la ATP).
 
 `catalogo.json` lista cada entrada (id, tipo, nombre oficial, alias con los que sale en las
 listas, país y estilos que tiene). Cada imagen está en `dist/<carpeta del tipo>/<id>/`:

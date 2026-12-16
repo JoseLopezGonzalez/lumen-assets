@@ -61,7 +61,15 @@ WORK = 2400           # lado largo del logo recortado al trabajar la máscara
 INK = {"blanco": (255, 255, 255), "negro": (0, 0, 0)}
 # Lo que pasa de cada entrada al catálogo. `espn_mas`: otros ids de ESPN con el mismo escudo
 # (el equipo femenino); `espn_codigo`: el de una selección en las banderas de ESPN («esp»).
-KEEP = ("id", "tipo", "nombre", "alias", "pais", "colores", "espn", "espn_mas", "espn_codigo")
+# Competiciones (v14): `textos`, cómo se reconoce en la guía o el calendario (expresiones
+# regulares, casi siempre frases, enteras por palabras, sobre el texto en minúsculas y sin
+# tildes; gana la coincidencia más larga); `deporte`, en el que vale («futbol», «baloncesto»,
+# «tenis», «f1», «motos», o la pista: «voleibol», «golf»…; sin él, en cualquiera); `categoria`,
+# «femenina» o «sub21» (las únicas que valen si el texto dice que es femenino o sub-21); y
+# `fondo`, el color de la miniatura («#0A1A5C»). Una competición sin `color` (sin logo) sale
+# igual en el catálogo, con `estilos` vacío: sirve para reconocerla y no darle el logo de otra.
+KEEP = ("id", "tipo", "nombre", "alias", "pais", "colores", "espn", "espn_mas", "espn_codigo",
+        "textos", "deporte", "categoria", "fondo")
 
 
 def render(path: Path, long_side: int) -> np.ndarray:
@@ -343,6 +351,12 @@ def build_photo(entry: dict, folder: Path):
 def build(entry: dict) -> dict:
     t = TYPES[entry["tipo"]]
     folder = DIST / t["dir"] / entry["id"]
+    if entry["tipo"] == "competicion" and not entry.get("color"):
+        out = {k: v for k, v in entry.items() if k in KEEP}
+        out["estilos"] = []
+        out["lienzo"] = list(t["canvas"])
+        out["_mono"] = None
+        return out
     if t.get("photo_only"):
         build_photo(entry, folder)
         out = {k: v for k, v in entry.items() if k in KEEP}

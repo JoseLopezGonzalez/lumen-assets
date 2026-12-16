@@ -3566,7 +3566,15 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:LaLiga_EA_Sports_2023_Vertical_Logo.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "laliga",
+   "la liga",
+   "primera division(?! de (?!espana))",
+   "liga ea sports"
+  ],
+  "deporte": "futbol",
+  "fondo": "#FF4B44"
  },
  {
   "id": "champions",
@@ -3582,7 +3590,14 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:UEFA_Champions_League_logo_no_text.svg + https://commons.wikimedia.org/wiki/File:UEFA_Champions_League_logo.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "champions league",
+   "liga de campeones",
+   "champions"
+  ],
+  "deporte": "futbol",
+  "fondo": "#0A1A5C"
  },
  {
   "id": "real-madrid",
@@ -4913,7 +4928,15 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:LaLiga_Hypermotion_2023_Vertical_Logo.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "hypermotion",
+   "segunda division",
+   "laliga 2",
+   "liga smartbank"
+  ],
+  "deporte": "futbol",
+  "fondo": "#1F6F8B"
  },
  {
   "id": "copa-del-rey",
@@ -4927,7 +4950,12 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:Copa_del_Rey_logo_(2021).svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "copa del rey(?! de (?!espana|futbol))"
+  ],
+  "deporte": "futbol",
+  "fondo": "#9E1B32"
  },
  {
   "id": "europa-league",
@@ -4941,7 +4969,13 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:UEFA_Europa_League_logo_(2024_version).svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "europa league",
+   "liga europa"
+  ],
+  "deporte": "futbol",
+  "fondo": "#D9480F"
  },
  {
   "id": "conference-league",
@@ -4957,7 +4991,12 @@
   },
   "mono": {
    "modo": "silueta"
-  }
+  },
+  "textos": [
+   "conference league"
+  ],
+  "deporte": "futbol",
+  "fondo": "#0E8A3E"
  },
  {
   "id": "premier-league",
@@ -4971,7 +5010,12 @@
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:Premier_League_Logo.svg",
    "licencia": "Fair use"
-  }
+  },
+  "textos": [
+   "premier league"
+  ],
+  "deporte": "futbol",
+  "fondo": "#3D195B"
  },
  {
   "id": "serie-a",
@@ -4993,7 +5037,12 @@
    ],
    "tolerancia": 90
   },
-  "mono_desde": "svg/serie-a-mono.svg"
+  "mono_desde": "svg/serie-a-mono.svg",
+  "textos": [
+   "serie a"
+  ],
+  "deporte": "futbol",
+  "fondo": "#1B3FA0"
  },
  {
   "id": "bundesliga",
@@ -5007,7 +5056,12 @@
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:Bundesliga_logo_(2017).svg",
    "licencia": "Fair use"
-  }
+  },
+  "textos": [
+   "bundesliga"
+  ],
+  "deporte": "futbol",
+  "fondo": "#C00A14"
  },
  {
   "id": "ligue-1",
@@ -5021,7 +5075,12 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:Logo_Ligue_1_McDonald%27s_2024.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "ligue 1"
+  ],
+  "deporte": "futbol",
+  "fondo": "#13294B"
  },
  {
   "id": "mundial",
@@ -5044,7 +5103,15 @@
     "#000000"
    ],
    "tolerancia": 200
-  }
+  },
+  "textos": [
+   "mundial",
+   "copa del mundo",
+   "copa mundial",
+   "world cup"
+  ],
+  "deporte": "futbol",
+  "fondo": "#8A1538"
  },
  {
   "id": "nations-league",
@@ -5066,7 +5133,13 @@
    ],
    "tolerancia": 200
   },
-  "mono_desde": "svg/nations-league-blanco.svg"
+  "mono_desde": "svg/nations-league-blanco.svg",
+  "textos": [
+   "nations league",
+   "liga de naciones"
+  ],
+  "deporte": "futbol",
+  "fondo": "#14213D"
  },
  {
   "id": "mundial-clubes",
@@ -5083,7 +5156,13 @@
   },
   "mono": {
    "modo": "silueta"
-  }
+  },
+  "textos": [
+   "mundial de clubes",
+   "club world cup"
+  ],
+  "deporte": "futbol",
+  "fondo": "#8A1538"
  },
  {
   "id": "fa-cup",
@@ -5097,7 +5176,12 @@
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:FA_Cup_logo_(2020).svg",
    "licencia": "Fair use"
-  }
+  },
+  "textos": [
+   "fa cup",
+   "copa fa"
+  ],
+  "deporte": "futbol"
  },
  {
   "id": "f1",
@@ -5122,7 +5206,14 @@
    "url": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2025_Nr._1_Verstappen.jpg",
    "licencia": "CC BY-SA 4.0",
    "autor": "Lukas Raich"
-  }
+  },
+  "textos": [
+   "f1",
+   "formula 1",
+   "formula uno"
+  ],
+  "deporte": "f1",
+  "fondo": "#C8102E"
  },
  {
   "id": "motogp",
@@ -5145,7 +5236,12 @@
    "url": "https://commons.wikimedia.org/wiki/File:MotoGP_2025_Malaysian_Grand_Prix_-_Ducati_Lenovo_-_Francesco_Bagnaia.jpg",
    "licencia": "CC BY-SA 4.0",
    "autor": "Liauzh"
-  }
+  },
+  "textos": [
+   "motogp"
+  ],
+  "deporte": "motos",
+  "fondo": "#2B2B2B"
  },
  {
   "id": "acb",
@@ -5168,7 +5264,13 @@
     "#000000"
    ],
    "tolerancia": 200
-  }
+  },
+  "textos": [
+   "acb",
+   "liga endesa"
+  ],
+  "deporte": "baloncesto",
+  "fondo": "#0B3A82"
  },
  {
   "id": "euroliga",
@@ -5182,7 +5284,13 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:EuroLeague_logo.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "euroliga",
+   "euroleague"
+  ],
+  "deporte": "baloncesto",
+  "fondo": "#E35205"
  },
  {
   "id": "nba",
@@ -5196,7 +5304,12 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:National_Basketball_Association_logo_2017-present.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "nba"
+  ],
+  "deporte": "baloncesto",
+  "fondo": "#1D428A"
  },
  {
   "id": "atp",
@@ -5210,7 +5323,10 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:ATP_Tour_logo.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "atp"
+  ]
  },
  {
   "id": "wta",
@@ -5223,7 +5339,10 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:WTA_2025.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "wta"
+  ]
  },
  {
   "id": "roland-garros",
@@ -5245,7 +5364,10 @@
     "#000000"
    ],
    "tolerancia": 200
-  }
+  },
+  "textos": [
+   "roland garros"
+  ]
  },
  {
   "id": "wimbledon",
@@ -5259,7 +5381,10 @@
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:Wimbledon.svg",
    "licencia": "Fair use"
-  }
+  },
+  "textos": [
+   "wimbledon"
+  ]
  },
  {
   "id": "us-open",
@@ -5273,7 +5398,11 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:Usopen-horizontal-logo.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "us open"
+  ],
+  "deporte": "tenis"
  },
  {
   "id": "open-australia",
@@ -5288,7 +5417,11 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:Australian_Open_Logo_2017.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "open de australia",
+   "australian open"
+  ]
  },
  {
   "id": "ufc",
@@ -5301,7 +5434,10 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:UFC_Logo.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "ufc"
+  ]
  },
  {
   "id": "pga",
@@ -5316,7 +5452,10 @@
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:PGA_Tour_logo.svg",
    "licencia": "Fair use"
-  }
+  },
+  "textos": [
+   "pga"
+  ]
  },
  {
   "id": "nfl",
@@ -5330,7 +5469,11 @@
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:National_Football_League_logo.svg",
    "licencia": "CC-BY-4.0"
-  }
+  },
+  "textos": [
+   "nfl",
+   "super bowl"
+  ]
  },
  {
   "id": "nhl",
@@ -5352,7 +5495,10 @@
     "#000000"
    ],
    "tolerancia": 200
-  }
+  },
+  "textos": [
+   "nhl"
+  ]
  },
  {
   "id": "mlb",
@@ -5374,7 +5520,11 @@
     "#BF0D3E"
    ],
    "tolerancia": 60
-  }
+  },
+  "textos": [
+   "mlb",
+   "world series"
+  ]
  },
  {
   "id": "ehf-champions",
@@ -5390,7 +5540,10 @@
   },
   "mono": {
    "modo": "silueta"
-  }
+  },
+  "textos": [
+   "ehf champions"
+  ]
  },
  {
   "id": "tour-de-francia",
@@ -5405,7 +5558,11 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:Tour_de_France_logo_(black_background).svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "tour de francia",
+   "tour de france"
+  ]
  },
  {
   "id": "vuelta",
@@ -5420,7 +5577,11 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:La_Vuelta_(Spain)_logo.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "vuelta a espana",
+   "la vuelta"
+  ]
  },
  {
   "id": "giro",
@@ -5435,7 +5596,11 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:Giro_d%27Italia_-_Logo_2018.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "giro de italia",
+   "giro d'italia"
+  ]
  },
  {
   "id": "copa-davis",
@@ -5449,7 +5614,11 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:Logo_Davis_Cup.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "copa davis",
+   "davis cup"
+  ]
  },
  {
   "id": "historia",
@@ -12373,7 +12542,13 @@
    "url": "https://en.wikipedia.org/wiki/File:Supercopa-de-Espa%C3%B1a-RFEF.svg",
    "licencia": "Fair use"
   },
-  "pais": "es"
+  "pais": "es",
+  "textos": [
+   "supercopa de espana",
+   "supercopa(?! de (?!espana|futbol))"
+  ],
+  "deporte": "futbol",
+  "fondo": "#6E5317"
  },
  {
   "id": "fifa",
@@ -12388,7 +12563,17 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:FIFA_logo_without_slogan.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "amistoso",
+   "amistosos",
+   "amistoso internacional",
+   "friendly",
+   "friendlies",
+   "international friendly"
+  ],
+  "deporte": "futbol",
+  "fondo": "#1F4E79"
  },
  {
   "id": "liga-f",
@@ -12407,7 +12592,13 @@
   "pais": "es",
   "mono": {
    "modo": "silueta"
-  }
+  },
+  "textos": [
+   "liga f"
+  ],
+  "deporte": "futbol",
+  "categoria": "femenina",
+  "fondo": "#6A2C91"
  },
  {
   "id": "primera-federacion",
@@ -12423,7 +12614,15 @@
    "url": "https://commons.wikimedia.org/wiki/File:Primera_Federaci%C3%B3n.svg",
    "licencia": "Public domain"
   },
-  "pais": "es"
+  "pais": "es",
+  "textos": [
+   "primera federacion",
+   "primera rfef",
+   "1 rfef",
+   "primera division rfef"
+  ],
+  "deporte": "futbol",
+  "fondo": "#B8321E"
  },
  {
   "id": "champions-femenina",
@@ -12438,7 +12637,16 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:UEFA_Women%27s_Champions_League_logo.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "women's champions league",
+   "womens champions league",
+   "champions femenina",
+   "liga de campeones femenina"
+  ],
+  "deporte": "futbol",
+  "categoria": "femenina",
+  "fondo": "#0A1A5C"
  },
  {
   "id": "copa-de-la-reina",
@@ -12452,7 +12660,13 @@
    "url": "https://commons.wikimedia.org/wiki/File:Textlogo_Copa_de_la_Reina.svg",
    "licencia": "Public domain"
   },
-  "pais": "es"
+  "pais": "es",
+  "textos": [
+   "copa de la reina"
+  ],
+  "deporte": "futbol",
+  "categoria": "femenina",
+  "fondo": "#9E1B32"
  },
  {
   "id": "arenas-club",
@@ -14766,6 +14980,320 @@
   }
  },
  {
+  "id": "al-ain",
+  "tipo": "escudo",
+  "nombre": "Al Ain",
+  "pais": "ae",
+  "alias": [
+   "AL AIN",
+   "AL-AIN",
+   "AL AIN FC",
+   "AL AIN CLUB"
+  ],
+  "color": "png/escudos/al-ain.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/0w2bk51747334688.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "shabab-al-ahli",
+  "tipo": "escudo",
+  "nombre": "Shabab Al-Ahli",
+  "pais": "ae",
+  "alias": [
+   "SHABAB AL AHLI",
+   "SHABAB AL-AHLI",
+   "SHABAB AL AHLI DUBAI",
+   "SHABAB AL-AHLI DUBAI",
+   "SHABAB ALAHLI",
+   "AL AHLI DUBAI",
+   "SHABAB AL AHLI CLUB"
+  ],
+  "color": "png/escudos/shabab-al-ahli.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/k21gkm1617893374.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "al-wahda",
+  "tipo": "escudo",
+  "nombre": "Al Wahda",
+  "pais": "ae",
+  "alias": [
+   "AL WAHDA",
+   "AL-WAHDA",
+   "AL WAHDA FC",
+   "AL WAHDA SC",
+   "AL WAHDA ABU DHABI",
+   "AL WAHDA ABU DABI"
+  ],
+  "color": "png/escudos/al-wahda.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/99xc7w1578858847.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "al-jazira",
+  "tipo": "escudo",
+  "nombre": "Al Jazira",
+  "pais": "ae",
+  "alias": [
+   "AL JAZIRA",
+   "AL-JAZIRA",
+   "AL JAZIRA CLUB",
+   "AL JAZIRA ABU DHABI",
+   "AL JAZEERA ABU DHABI"
+  ],
+  "color": "png/escudos/al-jazira.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/uknsoq1642708421.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "sharjah",
+  "tipo": "escudo",
+  "nombre": "Sharjah",
+  "pais": "ae",
+  "alias": [
+   "SHARJAH",
+   "SHARJAH FC",
+   "AL SHARJAH",
+   "SHARJA",
+   "SHARJAH CLUB"
+  ],
+  "color": "png/escudos/sharjah.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/kccfg11753982654.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "al-wasl",
+  "tipo": "escudo",
+  "nombre": "Al Wasl",
+  "pais": "ae",
+  "alias": [
+   "AL WASL",
+   "AL-WASL",
+   "AL WASL FC",
+   "AL WASL DUBAI"
+  ],
+  "color": "png/escudos/al-wasl.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/s3o3ew1578859398.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "al-nasr-dubai",
+  "tipo": "escudo",
+  "nombre": "Al Nasr (Dubái)",
+  "pais": "ae",
+  "alias": [
+   "AL NASR DUBAI",
+   "AL-NASR DUBAI",
+   "AL NASR SC",
+   "AL NASR DUBAI SC",
+   "AL NASR SC DUBAI"
+  ],
+  "color": "png/escudos/al-nasr-dubai.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/oy1zwv1753982526.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "baniyas",
+  "tipo": "escudo",
+  "nombre": "Baniyas",
+  "pais": "ae",
+  "alias": [
+   "BANIYAS",
+   "BANI YAS",
+   "BANIYAS SC",
+   "BANIYAS CLUB"
+  ],
+  "color": "png/escudos/baniyas.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/ps3a4d1578859691.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "ajman",
+  "tipo": "escudo",
+  "nombre": "Ajman",
+  "pais": "ae",
+  "alias": [
+   "AJMAN",
+   "AJMAN CLUB",
+   "AJMAN FC"
+  ],
+  "color": "png/escudos/ajman.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/zohyna1677576452.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "ittihad-kalba",
+  "tipo": "escudo",
+  "nombre": "Ittihad Kalba",
+  "pais": "ae",
+  "alias": [
+   "ITTIHAD KALBA",
+   "AL ITTIHAD KALBA",
+   "AL-ITTIHAD KALBA",
+   "KALBA",
+   "ITTIHAD KALBA FC"
+  ],
+  "color": "png/escudos/ittihad-kalba.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/lwjc661718210928.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "al-bataeh",
+  "tipo": "escudo",
+  "nombre": "Al Bataeh",
+  "pais": "ae",
+  "alias": [
+   "AL BATAEH",
+   "AL-BATAEH",
+   "AL BATAEH CLUB",
+   "AL BATAEH FC",
+   "BATAEH"
+  ],
+  "color": "png/escudos/al-bataeh.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/7zftaj1718211067.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "dibba-al-hisn",
+  "tipo": "escudo",
+  "nombre": "Dibba Al-Hisn",
+  "pais": "ae",
+  "alias": [
+   "DIBBA AL HISN",
+   "DIBBA AL-HISN",
+   "DIBBA"
+  ],
+  "color": "png/escudos/dibba-al-hisn.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/6mf89t1720512941.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "al-urooba",
+  "tipo": "escudo",
+  "nombre": "Al Urooba",
+  "pais": "ae",
+  "alias": [
+   "AL UROOBA",
+   "AL OROOBA",
+   "AL-UROOBA",
+   "AL-OROOBA",
+   "AL OROUBA",
+   "AL UROOBA CLUB"
+  ],
+  "color": "png/escudos/al-urooba.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/023gkb1625755739.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "al-dhafra",
+  "tipo": "escudo",
+  "nombre": "Al Dhafra",
+  "pais": "ae",
+  "alias": [
+   "AL DHAFRA",
+   "AL-DHAFRA",
+   "AL DHAFRA FC",
+   "AL DAFRA"
+  ],
+  "color": "png/escudos/al-dhafra.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/613mvk1753982733.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "hatta",
+  "tipo": "escudo",
+  "nombre": "Hatta",
+  "pais": "ae",
+  "alias": [
+   "HATTA",
+   "HATTA CLUB"
+  ],
+  "color": "png/escudos/hatta.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/lyeqae1613546070.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "emirates-club",
+  "tipo": "escudo",
+  "nombre": "Emirates Club",
+  "pais": "ae",
+  "alias": [
+   "EMIRATES CLUB",
+   "AL EMARAT",
+   "EMIRATES CSC"
+  ],
+  "color": "png/escudos/emirates-club.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/t7k92p1625755733.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "al-fujairah",
+  "tipo": "escudo",
+  "nombre": "Al Fujairah",
+  "pais": "ae",
+  "alias": [
+   "AL FUJAIRAH",
+   "FUJAIRAH",
+   "AL-FUJAIRAH",
+   "FUJAIRAH FC",
+   "AL FUJAIRAH SC"
+  ],
+  "color": "png/escudos/al-fujairah.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/team/badge/29ca1g1796008935.png",
+   "licencia": "TheSportsDB"
+  }
+ },
+ {
+  "id": "khor-fakkan",
+  "tipo": "escudo",
+  "nombre": "Khor Fakkan",
+  "pais": "ae",
+  "alias": [
+   "KHOR FAKKAN",
+   "KHORFAKKAN",
+   "KHOR FAKKAN CLUB",
+   "KHOR FAKAN"
+  ],
+  "color": "svg/khor-fakkan.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Khor_Fakkan_Club_logo.svg",
+   "licencia": "Fair use"
+  }
+ },
+ {
   "id": "europeo-sub21",
   "tipo": "competicion",
   "nombre": "Europeo Sub-21",
@@ -14793,7 +15321,20 @@
     "#000000"
    ],
    "tolerancia": 200
-  }
+  },
+  "textos": [
+   "europeo sub 21",
+   "europeo sub-21",
+   "eurocopa sub 21",
+   "eurocopa sub-21",
+   "u21 euro",
+   "euro sub 21",
+   "european under-21",
+   "under-21 championship",
+   "under 21 championship"
+  ],
+  "deporte": "futbol",
+  "categoria": "sub21"
  },
  {
   "id": "moto2",
@@ -14809,7 +15350,10 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:Moto2_logo_(2024).svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "moto2"
+  ]
  },
  {
   "id": "moto3",
@@ -14835,7 +15379,10 @@
    "url": "https://commons.wikimedia.org/wiki/File:Moto3_riders_racing_at_2025_Dutch_TT.jpg",
    "licencia": "Public domain",
    "autor": "TeamEG00"
-  }
+  },
+  "textos": [
+   "moto3"
+  ]
  },
  {
   "id": "motoe",
@@ -14852,7 +15399,10 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:Moto-E_logo_(2024).svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "motoe"
+  ]
  },
  {
   "id": "wsbk",
@@ -14884,7 +15434,14 @@
    "url": "https://commons.wikimedia.org/wiki/File:Toprak_Razgatlioglu_WSBK_French_Round_2025.jpg",
    "licencia": "CC BY-SA 4.0",
    "autor": "Patrice OLIVIER France"
-  }
+  },
+  "textos": [
+   "superbike",
+   "superbikes",
+   "wsbk",
+   "worldsbk"
+  ],
+  "fondo": "#8E0F1A"
  },
  {
   "id": "dakar",
@@ -14911,7 +15468,11 @@
    "url": "https://commons.wikimedia.org/wiki/File:Dakar_Rally_2021_-_Stage_02_(50801187862).jpg",
    "licencia": "CC BY 2.0",
    "autor": "EKSRX"
-  }
+  },
+  "textos": [
+   "dakar"
+  ],
+  "fondo": "#8A4B14"
  },
  {
   "id": "indycar",
@@ -14941,7 +15502,14 @@
    "url": "https://commons.wikimedia.org/wiki/File:Chip_Ganassi_Racing_2025_Indy_500_Winner_-_%C3%81lex_Palou.jpg",
    "licencia": "CC BY-SA 4.0",
    "autor": "OctaviaCombi"
-  }
+  },
+  "textos": [
+   "indycar",
+   "indy 500",
+   "500 millas de indianapolis",
+   "indianapolis 500"
+  ],
+  "fondo": "#1E1E1E"
  },
  {
   "id": "nascar",
@@ -14969,7 +15537,11 @@
    "url": "https://commons.wikimedia.org/wiki/File:Kyle_Larson_5_Sonoma_2025.jpg",
    "licencia": "CC BY-SA 4.0",
    "autor": "TaurusEmerald"
-  }
+  },
+  "textos": [
+   "nascar"
+  ],
+  "fondo": "#0B3D91"
  },
  {
   "id": "wec",
@@ -14997,7 +15569,13 @@
    "url": "https://commons.wikimedia.org/wiki/File:2024_6_Hours_of_Spa-Francorchamps_Lamborghini_Iron_Lynx_Lamborghini_SC63_No.63_(DSC02437).jpg",
    "licencia": "CC BY-SA 4.0",
    "autor": "MarcelX42"
-  }
+  },
+  "textos": [
+   "wec",
+   "mundial de resistencia",
+   "world endurance"
+  ],
+  "fondo": "#0E2B5C"
  },
  {
   "id": "24h-le-mans",
@@ -15025,7 +15603,12 @@
    "url": "https://commons.wikimedia.org/wiki/File:24H_Le_Mans_2025_Nr._50.jpg",
    "licencia": "CC BY-SA 4.0",
    "autor": "Lukas Raich"
-  }
+  },
+  "textos": [
+   "le mans",
+   "24 horas de le mans"
+  ],
+  "fondo": "#0E2B5C"
  },
  {
   "id": "wrc",
@@ -15061,7 +15644,15 @@
    "url": "https://commons.wikimedia.org/wiki/File:Kalle_Rovanper%C3%A4_Rally_Finland_2025_Ouninpohja.jpg",
    "licencia": "CC BY 4.0",
    "autor": "Antti Leppänen"
-  }
+  },
+  "textos": [
+   "wrc",
+   "mundial de rallies",
+   "world rally championship",
+   "rally de",
+   "rallye"
+  ],
+  "fondo": "#102A54"
  },
  {
   "id": "formula-e",
@@ -15089,7 +15680,11 @@
    "url": "https://commons.wikimedia.org/wiki/File:2025-07-12_Motorsport,_ABB_FIA_Formula_E_World_Championship,_Berlin_E-Prix_2025_STP_0189.jpg",
    "licencia": "CC BY-SA 4.0",
    "autor": "Steffen Prößdorf"
-  }
+  },
+  "textos": [
+   "formula e"
+  ],
+  "fondo": "#1A1446"
  },
  {
   "id": "f2",
@@ -15117,7 +15712,12 @@
    "url": "https://commons.wikimedia.org/wiki/File:FIA_F2_Austria_2025_Nr._1_Fornaroli.jpg",
    "licencia": "CC BY-SA 4.0",
    "autor": "Lukas Raich"
-  }
+  },
+  "textos": [
+   "formula 2",
+   "f2"
+  ],
+  "fondo": "#0B2A4A"
  },
  {
   "id": "dtm",
@@ -15150,7 +15750,11 @@
    "url": "https://commons.wikimedia.org/wiki/File:2025-04-26_Motorsport,_DTM,_Oschersleben_STP_3070.jpg",
    "licencia": "CC BY-SA 4.0",
    "autor": "Steffen Prößdorf"
-  }
+  },
+  "textos": [
+   "dtm"
+  ],
+  "fondo": "#00205B"
  },
  {
   "id": "extreme-e",
@@ -15165,7 +15769,10 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:Extreme_E_logo.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "extreme e"
+  ]
  },
  {
   "id": "eurocup",
@@ -15183,7 +15790,12 @@
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:EuroCup_Basketball_logo.svg",
    "licencia": "Fair use"
-  }
+  },
+  "textos": [
+   "eurocup",
+   "eurocopa"
+  ],
+  "deporte": "baloncesto"
  },
  {
   "id": "basketball-champions-league",
@@ -15201,7 +15813,14 @@
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:Basketball_Champions_League_logo.svg",
    "licencia": "Fair use"
-  }
+  },
+  "textos": [
+   "basketball champions league",
+   "bcl",
+   "champions league",
+   "champions"
+  ],
+  "deporte": "baloncesto"
  },
  {
   "id": "wnba",
@@ -15217,7 +15836,13 @@
    "url": "https://en.wikipedia.org/wiki/File:WNBA_logo.svg",
    "licencia": "Fair use"
   },
-  "pais": "us"
+  "pais": "us",
+  "textos": [
+   "wnba"
+  ],
+  "deporte": "baloncesto",
+  "categoria": "femenina",
+  "fondo": "#1D428A"
  },
  {
   "id": "eurobasket",
@@ -15235,7 +15860,12 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:FIBA_EuroBasket_logo.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "eurobasket",
+   "europeo"
+  ],
+  "deporte": "baloncesto"
  },
  {
   "id": "mundial-baloncesto",
@@ -15256,7 +15886,13 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:FIBA_Basketball_World_Cup_logo.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "mundial",
+   "copa del mundo",
+   "world cup"
+  ],
+  "deporte": "baloncesto"
  },
  {
   "id": "liga-femenina-endesa",
@@ -15274,7 +15910,14 @@
    "url": "https://en.wikipedia.org/wiki/File:Liga_Femenina_Endesa.svg",
    "licencia": "Fair use"
   },
-  "pais": "es"
+  "pais": "es",
+  "textos": [
+   "liga femenina endesa",
+   "liga femenina"
+  ],
+  "deporte": "baloncesto",
+  "categoria": "femenina",
+  "fondo": "#0B3A82"
  },
  {
   "id": "vnl",
@@ -15300,7 +15943,13 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:Volleyball_Nations_League_Logo.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "vnl",
+   "nations league",
+   "liga de naciones"
+  ],
+  "deporte": "voleibol"
  },
  {
   "id": "mundial-rugby",
@@ -15317,7 +15966,12 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:Rugby_World_Cup_footer_logo_(post-2023).svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "mundial de rugby",
+   "rugby world cup",
+   "copa del mundo de rugby"
+  ]
  },
  {
   "id": "futsal-champions",
@@ -15335,7 +15989,13 @@
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:UEFA_Futsal_Champions_League_logo.svg",
    "licencia": "Fair use"
-  }
+  },
+  "textos": [
+   "futsal champions league",
+   "uefa futsal",
+   "champions de futbol sala",
+   "champions league de futbol sala"
+  ]
  },
  {
   "id": "mls",
@@ -15362,7 +16022,12 @@
     "#000000"
    ],
    "tolerancia": 200
-  }
+  },
+  "textos": [
+   "mls",
+   "major league soccer"
+  ],
+  "deporte": "futbol"
  },
  {
   "id": "liga-asobal",
@@ -15378,7 +16043,10 @@
    "url": "https://r2.thesportsdb.com/images/media/league/badge/gktgiq1568314160.png",
    "licencia": "TheSportsDB"
   },
-  "pais": "es"
+  "pais": "es",
+  "textos": [
+   "asobal"
+  ]
  },
  {
   "id": "copa-del-rey-acb",
@@ -15401,7 +16069,11 @@
     "#ffffff"
    ],
    "tolerancia": 110
-  }
+  },
+  "textos": [
+   "copa del rey"
+  ],
+  "deporte": "baloncesto"
  },
  {
   "id": "monte-carlo",
@@ -15430,7 +16102,13 @@
     "#000000"
    ],
    "tolerancia": 200
-  }
+  },
+  "textos": [
+   "montecarlo",
+   "monte-carlo",
+   "monte carlo"
+  ],
+  "deporte": "tenis"
  },
  {
   "id": "cincinnati",
@@ -15450,7 +16128,11 @@
    "url": "https://en.wikipedia.org/wiki/File:Cincinnati_Open_logo.svg",
    "licencia": "Fair use"
   },
-  "pais": "us"
+  "pais": "us",
+  "textos": [
+   "cincinnati"
+  ],
+  "deporte": "tenis"
  },
  {
   "id": "madrid-open",
@@ -15472,7 +16154,12 @@
    "url": "https://commons.wikimedia.org/wiki/File:Logo_Masters_Madrid.svg",
    "licencia": "Public domain"
   },
-  "pais": "es"
+  "pais": "es",
+  "textos": [
+   "mutua",
+   "madrid"
+  ],
+  "deporte": "tenis"
  },
  {
   "id": "billie-jean-king-cup",
@@ -15491,7 +16178,10 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:Billie_Jean_King_Cup_Logo.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "billie jean"
+  ]
  },
  {
   "id": "wwe",
@@ -15520,7 +16210,13 @@
     "#000000"
    ],
    "tolerancia": 200
-  }
+  },
+  "textos": [
+   "wwe",
+   "smackdown",
+   "wrestlemania",
+   "royal rumble"
+  ]
  },
  {
   "id": "liv-golf",
@@ -15537,7 +16233,10 @@
   },
   "mono": {
    "modo": "silueta"
-  }
+  },
+  "textos": [
+   "liv golf"
+  ]
  },
  {
   "id": "lpga",
@@ -15561,7 +16260,10 @@
     "#000000"
    ],
    "tolerancia": 200
-  }
+  },
+  "textos": [
+   "lpga"
+  ]
  },
  {
   "id": "ryder-cup",
@@ -15583,7 +16285,10 @@
     "#000000"
    ],
    "tolerancia": 60
-  }
+  },
+  "textos": [
+   "ryder"
+  ]
  },
  {
   "id": "uci",
@@ -15613,7 +16318,13 @@
     "#f8df00",
     "#35b24a"
    ]
-  }
+  },
+  "textos": [
+   "uci",
+   "mundial de ciclismo",
+   "mundiales de ciclismo",
+   "campeonato del mundo de ciclismo"
+  ]
  },
  {
   "id": "milan-san-remo",
@@ -15634,7 +16345,14 @@
   "pais": "it",
   "mono": {
    "modo": "silueta"
-  }
+  },
+  "textos": [
+   "milan-san remo",
+   "milan san remo",
+   "milan-sanremo",
+   "sanremo",
+   "san remo"
+  ]
  },
  {
   "id": "lieja",
@@ -15651,7 +16369,11 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge%E2%80%93Bastogne%E2%80%93Li%C3%A8ge_logo.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "lieja",
+   "liege"
+  ]
  },
  {
   "id": "lombardia",
@@ -15676,7 +16398,10 @@
     "#000000"
    ],
    "tolerancia": 60
-  }
+  },
+  "textos": [
+   "lombardia"
+  ]
  },
  {
   "id": "volta-catalunya",
@@ -15695,7 +16420,12 @@
   "pais": "es",
   "mono": {
    "modo": "silueta"
-  }
+  },
+  "textos": [
+   "volta a catalunya",
+   "volta a cataluna",
+   "volta ciclista a catalunya"
+  ]
  },
  {
   "id": "tour-femenino",
@@ -15720,7 +16450,12 @@
     "#000000"
    ],
    "tolerancia": 60
-  }
+  },
+  "textos": [
+   "tour de france femmes",
+   "tour de francia femenino"
+  ],
+  "categoria": "femenina"
  },
  {
   "id": "diamond-league",
@@ -15739,7 +16474,11 @@
   },
   "mono": {
    "modo": "silueta"
-  }
+  },
+  "textos": [
+   "diamond league",
+   "liga de diamante"
+  ]
  },
  {
   "id": "world-athletics",
@@ -15759,7 +16498,13 @@
   },
   "mono": {
    "modo": "silueta"
-  }
+  },
+  "textos": [
+   "world athletics",
+   "mundial de atletismo",
+   "mundiales de atletismo",
+   "campeonato del mundo de atletismo"
+  ]
  },
  {
   "id": "world-snooker",
@@ -15779,7 +16524,10 @@
   },
   "mono": {
    "modo": "silueta"
-  }
+  },
+  "textos": [
+   "snooker"
+  ]
  },
  {
   "id": "pdc",
@@ -15799,7 +16547,11 @@
   },
   "mono": {
    "modo": "silueta"
-  }
+  },
+  "textos": [
+   "pdc",
+   "mundial de dardos"
+  ]
  },
  {
   "id": "juegos-olimpicos",
@@ -15825,7 +16577,13 @@
     "#000000"
    ],
    "tolerancia": 60
-  }
+  },
+  "textos": [
+   "juegos olimpicos",
+   "olimpiadas",
+   "olympics",
+   "jjoo"
+  ]
  },
  {
   "id": "ironman",
@@ -15844,7 +16602,10 @@
   },
   "mono": {
    "modo": "silueta"
-  }
+  },
+  "textos": [
+   "ironman"
+  ]
  },
  {
   "id": "tour-de-flandes",
@@ -15868,7 +16629,12 @@
     "#000000"
    ],
    "tolerancia": 60
-  }
+  },
+  "textos": [
+   "tour de flandes",
+   "ronde van vlaanderen",
+   "flandes"
+  ]
  },
  {
   "id": "paris-roubaix",
@@ -15887,7 +16653,12 @@
   "pais": "fr",
   "mono": {
    "modo": "silueta"
-  }
+  },
+  "textos": [
+   "paris-roubaix",
+   "paris roubaix",
+   "roubaix"
+  ]
  },
  {
   "id": "albert-park",
@@ -16937,7 +17708,14 @@
     "#000000"
    ],
    "tolerancia": 200
-  }
+  },
+  "textos": [
+   "coppa italia",
+   "copa italia",
+   "copa de italia"
+  ],
+  "deporte": "futbol",
+  "fondo": "#00543C"
  },
  {
   "id": "supercoppa-italiana",
@@ -16966,7 +17744,15 @@
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:Supercoppa_Italiana_logo.svg",
    "licencia": "Fair use"
-  }
+  },
+  "textos": [
+   "supercoppa italiana",
+   "supercoppa",
+   "supercopa de italia",
+   "supercopa italiana"
+  ],
+  "deporte": "futbol",
+  "fondo": "#0D2A5C"
  },
  {
   "id": "serie-b",
@@ -16992,7 +17778,13 @@
     "#000000"
    ],
    "tolerancia": 200
-  }
+  },
+  "textos": [
+   "serie b",
+   "serie bkt"
+  ],
+  "deporte": "futbol",
+  "fondo": "#0F3E7A"
  },
  {
   "id": "coupe-de-france",
@@ -17018,7 +17810,13 @@
     "#000000"
    ],
    "tolerancia": 200
-  }
+  },
+  "textos": [
+   "coupe de france",
+   "copa de francia"
+  ],
+  "deporte": "futbol",
+  "fondo": "#0B2E6B"
  },
  {
   "id": "trophee-des-champions",
@@ -17037,7 +17835,13 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:Trophée_des_Champions_logo_(2024).svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "trophee des champions",
+   "supercopa de francia"
+  ],
+  "deporte": "futbol",
+  "fondo": "#0E1F45"
  },
  {
   "id": "ligue-2",
@@ -17056,7 +17860,12 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:Logo_Ligue_2_BKT_2024.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "ligue 2"
+  ],
+  "deporte": "futbol",
+  "fondo": "#0D3B66"
  },
  {
   "id": "efl-cup",
@@ -17086,7 +17895,16 @@
     "#000000"
    ],
    "tolerancia": 200
-  }
+  },
+  "textos": [
+   "carabao cup",
+   "efl cup",
+   "copa de la liga inglesa",
+   "copa de la liga de inglaterra",
+   "english league cup"
+  ],
+  "deporte": "futbol",
+  "fondo": "#00573F"
  },
  {
   "id": "community-shield",
@@ -17114,7 +17932,13 @@
    ],
    "tolerancia": 200
   },
-  "escala": 1.3
+  "escala": 1.3,
+  "textos": [
+   "community shield",
+   "supercopa de inglaterra"
+  ],
+  "deporte": "futbol",
+  "fondo": "#1A1F5A"
  },
  {
   "id": "efl-championship",
@@ -17143,7 +17967,14 @@
     "#000000"
    ],
    "tolerancia": 200
-  }
+  },
+  "textos": [
+   "efl championship",
+   "sky bet championship",
+   "championship"
+  ],
+  "deporte": "futbol",
+  "fondo": "#1D2C4D"
  },
  {
   "id": "scottish-premiership",
@@ -17169,7 +18000,14 @@
   "pais": "gb-sct",
   "mono": {
    "modo": "silueta"
-  }
+  },
+  "textos": [
+   "scottish premiership",
+   "premiership escocesa",
+   "liga escocesa"
+  ],
+  "deporte": "futbol",
+  "fondo": "#3E1E68"
  },
  {
   "id": "dfb-pokal",
@@ -17196,7 +18034,14 @@
     "#000000"
    ],
    "tolerancia": 200
-  }
+  },
+  "textos": [
+   "dfb pokal",
+   "dfb-pokal",
+   "copa de alemania"
+  ],
+  "deporte": "futbol",
+  "fondo": "#006A3B"
  },
  {
   "id": "dfl-supercup",
@@ -17224,7 +18069,15 @@
     "#ffffff"
    ],
    "tolerancia": 80
-  }
+  },
+  "textos": [
+   "dfl supercup",
+   "dfl-supercup",
+   "supercopa de alemania",
+   "supercup alemana"
+  ],
+  "deporte": "futbol",
+  "fondo": "#2B2B2B"
  },
  {
   "id": "2-bundesliga",
@@ -17254,7 +18107,15 @@
     "#000000"
    ],
    "tolerancia": 200
-  }
+  },
+  "textos": [
+   "2\\. bundesliga",
+   "2 bundesliga",
+   "segunda bundesliga",
+   "bundesliga 2"
+  ],
+  "deporte": "futbol",
+  "fondo": "#8C0A12"
  },
  {
   "id": "liga-portugal",
@@ -17284,7 +18145,15 @@
     "#ffffff",
     "#868789"
    ]
-  }
+  },
+  "textos": [
+   "liga portugal",
+   "primeira liga",
+   "liga portuguesa",
+   "liga de portugal"
+  ],
+  "deporte": "futbol",
+  "fondo": "#0B2C5F"
  },
  {
   "id": "liga-portugal-2",
@@ -17312,7 +18181,12 @@
     "#ffffff",
     "#868789"
    ]
-  }
+  },
+  "textos": [
+   "liga portugal 2"
+  ],
+  "deporte": "futbol",
+  "fondo": "#20325C"
  },
  {
   "id": "saudi-pro-league",
@@ -17339,7 +18213,17 @@
   "origen": {
    "url": "https://en.wikipedia.org/wiki/File:Roshn_Saudi_League_Logo.svg",
    "licencia": "Fair use"
-  }
+  },
+  "textos": [
+   "saudi pro league",
+   "roshn saudi league",
+   "roshn",
+   "liga saudi",
+   "liga de arabia saudi",
+   "liga profesional saudi"
+  ],
+  "deporte": "futbol",
+  "fondo": "#0A5C36"
  },
  {
   "id": "eredivisie",
@@ -17360,7 +18244,14 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:Eredivisie_nieuw_logo_2017-.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "eredivisie",
+   "liga neerlandesa",
+   "liga de paises bajos"
+  ],
+  "deporte": "futbol",
+  "fondo": "#B2451F"
  },
  {
   "id": "super-lig",
@@ -17383,7 +18274,13 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:Trendyol_S%C3%BCper_Lig_logo_dikey.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "super lig",
+   "liga turca"
+  ],
+  "deporte": "futbol",
+  "fondo": "#B0122B"
  },
  {
   "id": "jupiler-pro-league",
@@ -17409,7 +18306,15 @@
   },
   "mono": {
    "modo": "silueta"
-  }
+  },
+  "textos": [
+   "jupiler pro league",
+   "jupiler",
+   "liga belga",
+   "belgian pro league"
+  ],
+  "deporte": "futbol",
+  "fondo": "#0F2E5C"
  },
  {
   "id": "liga-mx",
@@ -17442,7 +18347,14 @@
     "#000000"
    ],
    "tolerancia": 60
-  }
+  },
+  "textos": [
+   "liga mx",
+   "liga bbva mx",
+   "liga mexicana"
+  ],
+  "deporte": "futbol",
+  "fondo": "#0C2340"
  },
  {
   "id": "uefa-super-cup",
@@ -17464,7 +18376,15 @@
   },
   "mono": {
    "modo": "silueta"
-  }
+  },
+  "textos": [
+   "supercopa de europa",
+   "supercopa europea",
+   "uefa super cup",
+   "supercopa de la uefa"
+  ],
+  "deporte": "futbol",
+  "fondo": "#0A1A5C"
  },
  {
   "id": "eurocopa",
@@ -17494,7 +18414,16 @@
     "#000000"
    ],
    "tolerancia": 60
-  }
+  },
+  "textos": [
+   "eurocopa",
+   "uefa euro",
+   "euro 20\\d\\d",
+   "european championship",
+   "campeonato de europa"
+  ],
+  "deporte": "futbol",
+  "fondo": "#0B3C8C"
  },
  {
   "id": "libertadores",
@@ -17515,7 +18444,12 @@
   },
   "mono": {
    "modo": "silueta"
-  }
+  },
+  "textos": [
+   "libertadores"
+  ],
+  "deporte": "futbol",
+  "fondo": "#2A2210"
  },
  {
   "id": "sudamericana",
@@ -17540,7 +18474,12 @@
     "#000000"
    ],
    "tolerancia": 200
-  }
+  },
+  "textos": [
+   "sudamericana"
+  ],
+  "deporte": "futbol",
+  "fondo": "#0D3B7A"
  },
  {
   "id": "copa-america",
@@ -17556,7 +18495,12 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:Copa_America_wordmark.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "copa america"
+  ],
+  "deporte": "futbol",
+  "fondo": "#0B2A6B"
  },
  {
   "id": "afc-champions",
@@ -17584,7 +18528,15 @@
     "#000000"
    ],
    "tolerancia": 200
-  }
+  },
+  "textos": [
+   "afc champions league",
+   "afc champions",
+   "champions asiatica",
+   "liga de campeones de la afc"
+  ],
+  "deporte": "futbol",
+  "fondo": "#0B2A4F"
  },
  {
   "id": "concacaf-champions",
@@ -17602,7 +18554,14 @@
   "origen": {
    "url": "https://commons.wikimedia.org/wiki/File:CONCACAF_Champions_Cup_logo.svg",
    "licencia": "Public domain"
-  }
+  },
+  "textos": [
+   "concacaf champions cup",
+   "concacaf champions league",
+   "concacaf champions"
+  ],
+  "deporte": "futbol",
+  "fondo": "#14213D"
  },
  {
   "id": "brasileirao",
@@ -17632,7 +18591,15 @@
     "#000000"
    ],
    "tolerancia": 200
-  }
+  },
+  "textos": [
+   "brasileirao",
+   "campeonato brasileiro",
+   "serie a de brasil",
+   "liga brasilena"
+  ],
+  "deporte": "futbol",
+  "fondo": "#0B6B3A"
  },
  {
   "id": "liga-argentina",
@@ -17669,7 +18636,16 @@
     "#000000"
    ],
    "tolerancia": 200
-  }
+  },
+  "textos": [
+   "liga profesional argentina",
+   "liga profesional de futbol",
+   "primera division de argentina",
+   "torneo betano",
+   "liga argentina"
+  ],
+  "deporte": "futbol",
+  "fondo": "#0E3E73"
  },
  {
   "id": "copa-africa",
@@ -17708,7 +18684,15 @@
     "#f2d302",
     "#018bcf"
    ]
-  }
+  },
+  "textos": [
+   "copa africana",
+   "copa de africa",
+   "africa cup of nations",
+   "afcon"
+  ],
+  "deporte": "futbol",
+  "fondo": "#0E6B2F"
  },
  {
   "id": "taca-de-portugal",
@@ -17737,7 +18721,13 @@
    ],
    "tolerancia": 200
   },
-  "mono_desde": "png/competiciones/taca-de-portugal-blanco.png"
+  "mono_desde": "png/competiciones/taca-de-portugal-blanco.png",
+  "textos": [
+   "taca de portugal",
+   "copa de portugal"
+  ],
+  "deporte": "futbol",
+  "fondo": "#9B1B30"
  },
  {
   "id": "taca-da-liga",
@@ -17760,7 +18750,15 @@
   "pais": "pt",
   "mono": {
    "modo": "silueta"
-  }
+  },
+  "textos": [
+   "taca da liga",
+   "allianz cup",
+   "copa de la liga de portugal",
+   "copa de la liga portuguesa"
+  ],
+  "deporte": "futbol",
+  "fondo": "#003781"
  },
  {
   "id": "supertaca",
@@ -17789,7 +18787,908 @@
    ],
    "tolerancia": 200
   },
-  "mono_desde": "png/competiciones/supertaca-blanco.png"
+  "mono_desde": "png/competiciones/supertaca-blanco.png",
+  "textos": [
+   "supertaca",
+   "supercopa de portugal"
+  ],
+  "deporte": "futbol",
+  "fondo": "#6B4E16"
+ },
+ {
+  "id": "primera-futsal",
+  "tipo": "competicion",
+  "nombre": "Primera División de Fútbol Sala",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "primera division de futbol sala",
+   "primera division futsal",
+   "lnfs",
+   "liga nacional de futbol sala"
+  ]
+ },
+ {
+  "id": "supercopa-endesa",
+  "tipo": "competicion",
+  "nombre": "Supercopa Endesa",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "supercopa"
+  ],
+  "deporte": "baloncesto",
+  "fondo": "#0B3A82"
+ },
+ {
+  "id": "ehf-euro",
+  "tipo": "competicion",
+  "nombre": "EHF EURO",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "ehf euro",
+   "europeo de balonmano",
+   "euro de balonmano"
+  ]
+ },
+ {
+  "id": "mundial-balonmano",
+  "tipo": "competicion",
+  "nombre": "Campeonato del Mundo de Balonmano",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "mundial de balonmano",
+   "campeonato del mundo de balonmano",
+   "ihf"
+  ]
+ },
+ {
+  "id": "cev-champions",
+  "tipo": "competicion",
+  "nombre": "CEV Champions League",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "cev champions",
+   "champions league",
+   "champions"
+  ],
+  "deporte": "voleibol"
+ },
+ {
+  "id": "superliga-voleibol",
+  "tipo": "competicion",
+  "nombre": "Superliga de Voleibol",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "superliga"
+  ],
+  "deporte": "voleibol"
+ },
+ {
+  "id": "fih-pro-league",
+  "tipo": "competicion",
+  "nombre": "FIH Pro League",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "fih pro league",
+   "pro league de hockey",
+   "fih"
+  ]
+ },
+ {
+  "id": "ok-liga",
+  "tipo": "competicion",
+  "nombre": "OK Liga",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "ok liga"
+  ]
+ },
+ {
+  "id": "seis-naciones",
+  "tipo": "competicion",
+  "nombre": "Seis Naciones",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "six nations",
+   "seis naciones",
+   "6 naciones"
+  ]
+ },
+ {
+  "id": "laver-cup",
+  "tipo": "competicion",
+  "nombre": "Laver Cup",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "laver cup",
+   "copa laver"
+  ]
+ },
+ {
+  "id": "united-cup",
+  "tipo": "competicion",
+  "nombre": "United Cup",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "united cup"
+  ]
+ },
+ {
+  "id": "next-gen-finals",
+  "tipo": "competicion",
+  "nombre": "Next Gen ATP Finals",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "next gen atp finals",
+   "next gen"
+  ],
+  "deporte": "tenis"
+ },
+ {
+  "id": "atp-finals",
+  "tipo": "competicion",
+  "nombre": "Nitto ATP Finals",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "atp finals",
+   "nitto",
+   "finales atp"
+  ],
+  "deporte": "tenis"
+ },
+ {
+  "id": "wta-finals",
+  "tipo": "competicion",
+  "nombre": "WTA Finals",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "wta finals",
+   "finales wta"
+  ],
+  "deporte": "tenis"
+ },
+ {
+  "id": "indian-wells",
+  "tipo": "competicion",
+  "nombre": "BNP Paribas Open (Indian Wells)",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "indian wells",
+   "bnp paribas open"
+  ],
+  "deporte": "tenis"
+ },
+ {
+  "id": "miami-open",
+  "tipo": "competicion",
+  "nombre": "Miami Open",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "miami"
+  ],
+  "deporte": "tenis"
+ },
+ {
+  "id": "roma",
+  "tipo": "competicion",
+  "nombre": "Internazionali BNL d'Italia",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "internazionali",
+   "italian open",
+   "foro italico",
+   "roma",
+   "rome"
+  ],
+  "deporte": "tenis"
+ },
+ {
+  "id": "canada",
+  "tipo": "competicion",
+  "nombre": "National Bank Open",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "national bank open",
+   "canadian open",
+   "canada",
+   "montreal",
+   "toronto"
+  ],
+  "deporte": "tenis"
+ },
+ {
+  "id": "shanghai",
+  "tipo": "competicion",
+  "nombre": "Rolex Shanghai Masters",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "shanghai"
+  ],
+  "deporte": "tenis"
+ },
+ {
+  "id": "paris-masters",
+  "tipo": "competicion",
+  "nombre": "Rolex Paris Masters",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "paris masters",
+   "rolex paris",
+   "masters de paris",
+   "bercy"
+  ],
+  "deporte": "tenis"
+ },
+ {
+  "id": "barcelona-open",
+  "tipo": "competicion",
+  "nombre": "Barcelona Open Banc Sabadell",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "godo",
+   "barcelona open",
+   "barcelona"
+  ],
+  "deporte": "tenis"
+ },
+ {
+  "id": "premier-padel",
+  "tipo": "competicion",
+  "nombre": "Premier Padel",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "premier padel",
+   "padel"
+  ]
+ },
+ {
+  "id": "pfl",
+  "tipo": "competicion",
+  "nombre": "PFL",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "pfl",
+   "professional fighters league"
+  ]
+ },
+ {
+  "id": "one-championship",
+  "tipo": "competicion",
+  "nombre": "ONE Championship",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "one championship",
+   "one fc",
+   "one fight night"
+  ]
+ },
+ {
+  "id": "aew",
+  "tipo": "competicion",
+  "nombre": "AEW",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "aew",
+   "all elite wrestling"
+  ]
+ },
+ {
+  "id": "wbc",
+  "tipo": "competicion",
+  "nombre": "WBC",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "wbc",
+   "consejo mundial de boxeo"
+  ]
+ },
+ {
+  "id": "pga-championship",
+  "tipo": "competicion",
+  "nombre": "PGA Championship",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "pga championship",
+   "campeonato de la pga"
+  ]
+ },
+ {
+  "id": "masters-augusta",
+  "tipo": "competicion",
+  "nombre": "Masters de Augusta",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "masters de augusta",
+   "the masters",
+   "augusta"
+  ]
+ },
+ {
+  "id": "us-open-golf",
+  "tipo": "competicion",
+  "nombre": "US Open de golf",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "us open",
+   "u s open"
+  ],
+  "deporte": "golf"
+ },
+ {
+  "id": "the-open",
+  "tipo": "competicion",
+  "nombre": "The Open",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "the open",
+   "open britanico",
+   "british open",
+   "open championship"
+  ]
+ },
+ {
+  "id": "dp-world-tour",
+  "tipo": "competicion",
+  "nombre": "DP World Tour",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "dp world",
+   "european tour",
+   "circuito europeo"
+  ]
+ },
+ {
+  "id": "itzulia",
+  "tipo": "competicion",
+  "nombre": "Itzulia Basque Country",
+  "alias": [],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "itzulia",
+   "vuelta al pais vasco"
+  ]
+ },
+ {
+  "id": "uae-pro-league",
+  "tipo": "competicion",
+  "nombre": "ADNOC Pro League",
+  "pais": "ae",
+  "alias": [
+   "UAE PRO LEAGUE",
+   "ADNOC PRO LEAGUE",
+   "LIGA DE LOS EMIRATOS ARABES UNIDOS",
+   "LIGA DE EMIRATOS",
+   "ARABIAN GULF LEAGUE"
+  ],
+  "color": "png/competiciones/uae-pro-league.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/league/badge/95pes01643234997.png",
+   "licencia": "TheSportsDB"
+  },
+  "textos": [
+   "adnoc pro league",
+   "uae pro league",
+   "uae league",
+   "pro league (?:de los |de )?(?:emiratos(?: arabes(?: unidos)?)?|eau)",
+   "liga (?:profesional )?(?:de los |de )?(?:emiratos(?: arabes(?: unidos)?)?|eau)",
+   "liga emirati",
+   "arabian gulf league",
+   "uae arabian gulf league",
+   "liga del golfo arabigo",
+   "emirates pro league",
+   "liga adnoc"
+  ],
+  "deporte": "futbol",
+  "fondo": "#0B2F5C",
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#ffffff"
+   ],
+   "tolerancia": 110
+  }
+ },
+ {
+  "id": "uae-league-cup",
+  "tipo": "competicion",
+  "nombre": "ADIB Cup (Copa de la Liga de los EAU)",
+  "pais": "ae",
+  "alias": [
+   "ADIB CUP",
+   "UAE LEAGUE CUP",
+   "COPA DE LA LIGA DE LOS EAU",
+   "COPA DE ABU DABI"
+  ],
+  "color": "png/competiciones/uae-league-cup.png",
+  "origen": {
+   "url": "https://r2.thesportsdb.com/images/media/league/badge/4wr6ey1787938819.png",
+   "licencia": "TheSportsDB"
+  },
+  "textos": [
+   "adib cup",
+   "copa adib",
+   "uae league cup",
+   "uae pro league cup",
+   "league cup (?:de los |de )?(?:emiratos(?: arabes(?: unidos)?)?|eau)",
+   "copa de la liga (?:de los |de )?(?:emiratos(?: arabes(?: unidos)?)?|eau)",
+   "copa de la liga emirati",
+   "copa de abu dabi",
+   "copa de abu dhabi",
+   "abu dhabi cup",
+   "abu dhabi islamic bank cup"
+  ],
+  "deporte": "futbol",
+  "fondo": "#2E3A46"
+ },
+ {
+  "id": "uae-presidents-cup",
+  "tipo": "competicion",
+  "nombre": "Copa del Presidente de los EAU",
+  "pais": "ae",
+  "alias": [
+   "UAE PRESIDENT'S CUP",
+   "COPA DEL PRESIDENTE",
+   "COPA DEL PRESIDENTE DE LOS EAU"
+  ],
+  "color": "png/competiciones/uae-presidents-cup.png",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:UAE_President%27s_Cup.png",
+   "licencia": "Fair use"
+  },
+  "textos": [
+   "uae president'?s cup",
+   "president'?s cup",
+   "copa del? presidente(?: (?:de los |de )?(?:emiratos(?: arabes(?: unidos)?)?|eau))?"
+  ],
+  "deporte": "futbol",
+  "fondo": "#00573A"
+ },
+ {
+  "id": "uae-super-cup",
+  "tipo": "competicion",
+  "nombre": "Supercopa de los EAU",
+  "pais": "ae",
+  "alias": [
+   "UAE SUPER CUP",
+   "SUPERCOPA DE LOS EAU",
+   "SUPERCOPA DE EMIRATOS"
+  ],
+  "color": "png/competiciones/uae-super-cup.png",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:UAE.Soccer_Super_Cup_2024_logo.png",
+   "licencia": "CC BY-SA 4.0"
+  },
+  "textos": [
+   "uae super ?cup",
+   "super ?cup (?:de los |de )?(?:emiratos(?: arabes(?: unidos)?)?|eau)",
+   "supercopa (?:de los |de )?(?:emiratos(?: arabes(?: unidos)?)?|eau)",
+   "supercopa emirati",
+   "adnoc super cup"
+  ],
+  "deporte": "futbol",
+  "fondo": "#2A2350"
+ },
+ {
+  "id": "qatar-stars-league",
+  "tipo": "competicion",
+  "nombre": "Doha Bank Stars League",
+  "pais": "qa",
+  "alias": [
+   "QATAR STARS LEAGUE",
+   "STARS LEAGUE",
+   "LIGA DE QATAR",
+   "QSL"
+  ],
+  "color": "png/competiciones/qatar-stars-league.png",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Doha_bank_stars_league.png",
+   "licencia": "Public domain"
+  },
+  "textos": [
+   "qatar stars league",
+   "stars league",
+   "qsl",
+   "liga (?:de )?(?:qatar|catar)",
+   "liga catari",
+   "liga qatari",
+   "ooredoo stars league",
+   "doha bank stars league",
+   "expo stars league",
+   "qnb stars league"
+  ],
+  "deporte": "futbol",
+  "fondo": "#5E1A33"
+ },
+ {
+  "id": "egyptian-premier-league",
+  "tipo": "competicion",
+  "nombre": "Egyptian Premier League",
+  "pais": "eg",
+  "alias": [
+   "EGYPTIAN PREMIER LEAGUE",
+   "LIGA EGIPCIA",
+   "PREMIER LEAGUE DE EGIPTO"
+  ],
+  "color": "svg/egyptian-premier-league.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:Egyptian_Premier_League_logo_2026.svg",
+   "licencia": "Public domain"
+  },
+  "textos": [
+   "egyptian premier league",
+   "egyptian league",
+   "premier league egipcia",
+   "premier league (?:de )?egipto",
+   "liga egipcia",
+   "liga (?:de )?egipto",
+   "liga premier (?:de )?egipto",
+   "liga premier egipcia",
+   "nile league"
+  ],
+  "deporte": "futbol",
+  "fondo": "#4B1E78"
+ },
+ {
+  "id": "caf-champions",
+  "tipo": "competicion",
+  "nombre": "CAF Champions League",
+  "alias": [
+   "CAF CHAMPIONS LEAGUE",
+   "LIGA DE CAMPEONES DE LA CAF",
+   "CHAMPIONS AFRICANA"
+  ],
+  "color": "png/competiciones/caf-champions.png",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:CAF_Champions_League.png",
+   "licencia": "Fair use"
+  },
+  "textos": [
+   "caf champions league",
+   "caf champions",
+   "totalenergies caf champions league",
+   "liga de campeones (?:de la caf|africana|de africa)",
+   "champions (?:africana|de africa)"
+  ],
+  "deporte": "futbol",
+  "fondo": "#2B2410",
+  "mono": {
+   "modo": "silueta",
+   "hueco": [
+    "#000000",
+    "#322f22"
+   ],
+   "tolerancia": 110
+  }
+ },
+ {
+  "id": "j1-league",
+  "tipo": "competicion",
+  "nombre": "J1 League",
+  "pais": "jp",
+  "alias": [
+   "J1 LEAGUE",
+   "J.LEAGUE",
+   "J-LEAGUE",
+   "LIGA JAPONESA"
+  ],
+  "color": "svg/j1-league.svg",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:J1_league_logo_2026.svg",
+   "licencia": "Public domain"
+  },
+  "textos": [
+   "j1 league",
+   "j1",
+   "j\\.? ?league(?: 1)?",
+   "j-league",
+   "meiji yasuda j1(?: league)?",
+   "liga japonesa",
+   "liga (?:de )?japon"
+  ],
+  "deporte": "futbol",
+  "fondo": "#A3141A"
+ },
+ {
+  "id": "a-league",
+  "tipo": "competicion",
+  "nombre": "A-League Men",
+  "pais": "au",
+  "alias": [
+   "A-LEAGUE",
+   "A-LEAGUE MEN",
+   "LIGA AUSTRALIANA"
+  ],
+  "color": "svg/a-league.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Isuzu_UTE_A-League_Men.svg",
+   "licencia": "PD"
+  },
+  "textos": [
+   "a-league(?: men)?",
+   "a league men",
+   "isuzu ute a-league(?: men)?",
+   "liga australiana",
+   "liga (?:de )?australia"
+  ],
+  "deporte": "futbol",
+  "fondo": "#23272F"
+ },
+ {
+  "id": "super-league-greece",
+  "tipo": "competicion",
+  "nombre": "Super League Greece",
+  "pais": "gr",
+  "alias": [
+   "SUPER LEAGUE GREECE",
+   "SUPER LEAGUE 1",
+   "LIGA GRIEGA"
+  ],
+  "color": "svg/super-league-greece.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Super_League_Greece_logo.svg",
+   "licencia": "PD"
+  },
+  "textos": [
+   "super league (?:1 )?(?:de )?grecia",
+   "super league greece",
+   "greek super league",
+   "super league 1",
+   "stoiximan super league",
+   "liga griega",
+   "superliga (?:de )?grecia",
+   "superliga griega",
+   "liga (?:de )?grecia"
+  ],
+  "deporte": "futbol",
+  "fondo": "#0D3B7A"
+ },
+ {
+  "id": "austrian-bundesliga",
+  "tipo": "competicion",
+  "nombre": "Admiral Bundesliga",
+  "pais": "at",
+  "alias": [
+   "BUNDESLIGA AUSTRIACA",
+   "ADMIRAL BUNDESLIGA",
+   "AUSTRIAN BUNDESLIGA"
+  ],
+  "color": "svg/austrian-bundesliga.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Admiral_Bundesliga.svg",
+   "licencia": "PD"
+  },
+  "textos": [
+   "bundesliga (?:de )?austria",
+   "bundesliga austriaca",
+   "austrian (?:football )?bundesliga",
+   "admiral bundesliga",
+   "liga austriaca",
+   "liga (?:de )?austria"
+  ],
+  "deporte": "futbol",
+  "fondo": "#B00F1E"
+ },
+ {
+  "id": "swiss-super-league",
+  "tipo": "competicion",
+  "nombre": "Brack.ch Super League",
+  "pais": "ch",
+  "alias": [
+   "SWISS SUPER LEAGUE",
+   "SUPER LEAGUE SUIZA",
+   "LIGA SUIZA"
+  ],
+  "color": "svg/swiss-super-league.svg",
+  "origen": {
+   "url": "https://en.wikipedia.org/wiki/File:Swiss_Super_League_logo_(2025).svg",
+   "licencia": "Fair use"
+  },
+  "textos": [
+   "super league (?:de )?suiza",
+   "swiss super league",
+   "brack(?:\\.ch)? super league",
+   "credit suisse super league",
+   "raiffeisen super league",
+   "superliga (?:de )?suiza",
+   "superliga suiza",
+   "liga suiza",
+   "liga (?:de )?suiza"
+  ],
+  "deporte": "futbol",
+  "fondo": "#B3121E"
+ },
+ {
+  "id": "danish-superliga",
+  "tipo": "competicion",
+  "nombre": "3F Superliga",
+  "pais": "dk",
+  "alias": [
+   "3F SUPERLIGA",
+   "SUPERLIGA DANESA",
+   "DANISH SUPERLIGA"
+  ],
+  "color": "png/competiciones/danish-superliga.png",
+  "origen": {
+   "url": "https://commons.wikimedia.org/wiki/File:3F_Superliga_Logo_2024.png",
+   "licencia": "Public domain"
+  },
+  "textos": [
+   "superliga (?:de )?dinamarca",
+   "superliga danesa",
+   "danish superliga",
+   "3f superliga",
+   "liga danesa",
+   "liga (?:de )?dinamarca"
+  ],
+  "deporte": "futbol",
+  "fondo": "#0F2A4A"
+ },
+ {
+  "id": "saudi-super-cup",
+  "tipo": "competicion",
+  "nombre": "Supercopa de Arabia Saudí",
+  "pais": "sa",
+  "alias": [
+   "SAUDI SUPER CUP",
+   "SUPERCOPA DE ARABIA SAUDI"
+  ],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "saudi super ?cup",
+   "supercopa (?:de )?arabia(?: saudi(?:ta)?)?",
+   "supercopa saudi(?:ta)?"
+  ],
+  "deporte": "futbol"
+ },
+ {
+  "id": "saudi-kings-cup",
+  "tipo": "competicion",
+  "nombre": "Copa del Rey de Arabia Saudí",
+  "pais": "sa",
+  "alias": [
+   "KING'S CUP",
+   "COPA DEL REY DE ARABIA SAUDI"
+  ],
+  "origen": {
+   "url": null,
+   "licencia": "sin logo: sólo para reconocer la competición"
+  },
+  "textos": [
+   "copa del rey (?:de )?arabia(?: saudi(?:ta)?)?",
+   "copa del rey saudi(?:ta)?",
+   "king'?s cup",
+   "kings cup"
+  ],
+  "deporte": "futbol"
  },
  {
   "id": "netflix",

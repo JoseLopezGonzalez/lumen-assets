@@ -1,5 +1,6 @@
 {
  "formato": 1,
+ "version": 13,
  "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v13/dist/",
  "tipos": {
   "canal": {
@@ -4525,6 +4526,14 @@
     "LA LIGA",
     "PRIMERA DIVISION"
    ],
+   "textos": [
+    "laliga",
+    "la liga",
+    "primera division(?! de (?!espana))",
+    "liga ea sports"
+   ],
+   "deporte": "futbol",
+   "fondo": "#FF4B44",
    "estilos": [
     "color",
     "blanco",
@@ -4545,6 +4554,13 @@
     "UEFA CHAMPIONS LEAGUE",
     "LIGA DE CAMPEONES"
    ],
+   "textos": [
+    "champions league",
+    "liga de campeones",
+    "champions"
+   ],
+   "deporte": "futbol",
+   "fondo": "#0A1A5C",
    "estilos": [
     "color",
     "blanco",
@@ -6172,6 +6188,14 @@
     "LALIGA HYPERMOTION",
     "SEGUNDA DIVISION"
    ],
+   "textos": [
+    "hypermotion",
+    "segunda division",
+    "laliga 2",
+    "liga smartbank"
+   ],
+   "deporte": "futbol",
+   "fondo": "#1F6F8B",
    "estilos": [
     "color",
     "blanco",
@@ -6190,6 +6214,11 @@
    "alias": [
     "COPA DEL REY"
    ],
+   "textos": [
+    "copa del rey(?! de (?!espana|futbol))"
+   ],
+   "deporte": "futbol",
+   "fondo": "#9E1B32",
    "estilos": [
     "color",
     "blanco",
@@ -6208,6 +6237,12 @@
     "LIGA EUROPA",
     "UEFA EUROPA LEAGUE"
    ],
+   "textos": [
+    "europa league",
+    "liga europa"
+   ],
+   "deporte": "futbol",
+   "fondo": "#D9480F",
    "estilos": [
     "color",
     "blanco",
@@ -6225,6 +6260,11 @@
    "alias": [
     "UEFA CONFERENCE LEAGUE"
    ],
+   "textos": [
+    "conference league"
+   ],
+   "deporte": "futbol",
+   "fondo": "#0E8A3E",
    "estilos": [
     "color",
     "blanco",
@@ -6243,6 +6283,11 @@
    "alias": [
     "PREMIER LEAGUE"
    ],
+   "textos": [
+    "premier league"
+   ],
+   "deporte": "futbol",
+   "fondo": "#3D195B",
    "estilos": [
     "color",
     "blanco",
@@ -6261,6 +6306,11 @@
    "alias": [
     "SERIE A"
    ],
+   "textos": [
+    "serie a"
+   ],
+   "deporte": "futbol",
+   "fondo": "#1B3FA0",
    "estilos": [
     "color",
     "blanco",
@@ -6279,6 +6329,11 @@
    "alias": [
     "BUNDESLIGA"
    ],
+   "textos": [
+    "bundesliga"
+   ],
+   "deporte": "futbol",
+   "fondo": "#C00A14",
    "estilos": [
     "color",
     "blanco",
@@ -6297,6 +6352,11 @@
    "alias": [
     "LIGUE 1"
    ],
+   "textos": [
+    "ligue 1"
+   ],
+   "deporte": "futbol",
+   "fondo": "#13294B",
    "estilos": [
     "color",
     "blanco",
@@ -6316,6 +6376,14 @@
     "MUNDIAL 2026",
     "WORLD CUP"
    ],
+   "textos": [
+    "mundial",
+    "copa del mundo",
+    "copa mundial",
+    "world cup"
+   ],
+   "deporte": "futbol",
+   "fondo": "#8A1538",
    "estilos": [
     "color",
     "blanco",
@@ -6334,6 +6402,12 @@
     "LIGA DE NACIONES",
     "UEFA NATIONS LEAGUE"
    ],
+   "textos": [
+    "nations league",
+    "liga de naciones"
+   ],
+   "deporte": "futbol",
+   "fondo": "#14213D",
    "estilos": [
     "color",
     "blanco",
@@ -6352,6 +6426,12 @@
     "CLUB WORLD CUP",
     "MUNDIAL DE CLUBES"
    ],
+   "textos": [
+    "mundial de clubes",
+    "club world cup"
+   ],
+   "deporte": "futbol",
+   "fondo": "#8A1538",
    "estilos": [
     "color",
     "blanco",
@@ -6370,6 +6450,11 @@
    "alias": [
     "FA CUP"
    ],
+   "textos": [
+    "fa cup",
+    "copa fa"
+   ],
+   "deporte": "futbol",
    "estilos": [
     "color",
     "blanco",
@@ -6389,6 +6474,13 @@
     "FORMULA 1",
     "FÓRMULA 1"
    ],
+   "textos": [
+    "f1",
+    "formula 1",
+    "formula uno"
+   ],
+   "deporte": "f1",
+   "fondo": "#C8102E",
    "estilos": [
     "color",
     "blanco",
@@ -6407,6 +6499,11 @@
    "alias": [
     "MOTOGP"
    ],
+   "textos": [
+    "motogp"
+   ],
+   "deporte": "motos",
+   "fondo": "#2B2B2B",
    "estilos": [
     "color",
     "blanco",
@@ -6427,6 +6524,12 @@
     "ACB",
     "LIGA ENDESA"
    ],
+   "textos": [
+    "acb",
+    "liga endesa"
+   ],
+   "deporte": "baloncesto",
+   "fondo": "#0B3A82",
    "estilos": [
     "color",
     "blanco",
@@ -6445,6 +6548,12 @@
     "EUROLEAGUE",
     "EUROLIGA"
    ],
+   "textos": [
+    "euroliga",
+    "euroleague"
+   ],
+   "deporte": "baloncesto",
+   "fondo": "#E35205",
    "estilos": [
     "color",
     "blanco",
@@ -6463,6 +6572,11 @@
    "alias": [
     "NBA"
    ],
+   "textos": [
+    "nba"
+   ],
+   "deporte": "baloncesto",
+   "fondo": "#1D428A",
    "estilos": [
     "color",
     "blanco",
@@ -6481,6 +6595,9 @@
     "ATP",
     "ATP TOUR"
    ],
+   "textos": [
+    "atp"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -6497,6 +6614,9 @@
    "nombre": "WTA",
    "alias": [
     "WTA"
+   ],
+   "textos": [
+    "wta"
    ],
    "estilos": [
     "color",
@@ -6516,6 +6636,9 @@
    "alias": [
     "ROLAND GARROS"
    ],
+   "textos": [
+    "roland garros"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -6533,6 +6656,9 @@
    "pais": "gb",
    "alias": [
     "WIMBLEDON"
+   ],
+   "textos": [
+    "wimbledon"
    ],
    "estilos": [
     "color",
@@ -6552,6 +6678,10 @@
    "alias": [
     "US OPEN"
    ],
+   "textos": [
+    "us open"
+   ],
+   "deporte": "tenis",
    "estilos": [
     "color",
     "blanco",
@@ -6571,6 +6701,10 @@
     "AUSTRALIAN OPEN",
     "OPEN DE AUSTRALIA"
    ],
+   "textos": [
+    "open de australia",
+    "australian open"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -6587,6 +6721,9 @@
    "nombre": "UFC",
    "alias": [
     "UFC"
+   ],
+   "textos": [
+    "ufc"
    ],
    "estilos": [
     "color",
@@ -6607,6 +6744,9 @@
     "PGA",
     "PGA TOUR"
    ],
+   "textos": [
+    "pga"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -6624,6 +6764,10 @@
    "pais": "us",
    "alias": [
     "NFL"
+   ],
+   "textos": [
+    "nfl",
+    "super bowl"
    ],
    "estilos": [
     "color",
@@ -6643,6 +6787,9 @@
    "alias": [
     "NHL"
    ],
+   "textos": [
+    "nhl"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -6661,6 +6808,10 @@
    "alias": [
     "MLB"
    ],
+   "textos": [
+    "mlb",
+    "world series"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -6677,6 +6828,9 @@
    "nombre": "EHF Champions League",
    "alias": [
     "EHF CHAMPIONS LEAGUE"
+   ],
+   "textos": [
+    "ehf champions"
    ],
    "estilos": [
     "color",
@@ -6697,6 +6851,10 @@
     "TOUR DE FRANCE",
     "TOUR DE FRANCIA"
    ],
+   "textos": [
+    "tour de francia",
+    "tour de france"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -6715,6 +6873,10 @@
    "alias": [
     "LA VUELTA",
     "VUELTA A ESPANA"
+   ],
+   "textos": [
+    "vuelta a espana",
+    "la vuelta"
    ],
    "estilos": [
     "color",
@@ -6735,6 +6897,10 @@
     "GIRO D'ITALIA",
     "GIRO DE ITALIA"
    ],
+   "textos": [
+    "giro de italia",
+    "giro d'italia"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -6752,6 +6918,10 @@
    "alias": [
     "COPA DAVIS",
     "DAVIS CUP"
+   ],
+   "textos": [
+    "copa davis",
+    "davis cup"
    ],
    "estilos": [
     "color",
@@ -14936,6 +15106,12 @@
     "SPANISH SUPER CUP"
    ],
    "pais": "es",
+   "textos": [
+    "supercopa de espana",
+    "supercopa(?! de (?!espana|futbol))"
+   ],
+   "deporte": "futbol",
+   "fondo": "#6E5317",
    "estilos": [
     "color",
     "blanco",
@@ -14955,6 +15131,16 @@
     "AMISTOSO",
     "AMISTOSO INTERNACIONAL"
    ],
+   "textos": [
+    "amistoso",
+    "amistosos",
+    "amistoso internacional",
+    "friendly",
+    "friendlies",
+    "international friendly"
+   ],
+   "deporte": "futbol",
+   "fondo": "#1F4E79",
    "estilos": [
     "color",
     "blanco",
@@ -14975,6 +15161,12 @@
     "PRIMERA DIVISION FEMENINA"
    ],
    "pais": "es",
+   "textos": [
+    "liga f"
+   ],
+   "deporte": "futbol",
+   "categoria": "femenina",
+   "fondo": "#6A2C91",
    "estilos": [
     "color",
     "blanco",
@@ -14995,6 +15187,14 @@
     "1 RFEF"
    ],
    "pais": "es",
+   "textos": [
+    "primera federacion",
+    "primera rfef",
+    "1 rfef",
+    "primera division rfef"
+   ],
+   "deporte": "futbol",
+   "fondo": "#B8321E",
    "estilos": [
     "color",
     "blanco",
@@ -15014,6 +15214,15 @@
     "UEFA WOMENS CHAMPIONS LEAGUE",
     "LIGA DE CAMPEONES FEMENINA"
    ],
+   "textos": [
+    "women's champions league",
+    "womens champions league",
+    "champions femenina",
+    "liga de campeones femenina"
+   ],
+   "deporte": "futbol",
+   "categoria": "femenina",
+   "fondo": "#0A1A5C",
    "estilos": [
     "color",
     "blanco",
@@ -15032,6 +15241,12 @@
     "COPA DE LA REINA"
    ],
    "pais": "es",
+   "textos": [
+    "copa de la reina"
+   ],
+   "deporte": "futbol",
+   "categoria": "femenina",
+   "fondo": "#9E1B32",
    "estilos": [
     "color",
     "blanco",
@@ -17938,6 +18153,392 @@
    ]
   },
   {
+   "id": "al-ain",
+   "tipo": "escudo",
+   "nombre": "Al Ain",
+   "pais": "ae",
+   "alias": [
+    "AL AIN",
+    "AL-AIN",
+    "AL AIN FC",
+    "AL AIN CLUB"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "shabab-al-ahli",
+   "tipo": "escudo",
+   "nombre": "Shabab Al-Ahli",
+   "pais": "ae",
+   "alias": [
+    "SHABAB AL AHLI",
+    "SHABAB AL-AHLI",
+    "SHABAB AL AHLI DUBAI",
+    "SHABAB AL-AHLI DUBAI",
+    "SHABAB ALAHLI",
+    "AL AHLI DUBAI",
+    "SHABAB AL AHLI CLUB"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "al-wahda",
+   "tipo": "escudo",
+   "nombre": "Al Wahda",
+   "pais": "ae",
+   "alias": [
+    "AL WAHDA",
+    "AL-WAHDA",
+    "AL WAHDA FC",
+    "AL WAHDA SC",
+    "AL WAHDA ABU DHABI",
+    "AL WAHDA ABU DABI"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "al-jazira",
+   "tipo": "escudo",
+   "nombre": "Al Jazira",
+   "pais": "ae",
+   "alias": [
+    "AL JAZIRA",
+    "AL-JAZIRA",
+    "AL JAZIRA CLUB",
+    "AL JAZIRA ABU DHABI",
+    "AL JAZEERA ABU DHABI"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "sharjah",
+   "tipo": "escudo",
+   "nombre": "Sharjah",
+   "pais": "ae",
+   "alias": [
+    "SHARJAH",
+    "SHARJAH FC",
+    "AL SHARJAH",
+    "SHARJA",
+    "SHARJAH CLUB"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "al-wasl",
+   "tipo": "escudo",
+   "nombre": "Al Wasl",
+   "pais": "ae",
+   "alias": [
+    "AL WASL",
+    "AL-WASL",
+    "AL WASL FC",
+    "AL WASL DUBAI"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "al-nasr-dubai",
+   "tipo": "escudo",
+   "nombre": "Al Nasr (Dubái)",
+   "pais": "ae",
+   "alias": [
+    "AL NASR DUBAI",
+    "AL-NASR DUBAI",
+    "AL NASR SC",
+    "AL NASR DUBAI SC",
+    "AL NASR SC DUBAI"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "baniyas",
+   "tipo": "escudo",
+   "nombre": "Baniyas",
+   "pais": "ae",
+   "alias": [
+    "BANIYAS",
+    "BANI YAS",
+    "BANIYAS SC",
+    "BANIYAS CLUB"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ajman",
+   "tipo": "escudo",
+   "nombre": "Ajman",
+   "pais": "ae",
+   "alias": [
+    "AJMAN",
+    "AJMAN CLUB",
+    "AJMAN FC"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ittihad-kalba",
+   "tipo": "escudo",
+   "nombre": "Ittihad Kalba",
+   "pais": "ae",
+   "alias": [
+    "ITTIHAD KALBA",
+    "AL ITTIHAD KALBA",
+    "AL-ITTIHAD KALBA",
+    "KALBA",
+    "ITTIHAD KALBA FC"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "al-bataeh",
+   "tipo": "escudo",
+   "nombre": "Al Bataeh",
+   "pais": "ae",
+   "alias": [
+    "AL BATAEH",
+    "AL-BATAEH",
+    "AL BATAEH CLUB",
+    "AL BATAEH FC",
+    "BATAEH"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "dibba-al-hisn",
+   "tipo": "escudo",
+   "nombre": "Dibba Al-Hisn",
+   "pais": "ae",
+   "alias": [
+    "DIBBA AL HISN",
+    "DIBBA AL-HISN",
+    "DIBBA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "al-urooba",
+   "tipo": "escudo",
+   "nombre": "Al Urooba",
+   "pais": "ae",
+   "alias": [
+    "AL UROOBA",
+    "AL OROOBA",
+    "AL-UROOBA",
+    "AL-OROOBA",
+    "AL OROUBA",
+    "AL UROOBA CLUB"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "al-dhafra",
+   "tipo": "escudo",
+   "nombre": "Al Dhafra",
+   "pais": "ae",
+   "alias": [
+    "AL DHAFRA",
+    "AL-DHAFRA",
+    "AL DHAFRA FC",
+    "AL DAFRA"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "hatta",
+   "tipo": "escudo",
+   "nombre": "Hatta",
+   "pais": "ae",
+   "alias": [
+    "HATTA",
+    "HATTA CLUB"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "emirates-club",
+   "tipo": "escudo",
+   "nombre": "Emirates Club",
+   "pais": "ae",
+   "alias": [
+    "EMIRATES CLUB",
+    "AL EMARAT",
+    "EMIRATES CSC"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "al-fujairah",
+   "tipo": "escudo",
+   "nombre": "Al Fujairah",
+   "pais": "ae",
+   "alias": [
+    "AL FUJAIRAH",
+    "FUJAIRAH",
+    "AL-FUJAIRAH",
+    "FUJAIRAH FC",
+    "AL FUJAIRAH SC"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "khor-fakkan",
+   "tipo": "escudo",
+   "nombre": "Khor Fakkan",
+   "pais": "ae",
+   "alias": [
+    "KHOR FAKKAN",
+    "KHORFAKKAN",
+    "KHOR FAKKAN CLUB",
+    "KHOR FAKAN"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
    "id": "europeo-sub21",
    "tipo": "competicion",
    "nombre": "Europeo Sub-21",
@@ -17953,6 +18554,19 @@
     "UEFA EUROPEAN UNDER-21 CHAMPIONSHIP QUALIFYING",
     "CLASIFICACION EUROPEO SUB-21"
    ],
+   "textos": [
+    "europeo sub 21",
+    "europeo sub-21",
+    "eurocopa sub 21",
+    "eurocopa sub-21",
+    "u21 euro",
+    "euro sub 21",
+    "european under-21",
+    "under-21 championship",
+    "under 21 championship"
+   ],
+   "deporte": "futbol",
+   "categoria": "sub21",
    "estilos": [
     "color",
     "blanco",
@@ -17973,6 +18587,9 @@
     "MOTO2 WORLD CHAMPIONSHIP",
     "MUNDIAL DE MOTO2"
    ],
+   "textos": [
+    "moto2"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -17992,6 +18609,9 @@
     "MOTO 3",
     "MOTO3 WORLD CHAMPIONSHIP",
     "MUNDIAL DE MOTO3"
+   ],
+   "textos": [
+    "moto3"
    ],
    "estilos": [
     "color",
@@ -18014,6 +18634,9 @@
     "MOTO-E",
     "FIM MOTOE WORLD CHAMPIONSHIP",
     "MUNDIAL DE MOTOE"
+   ],
+   "textos": [
+    "motoe"
    ],
    "estilos": [
     "color",
@@ -18041,6 +18664,13 @@
     "FIM SUPERBIKE WORLD CHAMPIONSHIP",
     "WORLD SUPERBIKE"
    ],
+   "textos": [
+    "superbike",
+    "superbikes",
+    "wsbk",
+    "worldsbk"
+   ],
+   "fondo": "#8E0F1A",
    "estilos": [
     "color",
     "blanco",
@@ -18063,6 +18693,10 @@
     "EL DAKAR",
     "RALLY DAKAR ARABIA SAUDI"
    ],
+   "textos": [
+    "dakar"
+   ],
+   "fondo": "#8A4B14",
    "estilos": [
     "color",
     "blanco",
@@ -18088,6 +18722,13 @@
     "500 MILLAS DE INDIANAPOLIS"
    ],
    "pais": "us",
+   "textos": [
+    "indycar",
+    "indy 500",
+    "500 millas de indianapolis",
+    "indianapolis 500"
+   ],
+   "fondo": "#1E1E1E",
    "estilos": [
     "color",
     "blanco",
@@ -18111,6 +18752,10 @@
     "DAYTONA 500"
    ],
    "pais": "us",
+   "textos": [
+    "nascar"
+   ],
+   "fondo": "#0B3D91",
    "estilos": [
     "color",
     "blanco",
@@ -18134,6 +18779,12 @@
     "MUNDIAL DE RESISTENCIA",
     "CAMPEONATO MUNDIAL DE RESISTENCIA"
    ],
+   "textos": [
+    "wec",
+    "mundial de resistencia",
+    "world endurance"
+   ],
+   "fondo": "#0E2B5C",
    "estilos": [
     "color",
     "blanco",
@@ -18157,6 +18808,11 @@
     "24 HEURES DU MANS",
     "LE MANS 24 HOURS"
    ],
+   "textos": [
+    "le mans",
+    "24 horas de le mans"
+   ],
+   "fondo": "#0E2B5C",
    "estilos": [
     "color",
     "blanco",
@@ -18181,6 +18837,14 @@
     "MUNDIAL DE RALLY",
     "CAMPEONATO DEL MUNDO DE RALLIES"
    ],
+   "textos": [
+    "wrc",
+    "mundial de rallies",
+    "world rally championship",
+    "rally de",
+    "rallye"
+   ],
+   "fondo": "#102A54",
    "estilos": [
     "color",
     "blanco",
@@ -18204,6 +18868,10 @@
     "FIA FORMULA E",
     "FORMULA E WORLD CHAMPIONSHIP"
    ],
+   "textos": [
+    "formula e"
+   ],
+   "fondo": "#1A1446",
    "estilos": [
     "color",
     "blanco",
@@ -18227,6 +18895,11 @@
     "FIA FORMULA 2 CHAMPIONSHIP",
     "FIA F2"
    ],
+   "textos": [
+    "formula 2",
+    "f2"
+   ],
+   "fondo": "#0B2A4A",
    "estilos": [
     "color",
     "blanco",
@@ -18248,6 +18921,10 @@
     "DTM 2026"
    ],
    "pais": "de",
+   "textos": [
+    "dtm"
+   ],
+   "fondo": "#00205B",
    "estilos": [
     "color",
     "blanco",
@@ -18267,6 +18944,9 @@
     "EXTREME E",
     "EXTREME-E",
     "EXTREME E CHAMPIONSHIP"
+   ],
+   "textos": [
+    "extreme e"
    ],
    "estilos": [
     "color",
@@ -18290,6 +18970,11 @@
     "7DAYS EUROCUP",
     "ULEB EUROCUP"
    ],
+   "textos": [
+    "eurocup",
+    "eurocopa"
+   ],
+   "deporte": "baloncesto",
    "estilos": [
     "color",
     "blanco",
@@ -18312,6 +18997,13 @@
     "LIGA DE CAMPEONES FIBA",
     "CHAMPIONS LEAGUE FIBA"
    ],
+   "textos": [
+    "basketball champions league",
+    "bcl",
+    "champions league",
+    "champions"
+   ],
+   "deporte": "baloncesto",
    "estilos": [
     "color",
     "blanco",
@@ -18332,6 +19024,12 @@
     "WOMENS NATIONAL BASKETBALL ASSOCIATION"
    ],
    "pais": "us",
+   "textos": [
+    "wnba"
+   ],
+   "deporte": "baloncesto",
+   "categoria": "femenina",
+   "fondo": "#1D428A",
    "estilos": [
     "color",
     "blanco",
@@ -18354,6 +19052,11 @@
     "EUROPEO DE BALONCESTO",
     "CAMPEONATO DE EUROPA DE BALONCESTO"
    ],
+   "textos": [
+    "eurobasket",
+    "europeo"
+   ],
+   "deporte": "baloncesto",
    "estilos": [
     "color",
     "blanco",
@@ -18379,6 +19082,12 @@
     "CLASIFICACION MUNDIAL FIBA",
     "FIBA WORLD CUP QUALIFIERS"
    ],
+   "textos": [
+    "mundial",
+    "copa del mundo",
+    "world cup"
+   ],
+   "deporte": "baloncesto",
    "estilos": [
     "color",
     "blanco",
@@ -18401,6 +19110,13 @@
     "LF1"
    ],
    "pais": "es",
+   "textos": [
+    "liga femenina endesa",
+    "liga femenina"
+   ],
+   "deporte": "baloncesto",
+   "categoria": "femenina",
+   "fondo": "#0B3A82",
    "estilos": [
     "color",
     "blanco",
@@ -18423,6 +19139,12 @@
     "LIGA DE NACIONES FIVB",
     "FIVB VOLLEYBALL NATIONS LEAGUE"
    ],
+   "textos": [
+    "vnl",
+    "nations league",
+    "liga de naciones"
+   ],
+   "deporte": "voleibol",
    "estilos": [
     "color",
     "blanco",
@@ -18443,6 +19165,11 @@
     "RUGBY WORLD CUP",
     "RWC",
     "COPA MUNDIAL DE RUGBY"
+   ],
+   "textos": [
+    "mundial de rugby",
+    "rugby world cup",
+    "copa del mundo de rugby"
    ],
    "estilos": [
     "color",
@@ -18465,6 +19192,12 @@
     "CHAMPIONS DE FUTBOL SALA",
     "LIGA DE CAMPEONES DE FUTBOL SALA",
     "UEFA FUTSAL CUP"
+   ],
+   "textos": [
+    "futsal champions league",
+    "uefa futsal",
+    "champions de futbol sala",
+    "champions league de futbol sala"
    ],
    "estilos": [
     "color",
@@ -18489,6 +19222,11 @@
     "MLS CUP"
    ],
    "pais": "us",
+   "textos": [
+    "mls",
+    "major league soccer"
+   ],
+   "deporte": "futbol",
    "estilos": [
     "color",
     "blanco",
@@ -18509,6 +19247,9 @@
     "LIGA PLENITUDE ASOBAL"
    ],
    "pais": "es",
+   "textos": [
+    "asobal"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -18529,6 +19270,10 @@
     "COPA DEL REY MOVISTAR"
    ],
    "pais": "es",
+   "textos": [
+    "copa del rey"
+   ],
+   "deporte": "baloncesto",
    "estilos": [
     "color",
     "blanco",
@@ -18554,6 +19299,12 @@
     "MONTECARLO"
    ],
    "pais": "mc",
+   "textos": [
+    "montecarlo",
+    "monte-carlo",
+    "monte carlo"
+   ],
+   "deporte": "tenis",
    "estilos": [
     "color",
     "blanco",
@@ -18578,6 +19329,10 @@
     "CINCINNATI"
    ],
    "pais": "us",
+   "textos": [
+    "cincinnati"
+   ],
+   "deporte": "tenis",
    "estilos": [
     "color",
     "blanco",
@@ -18604,6 +19359,11 @@
     "OPEN DE MADRID"
    ],
    "pais": "es",
+   "textos": [
+    "mutua",
+    "madrid"
+   ],
+   "deporte": "tenis",
    "estilos": [
     "color",
     "blanco",
@@ -18626,6 +19386,9 @@
     "FINALES BILLIE JEAN KING CUP",
     "COPA FEDERACION",
     "FED CUP"
+   ],
+   "textos": [
+    "billie jean"
    ],
    "estilos": [
     "color",
@@ -18652,6 +19415,12 @@
     "WORLD WRESTLING ENTERTAINMENT"
    ],
    "pais": "us",
+   "textos": [
+    "wwe",
+    "smackdown",
+    "wrestlemania",
+    "royal rumble"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -18669,6 +19438,9 @@
    "alias": [
     "LIV GOLF",
     "LIV GOLF LEAGUE"
+   ],
+   "textos": [
+    "liv golf"
    ],
    "estilos": [
     "color",
@@ -18690,6 +19462,9 @@
     "CIRCUITO LPGA"
    ],
    "pais": "us",
+   "textos": [
+    "lpga"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -18707,6 +19482,9 @@
    "alias": [
     "RYDER CUP",
     "COPA RYDER"
+   ],
+   "textos": [
+    "ryder"
    ],
    "estilos": [
     "color",
@@ -18732,6 +19510,12 @@
     "COPA DEL MUNDO UCI",
     "UCI WORLD CUP"
    ],
+   "textos": [
+    "uci",
+    "mundial de ciclismo",
+    "mundiales de ciclismo",
+    "campeonato del mundo de ciclismo"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -18754,6 +19538,13 @@
     "MILÁN-SAN REMO"
    ],
    "pais": "it",
+   "textos": [
+    "milan-san remo",
+    "milan san remo",
+    "milan-sanremo",
+    "sanremo",
+    "san remo"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -18774,6 +19565,10 @@
     "LIEGE-BASTOGNE-LIEGE",
     "LIÈGE-BASTOGNE-LIÈGE",
     "LIEJA"
+   ],
+   "textos": [
+    "lieja",
+    "liege"
    ],
    "estilos": [
     "color",
@@ -18796,6 +19591,9 @@
     "VUELTA A LOMBARDIA"
    ],
    "pais": "it",
+   "textos": [
+    "lombardia"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -18816,6 +19614,11 @@
     "VUELTA A CATALUÑA"
    ],
    "pais": "es",
+   "textos": [
+    "volta a catalunya",
+    "volta a cataluna",
+    "volta ciclista a catalunya"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -18837,6 +19640,11 @@
     "TOUR DE FRANCE FEMMES AVEC ZWIFT"
    ],
    "pais": "fr",
+   "textos": [
+    "tour de france femmes",
+    "tour de francia femenino"
+   ],
+   "categoria": "femenina",
    "estilos": [
     "color",
     "blanco",
@@ -18856,6 +19664,10 @@
     "WANDA DIAMOND LEAGUE",
     "LIGA DE DIAMANTE",
     "DIAMOND LEAGUE ATLETISMO"
+   ],
+   "textos": [
+    "diamond league",
+    "liga de diamante"
    ],
    "estilos": [
     "color",
@@ -18878,6 +19690,12 @@
     "WORLD ATHLETICS CHAMPIONSHIPS",
     "MUNDIALES DE ATLETISMO"
    ],
+   "textos": [
+    "world athletics",
+    "mundial de atletismo",
+    "mundiales de atletismo",
+    "campeonato del mundo de atletismo"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -18899,6 +19717,9 @@
     "SNOOKER",
     "CAMPEONATO DEL MUNDO DE SNOOKER"
    ],
+   "textos": [
+    "snooker"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -18919,6 +19740,10 @@
     "PDC WORLD DARTS CHAMPIONSHIP",
     "MUNDIAL DE DARDOS",
     "PREMIER LEAGUE DARTS"
+   ],
+   "textos": [
+    "pdc",
+    "mundial de dardos"
    ],
    "estilos": [
     "color",
@@ -18942,6 +19767,12 @@
     "JJOO",
     "OLYMPICS"
    ],
+   "textos": [
+    "juegos olimpicos",
+    "olimpiadas",
+    "olympics",
+    "jjoo"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -18961,6 +19792,9 @@
     "IRONMAN 70.3",
     "IRONMAN WORLD CHAMPIONSHIP",
     "MUNDIAL IRONMAN"
+   ],
+   "textos": [
+    "ironman"
    ],
    "estilos": [
     "color",
@@ -18982,6 +19816,11 @@
     "RONDE VAN VLAANDEREN",
     "RONDE"
    ],
+   "textos": [
+    "tour de flandes",
+    "ronde van vlaanderen",
+    "flandes"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -19002,6 +19841,11 @@
     "PARÍS-ROUBAIX"
    ],
    "pais": "fr",
+   "textos": [
+    "paris-roubaix",
+    "paris roubaix",
+    "roubaix"
+   ],
    "estilos": [
     "color",
     "blanco",
@@ -19925,6 +20769,13 @@
     "ITALIAN CUP",
     "COPPA ITALIA FRECCIAROSSA 2025-26"
    ],
+   "textos": [
+    "coppa italia",
+    "copa italia",
+    "copa de italia"
+   ],
+   "deporte": "futbol",
+   "fondo": "#00543C",
    "estilos": [
     "color",
     "blanco",
@@ -19950,6 +20801,14 @@
     "ITALIAN SUPERCUP",
     "SUPERCOPPA"
    ],
+   "textos": [
+    "supercoppa italiana",
+    "supercoppa",
+    "supercopa de italia",
+    "supercopa italiana"
+   ],
+   "deporte": "futbol",
+   "fondo": "#0D2A5C",
    "estilos": [
     "color",
     "blanco",
@@ -19972,6 +20831,12 @@
     "SERIE B ITALIANA",
     "SERIE B DE ITALIA"
    ],
+   "textos": [
+    "serie b",
+    "serie bkt"
+   ],
+   "deporte": "futbol",
+   "fondo": "#0F3E7A",
    "estilos": [
     "color",
     "blanco",
@@ -19994,6 +20859,12 @@
     "COUPE DE FRANCE DE FOOTBALL",
     "COPA FRANCESA"
    ],
+   "textos": [
+    "coupe de france",
+    "copa de francia"
+   ],
+   "deporte": "futbol",
+   "fondo": "#0B2E6B",
    "estilos": [
     "color",
     "blanco",
@@ -20017,6 +20888,12 @@
     "FRENCH SUPERCUP",
     "SUPERCOPA FRANCESA"
    ],
+   "textos": [
+    "trophee des champions",
+    "supercopa de francia"
+   ],
+   "deporte": "futbol",
+   "fondo": "#0E1F45",
    "estilos": [
     "color",
     "blanco",
@@ -20040,6 +20917,11 @@
     "SEGUNDA DIVISION FRANCESA",
     "SEGUNDA DIVISIÓN FRANCESA"
    ],
+   "textos": [
+    "ligue 2"
+   ],
+   "deporte": "futbol",
+   "fondo": "#0D3B66",
    "estilos": [
     "color",
     "blanco",
@@ -20066,6 +20948,15 @@
     "CARABAO"
    ],
    "pais": "gb",
+   "textos": [
+    "carabao cup",
+    "efl cup",
+    "copa de la liga inglesa",
+    "copa de la liga de inglaterra",
+    "english league cup"
+   ],
+   "deporte": "futbol",
+   "fondo": "#00573F",
    "estilos": [
     "color",
     "blanco",
@@ -20089,6 +20980,12 @@
     "SUPERCOPA INGLESA"
    ],
    "pais": "gb",
+   "textos": [
+    "community shield",
+    "supercopa de inglaterra"
+   ],
+   "deporte": "futbol",
+   "fondo": "#1A1F5A",
    "estilos": [
     "color",
     "blanco",
@@ -20114,6 +21011,13 @@
     "SEGUNDA DIVISIÓN INGLESA"
    ],
    "pais": "gb",
+   "textos": [
+    "efl championship",
+    "sky bet championship",
+    "championship"
+   ],
+   "deporte": "futbol",
+   "fondo": "#1D2C4D",
    "estilos": [
     "color",
     "blanco",
@@ -20141,6 +21045,13 @@
     "PRIMERA DIVISIÓN ESCOCESA"
    ],
    "pais": "gb-sct",
+   "textos": [
+    "scottish premiership",
+    "premiership escocesa",
+    "liga escocesa"
+   ],
+   "deporte": "futbol",
+   "fondo": "#3E1E68",
    "estilos": [
     "color",
     "blanco",
@@ -20164,6 +21075,13 @@
     "COPA ALEMANA"
    ],
    "pais": "de",
+   "textos": [
+    "dfb pokal",
+    "dfb-pokal",
+    "copa de alemania"
+   ],
+   "deporte": "futbol",
+   "fondo": "#006A3B",
    "estilos": [
     "color",
     "blanco",
@@ -20189,6 +21107,14 @@
     "SUPERCOPA ALEMANA"
    ],
    "pais": "de",
+   "textos": [
+    "dfl supercup",
+    "dfl-supercup",
+    "supercopa de alemania",
+    "supercup alemana"
+   ],
+   "deporte": "futbol",
+   "fondo": "#2B2B2B",
    "estilos": [
     "color",
     "blanco",
@@ -20215,6 +21141,14 @@
     "SEGUNDA DIVISIÓN ALEMANA"
    ],
    "pais": "de",
+   "textos": [
+    "2\\. bundesliga",
+    "2 bundesliga",
+    "segunda bundesliga",
+    "bundesliga 2"
+   ],
+   "deporte": "futbol",
+   "fondo": "#8C0A12",
    "estilos": [
     "color",
     "blanco",
@@ -20243,6 +21177,14 @@
     "LIGA NOS"
    ],
    "pais": "pt",
+   "textos": [
+    "liga portugal",
+    "primeira liga",
+    "liga portuguesa",
+    "liga de portugal"
+   ],
+   "deporte": "futbol",
+   "fondo": "#0B2C5F",
    "estilos": [
     "color",
     "blanco",
@@ -20269,6 +21211,11 @@
     "LIGAPRO"
    ],
    "pais": "pt",
+   "textos": [
+    "liga portugal 2"
+   ],
+   "deporte": "futbol",
+   "fondo": "#20325C",
    "estilos": [
     "color",
     "blanco",
@@ -20300,6 +21247,16 @@
     "RSL",
     "SPL"
    ],
+   "textos": [
+    "saudi pro league",
+    "roshn saudi league",
+    "roshn",
+    "liga saudi",
+    "liga de arabia saudi",
+    "liga profesional saudi"
+   ],
+   "deporte": "futbol",
+   "fondo": "#0A5C36",
    "estilos": [
     "color",
     "blanco",
@@ -20325,6 +21282,13 @@
     "LIGA DE HOLANDA",
     "NETHERLANDS EREDIVISIE"
    ],
+   "textos": [
+    "eredivisie",
+    "liga neerlandesa",
+    "liga de paises bajos"
+   ],
+   "deporte": "futbol",
+   "fondo": "#B2451F",
    "estilos": [
     "color",
     "blanco",
@@ -20352,6 +21316,12 @@
     "SUPER LIGA TURCA",
     "LIGA DE TURQUIA"
    ],
+   "textos": [
+    "super lig",
+    "liga turca"
+   ],
+   "deporte": "futbol",
+   "fondo": "#B0122B",
    "estilos": [
     "color",
     "blanco",
@@ -20378,6 +21348,14 @@
     "LIGA DE BELGICA",
     "BELGIUM PRO LEAGUE"
    ],
+   "textos": [
+    "jupiler pro league",
+    "jupiler",
+    "liga belga",
+    "belgian pro league"
+   ],
+   "deporte": "futbol",
+   "fondo": "#0F2E5C",
    "estilos": [
     "color",
     "blanco",
@@ -20407,6 +21385,13 @@
     "CLAUSURA MX",
     "FUTBOL MEXICANO"
    ],
+   "textos": [
+    "liga mx",
+    "liga bbva mx",
+    "liga mexicana"
+   ],
+   "deporte": "futbol",
+   "fondo": "#0C2340",
    "estilos": [
     "color",
     "blanco",
@@ -20430,6 +21415,14 @@
     "EUROPEAN SUPER CUP",
     "UEFA SUPERCUP"
    ],
+   "textos": [
+    "supercopa de europa",
+    "supercopa europea",
+    "uefa super cup",
+    "supercopa de la uefa"
+   ],
+   "deporte": "futbol",
+   "fondo": "#0A1A5C",
    "estilos": [
     "color",
     "blanco",
@@ -20456,6 +21449,15 @@
     "CAMPEONATO EUROPEO",
     "EURO"
    ],
+   "textos": [
+    "eurocopa",
+    "uefa euro",
+    "euro 20\\d\\d",
+    "european championship",
+    "campeonato de europa"
+   ],
+   "deporte": "futbol",
+   "fondo": "#0B3C8C",
    "estilos": [
     "color",
     "blanco",
@@ -20478,6 +21480,11 @@
     "COPA CONMEBOL LIBERTADORES",
     "CONMEBOL LIBERTADORES BRIDGESTONE"
    ],
+   "textos": [
+    "libertadores"
+   ],
+   "deporte": "futbol",
+   "fondo": "#2A2210",
    "estilos": [
     "color",
     "blanco",
@@ -20499,6 +21506,11 @@
     "COPA CONMEBOL SUDAMERICANA",
     "COPA SUL-AMERICANA"
    ],
+   "textos": [
+    "sudamericana"
+   ],
+   "deporte": "futbol",
+   "fondo": "#0D3B7A",
    "estilos": [
     "color",
     "blanco",
@@ -20519,6 +21531,11 @@
     "COPA AMÉRICA",
     "CONMEBOL COPA AMÉRICA"
    ],
+   "textos": [
+    "copa america"
+   ],
+   "deporte": "futbol",
+   "fondo": "#0B2A6B",
    "estilos": [
     "color",
     "blanco",
@@ -20543,6 +21560,14 @@
     "LIGA DE CAMPEONES ASIATICA",
     "ACL ELITE"
    ],
+   "textos": [
+    "afc champions league",
+    "afc champions",
+    "champions asiatica",
+    "liga de campeones de la afc"
+   ],
+   "deporte": "futbol",
+   "fondo": "#0B2A4F",
    "estilos": [
     "color",
     "blanco",
@@ -20565,6 +21590,13 @@
     "LIGA DE CAMPEONES DE LA CONCACAF",
     "CONCACAF LIGA DE CAMPEONES"
    ],
+   "textos": [
+    "concacaf champions cup",
+    "concacaf champions league",
+    "concacaf champions"
+   ],
+   "deporte": "futbol",
+   "fondo": "#14213D",
    "estilos": [
     "color",
     "blanco",
@@ -20591,6 +21623,14 @@
     "BRAZILIAN SERIE A"
    ],
    "pais": "br",
+   "textos": [
+    "brasileirao",
+    "campeonato brasileiro",
+    "serie a de brasil",
+    "liga brasilena"
+   ],
+   "deporte": "futbol",
+   "fondo": "#0B6B3A",
    "estilos": [
     "color",
     "blanco",
@@ -20624,6 +21664,15 @@
     "FUTBOL ARGENTINO"
    ],
    "pais": "ar",
+   "textos": [
+    "liga profesional argentina",
+    "liga profesional de futbol",
+    "primera division de argentina",
+    "torneo betano",
+    "liga argentina"
+   ],
+   "deporte": "futbol",
+   "fondo": "#0E3E73",
    "estilos": [
     "color",
     "blanco",
@@ -20653,6 +21702,14 @@
     "TOTALENERGIES CAF AFRICA CUP OF NATIONS",
     "COUPE D'AFRIQUE DES NATIONS"
    ],
+   "textos": [
+    "copa africana",
+    "copa de africa",
+    "africa cup of nations",
+    "afcon"
+   ],
+   "deporte": "futbol",
+   "fondo": "#0E6B2F",
    "estilos": [
     "color",
     "blanco",
@@ -20677,6 +21734,12 @@
     "PORTUGAL CUP"
    ],
    "pais": "pt",
+   "textos": [
+    "taca de portugal",
+    "copa de portugal"
+   ],
+   "deporte": "futbol",
+   "fondo": "#9B1B30",
    "estilos": [
     "color",
     "blanco",
@@ -20700,6 +21763,14 @@
     "TACA DA LIGA ALLIANZ CUP"
    ],
    "pais": "pt",
+   "textos": [
+    "taca da liga",
+    "allianz cup",
+    "copa de la liga de portugal",
+    "copa de la liga portuguesa"
+   ],
+   "deporte": "futbol",
+   "fondo": "#003781",
    "estilos": [
     "color",
     "blanco",
@@ -20724,11 +21795,983 @@
     "PORTUGUESE SUPER CUP"
    ],
    "pais": "pt",
+   "textos": [
+    "supertaca",
+    "supercopa de portugal"
+   ],
+   "deporte": "futbol",
+   "fondo": "#6B4E16",
    "estilos": [
     "color",
     "blanco",
     "negro"
    ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "primera-futsal",
+   "tipo": "competicion",
+   "nombre": "Primera División de Fútbol Sala",
+   "alias": [],
+   "textos": [
+    "primera division de futbol sala",
+    "primera division futsal",
+    "lnfs",
+    "liga nacional de futbol sala"
+   ],
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "supercopa-endesa",
+   "tipo": "competicion",
+   "nombre": "Supercopa Endesa",
+   "alias": [],
+   "textos": [
+    "supercopa"
+   ],
+   "deporte": "baloncesto",
+   "fondo": "#0B3A82",
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ehf-euro",
+   "tipo": "competicion",
+   "nombre": "EHF EURO",
+   "alias": [],
+   "textos": [
+    "ehf euro",
+    "europeo de balonmano",
+    "euro de balonmano"
+   ],
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "mundial-balonmano",
+   "tipo": "competicion",
+   "nombre": "Campeonato del Mundo de Balonmano",
+   "alias": [],
+   "textos": [
+    "mundial de balonmano",
+    "campeonato del mundo de balonmano",
+    "ihf"
+   ],
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "cev-champions",
+   "tipo": "competicion",
+   "nombre": "CEV Champions League",
+   "alias": [],
+   "textos": [
+    "cev champions",
+    "champions league",
+    "champions"
+   ],
+   "deporte": "voleibol",
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "superliga-voleibol",
+   "tipo": "competicion",
+   "nombre": "Superliga de Voleibol",
+   "alias": [],
+   "textos": [
+    "superliga"
+   ],
+   "deporte": "voleibol",
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "fih-pro-league",
+   "tipo": "competicion",
+   "nombre": "FIH Pro League",
+   "alias": [],
+   "textos": [
+    "fih pro league",
+    "pro league de hockey",
+    "fih"
+   ],
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "ok-liga",
+   "tipo": "competicion",
+   "nombre": "OK Liga",
+   "alias": [],
+   "textos": [
+    "ok liga"
+   ],
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "seis-naciones",
+   "tipo": "competicion",
+   "nombre": "Seis Naciones",
+   "alias": [],
+   "textos": [
+    "six nations",
+    "seis naciones",
+    "6 naciones"
+   ],
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "laver-cup",
+   "tipo": "competicion",
+   "nombre": "Laver Cup",
+   "alias": [],
+   "textos": [
+    "laver cup",
+    "copa laver"
+   ],
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "united-cup",
+   "tipo": "competicion",
+   "nombre": "United Cup",
+   "alias": [],
+   "textos": [
+    "united cup"
+   ],
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "next-gen-finals",
+   "tipo": "competicion",
+   "nombre": "Next Gen ATP Finals",
+   "alias": [],
+   "textos": [
+    "next gen atp finals",
+    "next gen"
+   ],
+   "deporte": "tenis",
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "atp-finals",
+   "tipo": "competicion",
+   "nombre": "Nitto ATP Finals",
+   "alias": [],
+   "textos": [
+    "atp finals",
+    "nitto",
+    "finales atp"
+   ],
+   "deporte": "tenis",
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "wta-finals",
+   "tipo": "competicion",
+   "nombre": "WTA Finals",
+   "alias": [],
+   "textos": [
+    "wta finals",
+    "finales wta"
+   ],
+   "deporte": "tenis",
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "indian-wells",
+   "tipo": "competicion",
+   "nombre": "BNP Paribas Open (Indian Wells)",
+   "alias": [],
+   "textos": [
+    "indian wells",
+    "bnp paribas open"
+   ],
+   "deporte": "tenis",
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "miami-open",
+   "tipo": "competicion",
+   "nombre": "Miami Open",
+   "alias": [],
+   "textos": [
+    "miami"
+   ],
+   "deporte": "tenis",
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "roma",
+   "tipo": "competicion",
+   "nombre": "Internazionali BNL d'Italia",
+   "alias": [],
+   "textos": [
+    "internazionali",
+    "italian open",
+    "foro italico",
+    "roma",
+    "rome"
+   ],
+   "deporte": "tenis",
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "canada",
+   "tipo": "competicion",
+   "nombre": "National Bank Open",
+   "alias": [],
+   "textos": [
+    "national bank open",
+    "canadian open",
+    "canada",
+    "montreal",
+    "toronto"
+   ],
+   "deporte": "tenis",
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "shanghai",
+   "tipo": "competicion",
+   "nombre": "Rolex Shanghai Masters",
+   "alias": [],
+   "textos": [
+    "shanghai"
+   ],
+   "deporte": "tenis",
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "paris-masters",
+   "tipo": "competicion",
+   "nombre": "Rolex Paris Masters",
+   "alias": [],
+   "textos": [
+    "paris masters",
+    "rolex paris",
+    "masters de paris",
+    "bercy"
+   ],
+   "deporte": "tenis",
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "barcelona-open",
+   "tipo": "competicion",
+   "nombre": "Barcelona Open Banc Sabadell",
+   "alias": [],
+   "textos": [
+    "godo",
+    "barcelona open",
+    "barcelona"
+   ],
+   "deporte": "tenis",
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "premier-padel",
+   "tipo": "competicion",
+   "nombre": "Premier Padel",
+   "alias": [],
+   "textos": [
+    "premier padel",
+    "padel"
+   ],
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "pfl",
+   "tipo": "competicion",
+   "nombre": "PFL",
+   "alias": [],
+   "textos": [
+    "pfl",
+    "professional fighters league"
+   ],
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "one-championship",
+   "tipo": "competicion",
+   "nombre": "ONE Championship",
+   "alias": [],
+   "textos": [
+    "one championship",
+    "one fc",
+    "one fight night"
+   ],
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "aew",
+   "tipo": "competicion",
+   "nombre": "AEW",
+   "alias": [],
+   "textos": [
+    "aew",
+    "all elite wrestling"
+   ],
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "wbc",
+   "tipo": "competicion",
+   "nombre": "WBC",
+   "alias": [],
+   "textos": [
+    "wbc",
+    "consejo mundial de boxeo"
+   ],
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "pga-championship",
+   "tipo": "competicion",
+   "nombre": "PGA Championship",
+   "alias": [],
+   "textos": [
+    "pga championship",
+    "campeonato de la pga"
+   ],
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "masters-augusta",
+   "tipo": "competicion",
+   "nombre": "Masters de Augusta",
+   "alias": [],
+   "textos": [
+    "masters de augusta",
+    "the masters",
+    "augusta"
+   ],
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "us-open-golf",
+   "tipo": "competicion",
+   "nombre": "US Open de golf",
+   "alias": [],
+   "textos": [
+    "us open",
+    "u s open"
+   ],
+   "deporte": "golf",
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "the-open",
+   "tipo": "competicion",
+   "nombre": "The Open",
+   "alias": [],
+   "textos": [
+    "the open",
+    "open britanico",
+    "british open",
+    "open championship"
+   ],
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "dp-world-tour",
+   "tipo": "competicion",
+   "nombre": "DP World Tour",
+   "alias": [],
+   "textos": [
+    "dp world",
+    "european tour",
+    "circuito europeo"
+   ],
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "itzulia",
+   "tipo": "competicion",
+   "nombre": "Itzulia Basque Country",
+   "alias": [],
+   "textos": [
+    "itzulia",
+    "vuelta al pais vasco"
+   ],
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "uae-pro-league",
+   "tipo": "competicion",
+   "nombre": "ADNOC Pro League",
+   "pais": "ae",
+   "alias": [
+    "UAE PRO LEAGUE",
+    "ADNOC PRO LEAGUE",
+    "LIGA DE LOS EMIRATOS ARABES UNIDOS",
+    "LIGA DE EMIRATOS",
+    "ARABIAN GULF LEAGUE"
+   ],
+   "textos": [
+    "adnoc pro league",
+    "uae pro league",
+    "uae league",
+    "pro league (?:de los |de )?(?:emiratos(?: arabes(?: unidos)?)?|eau)",
+    "liga (?:profesional )?(?:de los |de )?(?:emiratos(?: arabes(?: unidos)?)?|eau)",
+    "liga emirati",
+    "arabian gulf league",
+    "uae arabian gulf league",
+    "liga del golfo arabigo",
+    "emirates pro league",
+    "liga adnoc"
+   ],
+   "deporte": "futbol",
+   "fondo": "#0B2F5C",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "uae-league-cup",
+   "tipo": "competicion",
+   "nombre": "ADIB Cup (Copa de la Liga de los EAU)",
+   "pais": "ae",
+   "alias": [
+    "ADIB CUP",
+    "UAE LEAGUE CUP",
+    "COPA DE LA LIGA DE LOS EAU",
+    "COPA DE ABU DABI"
+   ],
+   "textos": [
+    "adib cup",
+    "copa adib",
+    "uae league cup",
+    "uae pro league cup",
+    "league cup (?:de los |de )?(?:emiratos(?: arabes(?: unidos)?)?|eau)",
+    "copa de la liga (?:de los |de )?(?:emiratos(?: arabes(?: unidos)?)?|eau)",
+    "copa de la liga emirati",
+    "copa de abu dabi",
+    "copa de abu dhabi",
+    "abu dhabi cup",
+    "abu dhabi islamic bank cup"
+   ],
+   "deporte": "futbol",
+   "fondo": "#2E3A46",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "uae-presidents-cup",
+   "tipo": "competicion",
+   "nombre": "Copa del Presidente de los EAU",
+   "pais": "ae",
+   "alias": [
+    "UAE PRESIDENT'S CUP",
+    "COPA DEL PRESIDENTE",
+    "COPA DEL PRESIDENTE DE LOS EAU"
+   ],
+   "textos": [
+    "uae president'?s cup",
+    "president'?s cup",
+    "copa del? presidente(?: (?:de los |de )?(?:emiratos(?: arabes(?: unidos)?)?|eau))?"
+   ],
+   "deporte": "futbol",
+   "fondo": "#00573A",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "uae-super-cup",
+   "tipo": "competicion",
+   "nombre": "Supercopa de los EAU",
+   "pais": "ae",
+   "alias": [
+    "UAE SUPER CUP",
+    "SUPERCOPA DE LOS EAU",
+    "SUPERCOPA DE EMIRATOS"
+   ],
+   "textos": [
+    "uae super ?cup",
+    "super ?cup (?:de los |de )?(?:emiratos(?: arabes(?: unidos)?)?|eau)",
+    "supercopa (?:de los |de )?(?:emiratos(?: arabes(?: unidos)?)?|eau)",
+    "supercopa emirati",
+    "adnoc super cup"
+   ],
+   "deporte": "futbol",
+   "fondo": "#2A2350",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "qatar-stars-league",
+   "tipo": "competicion",
+   "nombre": "Doha Bank Stars League",
+   "pais": "qa",
+   "alias": [
+    "QATAR STARS LEAGUE",
+    "STARS LEAGUE",
+    "LIGA DE QATAR",
+    "QSL"
+   ],
+   "textos": [
+    "qatar stars league",
+    "stars league",
+    "qsl",
+    "liga (?:de )?(?:qatar|catar)",
+    "liga catari",
+    "liga qatari",
+    "ooredoo stars league",
+    "doha bank stars league",
+    "expo stars league",
+    "qnb stars league"
+   ],
+   "deporte": "futbol",
+   "fondo": "#5E1A33",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "egyptian-premier-league",
+   "tipo": "competicion",
+   "nombre": "Egyptian Premier League",
+   "pais": "eg",
+   "alias": [
+    "EGYPTIAN PREMIER LEAGUE",
+    "LIGA EGIPCIA",
+    "PREMIER LEAGUE DE EGIPTO"
+   ],
+   "textos": [
+    "egyptian premier league",
+    "egyptian league",
+    "premier league egipcia",
+    "premier league (?:de )?egipto",
+    "liga egipcia",
+    "liga (?:de )?egipto",
+    "liga premier (?:de )?egipto",
+    "liga premier egipcia",
+    "nile league"
+   ],
+   "deporte": "futbol",
+   "fondo": "#4B1E78",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "caf-champions",
+   "tipo": "competicion",
+   "nombre": "CAF Champions League",
+   "alias": [
+    "CAF CHAMPIONS LEAGUE",
+    "LIGA DE CAMPEONES DE LA CAF",
+    "CHAMPIONS AFRICANA"
+   ],
+   "textos": [
+    "caf champions league",
+    "caf champions",
+    "totalenergies caf champions league",
+    "liga de campeones (?:de la caf|africana|de africa)",
+    "champions (?:africana|de africa)"
+   ],
+   "deporte": "futbol",
+   "fondo": "#2B2410",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "j1-league",
+   "tipo": "competicion",
+   "nombre": "J1 League",
+   "pais": "jp",
+   "alias": [
+    "J1 LEAGUE",
+    "J.LEAGUE",
+    "J-LEAGUE",
+    "LIGA JAPONESA"
+   ],
+   "textos": [
+    "j1 league",
+    "j1",
+    "j\\.? ?league(?: 1)?",
+    "j-league",
+    "meiji yasuda j1(?: league)?",
+    "liga japonesa",
+    "liga (?:de )?japon"
+   ],
+   "deporte": "futbol",
+   "fondo": "#A3141A",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "a-league",
+   "tipo": "competicion",
+   "nombre": "A-League Men",
+   "pais": "au",
+   "alias": [
+    "A-LEAGUE",
+    "A-LEAGUE MEN",
+    "LIGA AUSTRALIANA"
+   ],
+   "textos": [
+    "a-league(?: men)?",
+    "a league men",
+    "isuzu ute a-league(?: men)?",
+    "liga australiana",
+    "liga (?:de )?australia"
+   ],
+   "deporte": "futbol",
+   "fondo": "#23272F",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "super-league-greece",
+   "tipo": "competicion",
+   "nombre": "Super League Greece",
+   "pais": "gr",
+   "alias": [
+    "SUPER LEAGUE GREECE",
+    "SUPER LEAGUE 1",
+    "LIGA GRIEGA"
+   ],
+   "textos": [
+    "super league (?:1 )?(?:de )?grecia",
+    "super league greece",
+    "greek super league",
+    "super league 1",
+    "stoiximan super league",
+    "liga griega",
+    "superliga (?:de )?grecia",
+    "superliga griega",
+    "liga (?:de )?grecia"
+   ],
+   "deporte": "futbol",
+   "fondo": "#0D3B7A",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "austrian-bundesliga",
+   "tipo": "competicion",
+   "nombre": "Admiral Bundesliga",
+   "pais": "at",
+   "alias": [
+    "BUNDESLIGA AUSTRIACA",
+    "ADMIRAL BUNDESLIGA",
+    "AUSTRIAN BUNDESLIGA"
+   ],
+   "textos": [
+    "bundesliga (?:de )?austria",
+    "bundesliga austriaca",
+    "austrian (?:football )?bundesliga",
+    "admiral bundesliga",
+    "liga austriaca",
+    "liga (?:de )?austria"
+   ],
+   "deporte": "futbol",
+   "fondo": "#B00F1E",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "swiss-super-league",
+   "tipo": "competicion",
+   "nombre": "Brack.ch Super League",
+   "pais": "ch",
+   "alias": [
+    "SWISS SUPER LEAGUE",
+    "SUPER LEAGUE SUIZA",
+    "LIGA SUIZA"
+   ],
+   "textos": [
+    "super league (?:de )?suiza",
+    "swiss super league",
+    "brack(?:\\.ch)? super league",
+    "credit suisse super league",
+    "raiffeisen super league",
+    "superliga (?:de )?suiza",
+    "superliga suiza",
+    "liga suiza",
+    "liga (?:de )?suiza"
+   ],
+   "deporte": "futbol",
+   "fondo": "#B3121E",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "danish-superliga",
+   "tipo": "competicion",
+   "nombre": "3F Superliga",
+   "pais": "dk",
+   "alias": [
+    "3F SUPERLIGA",
+    "SUPERLIGA DANESA",
+    "DANISH SUPERLIGA"
+   ],
+   "textos": [
+    "superliga (?:de )?dinamarca",
+    "superliga danesa",
+    "danish superliga",
+    "3f superliga",
+    "liga danesa",
+    "liga (?:de )?dinamarca"
+   ],
+   "deporte": "futbol",
+   "fondo": "#0F2A4A",
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "saudi-super-cup",
+   "tipo": "competicion",
+   "nombre": "Supercopa de Arabia Saudí",
+   "pais": "sa",
+   "alias": [
+    "SAUDI SUPER CUP",
+    "SUPERCOPA DE ARABIA SAUDI"
+   ],
+   "textos": [
+    "saudi super ?cup",
+    "supercopa (?:de )?arabia(?: saudi(?:ta)?)?",
+    "supercopa saudi(?:ta)?"
+   ],
+   "deporte": "futbol",
+   "estilos": [],
+   "lienzo": [
+    384,
+    384
+   ]
+  },
+  {
+   "id": "saudi-kings-cup",
+   "tipo": "competicion",
+   "nombre": "Copa del Rey de Arabia Saudí",
+   "pais": "sa",
+   "alias": [
+    "KING'S CUP",
+    "COPA DEL REY DE ARABIA SAUDI"
+   ],
+   "textos": [
+    "copa del rey (?:de )?arabia(?: saudi(?:ta)?)?",
+    "copa del rey saudi(?:ta)?",
+    "king'?s cup",
+    "kings cup"
+   ],
+   "deporte": "futbol",
+   "estilos": [],
    "lienzo": [
     384,
     384
@@ -21006,6 +23049,5 @@
     256
    ]
   }
- ],
- "version": 13
+ ]
 }
