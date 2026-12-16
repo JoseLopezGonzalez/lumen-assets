@@ -1,7 +1,7 @@
 {
  "formato": 1,
- "version": 13,
- "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v13/dist/",
+ "version": 14,
+ "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v14/dist/",
  "tipos": {
   "canal": {
    "carpeta": "canales",
