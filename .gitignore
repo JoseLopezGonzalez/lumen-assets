@@ -2,3 +2,5 @@
 build/
 revision/dist
 __pycache__/
+.recursos/
+resultado.json

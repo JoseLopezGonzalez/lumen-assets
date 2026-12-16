@@ -2,6 +2,11 @@
 
 Uso: .venv/bin/python tools/build.py [id ...]
 
+La misma copia está en lumen-tv (server/assets-tools/build.py), que es la que usa el servidor de
+Lumen para regenerar cada entrada: con ASSETS_ROOT lee `fuentes/` y escribe `dist/` en esa
+carpeta (si no, en la de este repositorio), y deja en `resultado.json` lo generado y la memoria de
+pico. Lo demás, igual que siempre: así cada estilo sale idéntico en local y en el servidor.
+
 Por cada entrada de fuentes/entradas.json:
   color     el original
   negativo  la versión oficial para fondo oscuro (sólo si hay fuente)
@@ -21,7 +26,9 @@ Cada entrada puede cambiarlo (ver README).
 
 import json
 import math
+import os
 import re
+import resource
 import sys
 from io import BytesIO
 from pathlib import Path
@@ -31,7 +38,7 @@ import resvg_py
 from PIL import Image
 from scipy import ndimage
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(os.environ["ASSETS_ROOT"]) if os.environ.get("ASSETS_ROOT") else Path(__file__).resolve().parent.parent
 SRC = ROOT / "fuentes"
 DIST = ROOT / "dist"
 BUILD = ROOT / "build"
@@ -424,6 +431,11 @@ def main(only: list[str]):
             continue
         print("·", e["id"], flush=True)
         built.append(build(e))
+    # Lo generado y la memoria de pico (en el servidor, para la cola y para no pasar de 512 MB).
+    (ROOT / "resultado.json").write_text(json.dumps({
+        "entradas": built,
+        "maxrss_kb": resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
+    }, ensure_ascii=False))
     if only:
         return
     catalog = {

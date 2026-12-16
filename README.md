@@ -1,10 +1,14 @@
 # lumen-assets
 
 Material gráfico de [Lumen](https://github.com/JoseLopezGonzalez/lumen-apk): logos de canales,
-competiciones y escudos, todos con el mismo estilo y las mismas proporciones. La app lo lee
-por jsDelivr:
+competiciones y escudos, todos con el mismo estilo y las mismas proporciones.
 
-    https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@main/dist/catalogo.json
+**Desde la v15 (16-dic-2026) el catálogo vive en el servidor de Lumen** (Recursos, en el portal):
+allí se edita, se regenera con este mismo `tools/build.py` y se publica cada versión. Este
+repositorio se quedó en la v14 como archivo y es **la copia de trabajo de la terminal**
+(`tools/recursos.py`, abajo). Ya no se publica en GitHub ni se hace push de lo generado. Las
+apps siguen pidiendo las mismas rutas (`…/lumen-assets/main/dist/catalogo.json`, `…@vN/dist/…`),
+y ahora contesta el servidor.
 
 ## Qué hay en `dist/`
 
@@ -84,6 +88,43 @@ Los originales están en `fuentes/svg/` (de Wikimedia) y `fuentes/png/` (canales
     .venv/bin/python tools/build.py dazn-1   # una entrada
     .venv/bin/python tools/revision.py       # página de revisión (revision/index.html)
     (cd tools && ../.venv/bin/python catalog.py)  # sólo rehace dist/catalogo.json
+
+## Trabajar desde la terminal (copia sincronizada con el servidor)
+
+El portal es una forma más de trabajar, no la única: lo de siempre (buscar el original, dejarlo en
+`fuentes/`, tocar `entradas.json`, regenerar y revisar en local) sigue igual, y `tools/recursos.py`
+lo sube al servidor. Necesita el token de Recursos (el `ASSETS_TOKEN` del servidor) en
+`~/.lumen-signing/assets-token` con permisos 600; nunca se escribe en pantalla. Sólo biblioteca
+estándar de Python.
+
+    python3 -I tools/recursos.py estado    # borrador del servidor y lo tuyo sin subir
+    python3 -I tools/recursos.py pull      # baja fuentes/ y entradas.json (con lo del portal)
+    python3 -I tools/recursos.py push --esperar   # sube lo cambiado; el servidor lo regenera
+    python3 -I tools/recursos.py publicar "nota"  # publica el borrador como vN+1
+    tools/publish.sh "nota"                       # push --esperar y publicar, de una vez
+
+Paso a paso para un logo nuevo:
+
+1. `pull` (siempre antes de empezar: trae lo que se haya hecho en el portal).
+2. Buscar el original. Wikidata primero (`wbsearchentities` y el logo de la propiedad P154,
+   bajado con `Special:FilePath`; la licencia, de `imageinfo`/`extmetadata`); si no, Commons,
+   tv-logos o ESPN. Dejarlo en `fuentes/svg/<carpeta>/` o `fuentes/png/<carpeta>/` (`fotos/` para
+   una foto) y añadir su entrada en `fuentes/entradas.json` con `origen` y `licencia`.
+3. Previsualizar en local: `.venv/bin/python tools/build.py <id>` y mirar `dist/<carpeta>/<id>/`
+   (o `tools/revision.py`). Sale igual que en el servidor (mismo `build.py`, mismas versiones).
+4. `push --esperar`: sube sólo las entradas y los originales cambiados al borrador del servidor,
+   que los regenera con su `build.py`. Se puede revisar también en el portal (Recursos).
+5. `publicar "nota"` (o `tools/publish.sh "nota"`): la versión siguiente. El servidor (Deportes, las
+   carátulas) la usa al momento; las TV, cuando renuevan el catálogo (una vez al día).
+
+Si alguien cambió la misma entrada o el mismo original en el portal desde tu último `pull`, nada
+se pisa en silencio: `push` se para y lo dice, y `pull` lo avisa y deja tu versión (`--forzar`
+hace ganar al lado que manda la orden). Lo visto en el último `pull` va en `.recursos/` (fuera de
+git). Con otro servidor (uno local de pruebas): `LUMEN_SERVER=http://127.0.0.1:8099`, y otro token
+con `LUMEN_ASSETS_TOKEN_FILE`.
+
+`tools/build.py` es la misma copia que usa el servidor (`server/assets-tools/build.py` en lumen-tv):
+si se cambia aquí, cambiarla allí (y al revés), o el servidor generaría otra cosa.
 
 **Tamaño aparente.** Cada logo se recorta y se escala para que todos pesen parecido en una
 fila (`k` y `a` de cada tipo en `build.py`; `escala` en una entrada para retocar una).
