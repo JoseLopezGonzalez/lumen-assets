@@ -1,7 +1,6 @@
 {
  "formato": 1,
- "version": 12,
- "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v12/dist/",
+ "base": "https://cdn.jsdelivr.net/gh/JoseLopezGonzalez/lumen-assets@v13/dist/",
  "tipos": {
   "canal": {
    "carpeta": "canales",
@@ -36,6 +35,13 @@
    "lienzo": [
     384,
     384
+   ]
+  },
+  "logotipo": {
+   "carpeta": "logotipos",
+   "lienzo": [
+    512,
+    256
    ]
   },
   "circuito": {
@@ -20863,6 +20869,143 @@
     384,
     384
    ]
+  },
+  {
+   "id": "netflix",
+   "tipo": "logotipo",
+   "nombre": "Netflix",
+   "alias": [
+    "NETFLIX"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "prime-video",
+   "tipo": "logotipo",
+   "nombre": "Prime Video",
+   "alias": [
+    "PRIME VIDEO"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "disney-plus",
+   "tipo": "logotipo",
+   "nombre": "Disney+",
+   "alias": [
+    "DISNEY+"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "hbo-max",
+   "tipo": "logotipo",
+   "nombre": "HBO Max",
+   "alias": [
+    "HBO MAX"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "movistar-plus",
+   "tipo": "logotipo",
+   "nombre": "Movistar Plus+",
+   "alias": [
+    "MOVISTAR PLUS+"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "apple-tv",
+   "tipo": "logotipo",
+   "nombre": "Apple TV",
+   "alias": [
+    "APPLE TV"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "skyshowtime",
+   "tipo": "logotipo",
+   "nombre": "SkyShowtime",
+   "alias": [
+    "SKYSHOWTIME"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
+  },
+  {
+   "id": "filmin",
+   "tipo": "logotipo",
+   "nombre": "Filmin",
+   "alias": [
+    "FILMIN"
+   ],
+   "estilos": [
+    "color",
+    "blanco",
+    "negro"
+   ],
+   "lienzo": [
+    512,
+    256
+   ]
   }
- ]
+ ],
+ "version": 13
 }

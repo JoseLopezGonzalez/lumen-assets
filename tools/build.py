@@ -50,6 +50,9 @@ TYPES = {
     # Plataformas de vídeo (Netflix, Prime Video…): la forma compacta de su icono (la «N», «prime
     # video» en dos líneas), sin la placa. La app pinta su blanco sobre el degradado de la marca.
     "plataforma": {"dir": "plataformas", "canvas": (384, 384), "pad": 0.06, "k": 290, "a": 0.5},
+    # Y su logotipo entero, alargado («NETFLIX», «prime video» en una línea): las tarjetas de la
+    # app. Mismos ids que `plataforma`.
+    "logotipo": {"dir": "logotipos", "canvas": (512, 256), "pad": 0.07, "k": 200, "a": 0.35},
     "circuito": {"dir": "circuitos", "canvas": (960, 540), "pad": 0.0, "k": 0, "a": 0.5, "mono": False, "photo_only": True},
 }
 PHOTO = (960, 540)     # foto.jpg; foto-p.jpg a la mitad
